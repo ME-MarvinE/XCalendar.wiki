@@ -56,7 +56,7 @@ The behaviour of the calendar when navigating outside the allowed range.
 * `LoopMiniumAndMaximum` Loop as defined in both `LoopMinimum` and `LoopMaximum`.
 
 #### `ClampNavigatedDateToDayRange`
-Whether to clamp the navigation to between `DayRangeMinimumDate` and `DayRangeMaximumDate` or not.
+Whether to clamp the `NavigatedDate` to between `DayRangeMinimumDate` and `DayRangeMaximumDate` or not.
 
 #### `SelectionMode`
 How the calendar implements date selection.
