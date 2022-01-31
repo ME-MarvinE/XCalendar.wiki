@@ -34,56 +34,7 @@ You can access the properties of a control inside a DataTemplate by setting its 
 | Property | Type | Description | Related Functional Properties | Related Cosmetic Properties |
 | -------- | -----| ------------| ----------------------------- | --------------------------- |
 | NavigationTemplate | `ControlTemplate` | Control what the view displaying the navigation should be.  |  `NavigateCalendarCommand`<br/> `NavigatedDate` | `NavigationHeightRequest`<br/> `NavigationTextColor`<br/> `NavigationArrowColor`<br/> `NavigationArrowBackgroundColor`<br/> `NavigationArrowCornerRadius`
-| NavigatedDate | `DateTime` | The date the calendar is currently navigated to.  | grgrg | fefeef |
-| NavigatedDate | `DateTime` | The date the calendar is currently navigated to.  | grgrg | fefeef |
-| NavigatedDate | `DateTime` | The date the calendar is currently navigated to.  | grgrg | fefeef |
-| NavigatedDate | `DateTime` | The date the calendar is currently navigated to.  | grgrg | fefeef |
-| NavigatedDate | `DateTime` | The date the calendar is currently navigated to.  | grgrg | fefeef |
-#### `NavigationTemplate`
-Control what the view displaying the navigation should be.
-##### Associated Control Properties
-* `NavigateCalendarCommand`
-* `NavigatedDate`
-##### Associated Customisation Properties
-* `NavigationHeightRequest`
-* `NavigationTextColor`
-* `NavigationArrowColor`
-* `NavigationArrowBackgroundColor`
-* `NavigationArrowCornerRadius`
-
-#### `DayNamesTemplate`
-Control what the view displaying the `DayNamesOrder` should be.
-##### Associated Control Properties
-* `DayNamesOrder`
-##### Associated Customisation Properties
-* `DayNamesHeightRequest`
-* `DayNameTemplate`
-* `DayNameVerticalSpacing`
-* `DayNameHorizontalSpacing`
-
-#### `DayNameTemplate`
-Control how an individual `DayOfWeek` should be displayed.
-##### Associated Control Properties
-##### Associated Customisation Properties
-* `DayNameTextColor`
-
-#### `MonthViewTemplate`
-Control what the view displaying the `Days` should be.
-##### Associated Control Properties
-`Days`
-##### Associated Customisation Properties
-* `MonthViewHeightRequest`
-* `DayTemplate`
-
-#### `DayTemplate`
-Control how an individual `CalendarDay` should be displayed.
-##### Associated Control Properties
-* `ChangeDateSelectionCommand`
-##### Associated Customisation Properties
-* `DateTime` (From the CalendarDay in the BindingContext of the DataTemplate)
-* `DayHeightRequest`
-* `DayCurrentMonthTextColor`
-* `DayTodayTextColor`
-* `DayOtherMonthTextColor`
-* `DayOutOfRangeTextColor`
-* `DaySelectedTextColor`
+| DayNamesTemplate | `ControlTemplate` | Control what the view displaying the `DayNamesOrder` should be.  | `DayNamesOrder` | `DayNamesHeightRequest`<br/> `DayNameTemplate`<br/> `DayNameVerticalSpacing`<br/> `DayNameHorizontalSpacing`|
+| DayNameTemplate | `DataTemplate` | Control how an individual `DayOfWeek` should be displayed.  | | `DayNameTextColor` |
+| MonthViewTemplate| `ControlTemplate` | Control what the view displaying the `Days` should be.  | `Days`| `MonthViewHeightRequest`<br/> `DayTemplate`|
+| DayTemplate| `DataTemplate` | Control how an individual `CalendarDay` should be displayed.  | `ChangeDateSelectionCommand` | `DateTime` (From the CalendarDay in the BindingContext of the DataTemplate)<br/> `DayHeightRequest`<br/> `DayCurrentMonthTextColor`<br/> `DayTodayTextColor`<br/> `DayOtherMonthTextColor`<br/> `DayOutOfRangeTextColor`<br/> `DaySelectedTextColor` |
