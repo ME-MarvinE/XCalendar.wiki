@@ -41,11 +41,11 @@ All properties are backed by a BindableProperty unless stated otherwise.
 | DayNameHorizontalSpacing | `double`| The horizontal spacing between the DayNames in the DayNamesView. |
 | DayNameTextColor | `Color`| ------------ |
 | MonthViewHeightRequest | `double`| The HeightRequest of the MonthView.|
-| DayHeightRequest | `Color`| The HeightRequest of an individual CalendarDay in the MonthView. |
-| DayCurrentMonthTextColor | `float`| The colour of the CalendarDay text when its date is CurrentMonth |
+| DayHeightRequest | `double`| The HeightRequest of an individual CalendarDay in the MonthView. |
+| DayCurrentMonthTextColor | `Color`| The colour of the CalendarDay text when its date is CurrentMonth |
 | DayOtherMonthTextColor | `Color`| The colour of the CalendarDay text when its date is OtherMonth |
-| DayOutOfRangeTextColor | `float`| The colour of the CalendarDay text when its date is OutOfRange |
-| DaySelectedTextColor | `float`| The colour of the CalendarDay text when its date is Selected |
+| DayOutOfRangeTextColor | `Color`| The colour of the CalendarDay text when its date is OutOfRange |
+| DaySelectedTextColor | `Color`| The colour of the CalendarDay text when its date is Selected |
 
 ### Templates
 If you define a template, you may need to implement their associated properties too depending on if you plan to use them from the calendar or not.
