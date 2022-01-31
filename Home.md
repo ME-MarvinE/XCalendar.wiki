@@ -7,8 +7,8 @@ All properties are backed by a BindableProperty unless stated otherwise.
 | ----------- | -----| ------------|
 | NavigatedDate | `DateTime?` | The date the calendar is currently navigated to.  |
 | TodayDate | `DateTime` | The date the calendar will treat as 'Today'.  |
-| DayRangeMinimumDate| `DateTime` | The lower bound of the dates the calendar considers as 'In Range'. Inclusive.  |
-| DayRangeMaximumDate| `DateTime` | The upper bound of the dates the calendar considers as 'In range'. Inclusive.  |
+| DayRangeMinimumDate| `DateTime` | The inclusive lower bound of the 'In Range' dates. |
+| DayRangeMaximumDate| `DateTime` | The inclusive upper bound of the 'In Range' dates. |
 | ClampNavigatedDateToDayRange | `bool` | When set to `true`, navigation past the `DayRangeMinimumDate` and `DayRangeMaximumDate` will not be allowed. When set to `false`, it is allowed. |
 | StartOfWeek | `DayOfWeek` | The day of the week that will be considered as the start of the week. |
 | StartOfWeekDayNamesOrder  | `ReadOnlyObservableCollection<DayOfWeek>`<br/> *(ReadOnly BindableProperty)* | The order that the days of week are in based on the `StartOfWeek` property. |
@@ -51,7 +51,7 @@ All properties are backed by a BindableProperty unless stated otherwise.
 If you define a template, you may need to implement their associated properties too depending on if you plan to use them from the calendar or not.
 You can access the properties of a control inside a DataTemplate by setting its ControlTemplate to a ContentPresenter, then using RelativeSource bindings. This is done in the sample.
 
-| Property | Type | Description | Related Functional Properties | Related Cosmetic Properties |
+| Template | Type | Description | Related Functional Properties | Related Cosmetic Properties |
 | -------- | -----| ------------| ----------------------------- | --------------------------- |
 | NavigationTemplate | `ControlTemplate` | Control what the view displaying the navigation should be.  |  `NavigateCalendarCommand`<br/> `NavigatedDate` | `NavigationHeightRequest`<br/> `NavigationTextColor`<br/> `NavigationArrowColor`<br/> `NavigationArrowBackgroundColor`<br/> `NavigationArrowCornerRadius`
 | DayNamesTemplate | `ControlTemplate` | Control what the view displaying the `DayNamesOrder` should be.  | `DayNamesOrder` | `DayNamesHeightRequest`<br/> `DayNameTemplate`<br/> `DayNameVerticalSpacing`<br/> `DayNameHorizontalSpacing`|
