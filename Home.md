@@ -1,6 +1,6 @@
 # Welcome to the XCalendar wiki!
 
-Every single control property can be modified within the sample app. If a property doesn't seem to make sense, try experimenting with it!
+Every single functional property can be modified within the sample app. If a property doesn't seem to make sense, try experimenting with it!
 All properties are backed by a BindableProperty unless stated otherwise.
 ## Functional Properties
 | Property | Type | Description |
