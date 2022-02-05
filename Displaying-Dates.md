@@ -21,7 +21,7 @@ For Example:
   
 ## Custom Day Names Order
 
-You can specify a custom list of `DayOfWeek` to display on the calendar by changing/modifying the `CustomDayNamesOrder` collection and setting the `UseCustomDayNamesOrder` to `true`. This supports duplicates and any count > 0.  
+You can specify a custom list of `DayOfWeek` to display on the calendar by changing/modifying the `CustomDayNamesOrder` collection and setting the `UseCustomDayNamesOrder` to `true`. This supports duplicates, non-chronological orders, and can be any length > 0.  
   
 **This is purely visual**. The calendar first determines what dates to display based on the `StartOfWeek`, then it applies the `CustomDayNamesOrder` to the result. For example:  
 When CustomDayNamesOrder is Sunday, Saturday, Friday, Thursday, Wednesday, Tuesday, Monday. The first row of February would be
