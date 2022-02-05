@@ -1,7 +1,4 @@
-## CalendarView
-The CalendarView defines several properties and templates to customise its appearance.
-
-## Navigation
+# Navigation
 
 | Property | Type | Description |
 | ---------| -----| ----------- |
@@ -12,7 +9,7 @@ The CalendarView defines several properties and templates to customise its appea
 | NavigationArrowBackgroundColor | `Color` | The `BackgroundColor` of the arrows in the NavigationView. |
 | NavigationArrowCornerRadius | `float`| The `CornerRadius` of the arrows in the NavigationView. |
 
-## DayNames
+# DayNames
 
 | Property | Type | Description |
 | ---------| -----| ----------- |
@@ -23,7 +20,7 @@ The CalendarView defines several properties and templates to customise its appea
 | DayNameHorizontalSpacing | `double`| The horizontal spacing between the DayNames in the DayNamesView. |
 | DayNameTextColor | `Color`| The `TextColor` of an individual DayName.|
 
-## MonthView
+# MonthView
 
 | Property | Type | Description |
 | ---------| -----| ----------- |
@@ -42,7 +39,7 @@ The CalendarView defines several properties and templates to customise its appea
 | Day[[State]](#calendardayview-states)BackgroundColor | `Color`| The `BackgroundColor` of a day in the MonthView when it is in the [[State]](#calendardayview-states) state. |
 | Day[[State]](#calendardayview-states)BorderColor | `Color`| The `BorderColor` of a day in the MonthView when it is in the [[State]](#calendardayview-states) state. |
 
-### Day States
+## Day States
 The `CalendarDayView` provides methods and properties for determining whether the following states are `true` or `false`. These are not mutually exclusive:
 * CurrentMonth
 * OtherMonth (Doesn't have it's own method or property as it is just the opposite of IsCurrentMonth)
