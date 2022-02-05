@@ -12,7 +12,7 @@ The CalendarView defines several properties and templates to customise its appea
 | NavigationArrowBackgroundColor | `Color` | The `BackgroundColor` of the arrows in the NavigationView. |
 | NavigationArrowCornerRadius | `float`| The `CornerRadius` of the arrows in the NavigationView. |
 
-## DayNames & DayName
+## DayNames
 
 | Property | Type | Description |
 | ---------| -----| ----------- |
@@ -23,13 +23,13 @@ The CalendarView defines several properties and templates to customise its appea
 | DayNameHorizontalSpacing | `double`| The horizontal spacing between the DayNames in the DayNamesView. |
 | DayNameTextColor | `Color`| The `TextColor` of an individual DayName.|
 
-## MonthView & CalendarDay
+## MonthView
 
 | Property | Type | Description |
 | ---------| -----| ----------- |
 | MonthViewTemplate| `ControlTemplate` | What the view displaying the `Days` should be.<br/>**Useful:** `Days`, `DayTemplate` |
-| MonthViewHeightRequest | `double`| The HeightRequest of the MonthView.|
-| DayTemplate| `DataTemplate` | How an individual `CalendarDay` should be displayed.<br/>**Useful:** `ChangeDateSelectionCommand`, `DateTime` (From the CalendarDay in the BindingContext of the DataTemplate)
+| MonthViewHeightRequest | `double`| The `HeightRequest` of the MonthView.|
+| DayTemplate| `DataTemplate` | How an individual `CalendarDay` should be displayed.<br/>**Useful:** `ChangeDateSelectionCommand`, `DateTime` (From the `CalendarDay` in the BindingContext of the `DataTemplate`)
 | DayVerticalOptions | `LayoutOptions`| The `VerticalOptions` of each day in the MonthView. |
 | DayHorizontalOptions | `LayoutOptions`| The `HorizontalOptions` of each day in the MonthView. |
 | DayWidthRequest | `double`| The `WidthRequest` of each day in the MonthView. |
@@ -38,14 +38,12 @@ The CalendarView defines several properties and templates to customise its appea
 | DayPadding | `Thickness`| The `Padding` of each day in the MonthView. |
 | DayCornerRadius| `float`| The `CornerRadius` of each day in the MonthView. |
 | DayHasShadow | `bool`| Whether each day in the MonthView has a shadow or not. |
-| Day[[State]](#States)TextColor | `Color`| The `TextColor` of a day in the MonthView when it is in the [[State]](#States) state. |
-| Day[[State]](#States)BackgroundColor | `Color`| The `BackgroundColor` of a day in the MonthView when it is in the [[State]](#States) state. |
-| Day[[State]](#States)BorderColor | `Color`| The `BorderColor` of a day in the MonthView when it is in the [[State]](#States) state. |
+| Day[[State]](#calendardayview-states)TextColor | `Color`| The `TextColor` of a day in the MonthView when it is in the [[State]](#calendardayview-states) state. |
+| Day[[State]](#calendardayview-states)BackgroundColor | `Color`| The `BackgroundColor` of a day in the MonthView when it is in the [[State]](#calendardayview-states) state. |
+| Day[[State]](#calendardayview-states)BorderColor | `Color`| The `BorderColor` of a day in the MonthView when it is in the [[State]](#calendardayview-states) state. |
 
-## CalendarDayView
-
-### States
-The CalendarDayView provides methods and properties for determining a state. These are not mutually exclusive:
+### Day States
+The `CalendarDayView` provides methods and properties for determining whether the following states are `true` or `false`. These are not mutually exclusive:
 * CurrentMonth
 * OtherMonth (Doesn't have it's own method or property as it is just the opposite of IsCurrentMonth)
 * Today
