@@ -4,10 +4,12 @@
 You can set how many rows you want to display by setting the `Rows` property.  
   
 The amount of rows can be automatically calculated based on the month by setting `AutoRows` to `true`.  
-To make sure that the amount of rows displayed is the same for each month, `AutoRowsIsConsistent` can be set to `true`.  
+To make sure that the amount of rows displayed is the same for each month, `AutoRowsIsConsistent` can be set to `true`.
 For example:  
 * When `StartOfWeek` is Monday. The highest number of rows a month can have in 2022 is January, May, or October with 6. So despite other months needing less rows (Such as June needing 5), 6 rows will be shown for them too.
 * When `StartOfWeek` is Monday. The highest number of rows a month can have in 2021 is May or August with 6. So despite other months needing less rows (Such as February needing 4), 6 rows will be shown for them too.
+
+**Note:** `AutoRows` must be set *before* `Rows` so that the calendar initialises the page correctly with the given `Rows` value.
 
 ### Start of the Week
 
@@ -57,7 +59,7 @@ For Example:
 | StartOfWeek | `DayOfWeek` | The day of the week that will be considered as the start of the week. |
 | DayNamesOrder | `ReadOnlyObservableCollection<DayOfWeek>`<br/> *(Readonly BindableProperty)* | The order that the days of the week are currently displayed in. This can either be the value of `StartOfWeekDayNamesOrder` or `CustomDayNamesOrder`. |
 | StartOfWeekDayNamesOrder  | `ReadOnlyObservableCollection<DayOfWeek>`<br/> *(Readonly BindableProperty)* | The order the days of week are in based on the `StartOfWeek` property. |
-| CustomDayNamesOrder | `ObservableRangeCollection<DayOfWeek>` | The days of the week to display when `UseCustomDayNamesOrder` is set to true. |
+| CustomDayNamesOrder | `ObservableRangeCollection<DayOfWeek>` | The days of the week to display when `UseCustomDayNamesOrder` is set to `true`. |
 | UseCustomDayNamesOrder | `bool` | Determines if the calendar should display the `CustomDayNamesOrder` or the `StartOfWeekDayNamesOrder`.  |
 | PageStartMode | `PageStartMode` | How the calendar will use the `NavigatedDate` to generate the first date in the page (and therefore the subsequent sequence of dates).<br/><br/>`FirstDayOfWeek` Use the first date in `NavigatedDate`'s Week.<br/> `FirstDayOfMonth` Use the first date in the first week of `NavigatedDate`'s Month.<br/> `FirstDayOfYear` Use the first date in the first week of `NavigatedDate`'s Year.<br/>  |
 | Days | `ReadOnlyObservableCollection<CalendarDay>`<br/> *(Readonly BindableProperty)* | The days currently displayed by the calendar.<br><br>**Note:** Displayed days != displayed dates.<br/> For example if `DayNamesOrder` is "Monday, Monday, Monday Tuesday" and the row is displaying the week of 10th January 2022 - 16th January 2022, there would be 4 **days** displayed but only 2 **dates** displayed: 10th January 2022 and 11th January 2022. |
