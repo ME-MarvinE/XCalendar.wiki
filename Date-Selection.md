@@ -1,7 +1,7 @@
 ## Performing Selection
 
 ### From UI
-This is largely dependent on the [Selection Options](#selection-options)
+This is entirely dependent on the [Selection Options](#selection-options)
 
 ### From Code
 Selection can be performed by changing or modifying the `SelectedDates` collection.  
