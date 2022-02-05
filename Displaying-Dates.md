@@ -1,3 +1,5 @@
+# Display Options
+  
 ## Rows
 You can set how many rows you want to display by setting the `Rows` property.  
   
@@ -8,7 +10,7 @@ For example:
 * When `StartOfWeek` is Monday. The highest number of rows a month can have in 2021 is May or August with 6. So despite other months needing less rows (Such as February needing 4), 6 rows will be shown for them too.
 
 **Note:** `AutoRows` must be set *before* `Rows` so that the calendar initialises the page correctly with the given `Rows` value.
-
+  
 ## Start of the Week
 
 You can change the `StartOfWeek` property in order to specify what day of the week should be considered as the start.
@@ -16,7 +18,7 @@ For Example:
 * The first row of February 2022 would display 1st Feb - 7th Feb when `StartOfWeek` is Monday.
 * The first row of February 2022 would display 31st Jan - 6th Feb when `StartOfWeek` is Sunday.
 * The first row of February 2022 would display 26th Jan - 1st Feb when `StartOfWeek` is Wednesday.
-
+  
 ## Custom Day Names Order
 
 You can specify a custom list of `DayOfWeek` to display on the calendar by changing/modifying the `CustomDayNamesOrder` collection and setting the `UseCustomDayNamesOrder` to `true`. This supports duplicates and any count > 0.  
@@ -40,7 +42,7 @@ StartOfWeek of Wednesday
 26th-Jan, 27th-Jan, 28th-Jan, 29th-Jan, 30th-Jan, 31st-Jan, 1st-Feb Without.
 30th-Jan, 29th-Jan, 28th-Jan, 27th-Jan, 26th-Jan, 1st-Feb, 31st-Jan With.
 ```
-
+  
 ## Page Start Mode
 The `PageStartMode` can be set in order to determine what week the page will start on.  
 For Example:  
@@ -48,7 +50,7 @@ For Example:
 * If you had `Rows` set to 1 you would probably want the to set it to `PageStartMode.Week` because `PageStartMode.FirstDayOfMonth` would only ever display the first week of the `NavigatedDate`'s month.
 * If you had `Rows` set to 6 you would probably want to set it to `PageStartMode.FirstDayOfMonth` because `PageStartMode.FirstDayOfYear` would only ever display the first 6 weeks of the `NavigatedDate`'s year.
 
-## Properties
+# Properties
 | Property | Type | Description |
 | ----------- | -----| ------------|
 | Rows| `int` | The number of rows to display. Each row represents one week.  |
