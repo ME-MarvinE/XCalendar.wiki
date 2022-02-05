@@ -1,9 +1,9 @@
-## Performing Selection
+# Performing Selection
 
-### From UI
+## From UI
 This is entirely dependent on the [Selection Options](#selection-options)
 
-### From Code
+## From Code
 Selection can be performed by changing or modifying the `SelectedDates` collection.  
 **Note:** This does not make use of the [Selection Options](#selection-options).    
   
@@ -14,7 +14,7 @@ Selection can also be performed by calling the `ChangeDateSelection` method.
 Selection can also be performed by setting the `RangeSelectionStart` and `RangeSelectionEnd` properties. If they are both not null, `CommitRangeSelection` will be called and they will be set back to null.
 
 
-## Selection Options
+# Selection Options
 How the user can choose a date to select is dependent on the `SelectionType` property.<br/>
 What happens when the user has chosen a date to select is dependent on the `SelectionMode` property.<br/><br/>
 
@@ -25,12 +25,12 @@ For example:
 * `SelectionType.Range` + `SelectionMode.Replace` will acheive traditional range selection.
 
 
-## Events
-### DateSelectionChanged
+# Events
+## DateSelectionChanged
 This is raised when the `SelectedDates` collection is changed or modified.
 It uses the `DateSelectionChangedEventArgs` which allows you to access the `PreviousSelection` and `CurrentSelection`.
 
-## Properties
+# Properties
 | Property | Type | Description |
 | ----------- | -----| ------------|
 | ChangeDateSelectionCommand | `ICommand`<br/>*(Readonly Property)* | Calls the `ChangeDateSelection` method internally. Takes a parameter of type `DateTime` specifying what date should be used to perform selection. |
