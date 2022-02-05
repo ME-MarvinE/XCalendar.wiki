@@ -11,7 +11,12 @@ Navigation can also be performed by changing the `NavigatedDate` property.
 
 ### Navigation Amount
 You can change the time unit the calendar navigates in by changing the `NavigationTimeUnit` property.  
-You can change the amount the forwards and backwards arrows navigate by by changing the `BackwardsNavigationAmount` and `ForwardsNavigationAmount` properties.
+You can change the amount the forwards and backwards arrows navigate by by changing the `BackwardsNavigationAmount` and `ForwardsNavigationAmount` properties.<br/>
+For example:<br>
+* `NavigationTimeUnit.Day` + a NavigationAmount of 15 will move the calendar 15 days forward.
+* `NavigationTimeUnit.Day` + a NavigationAmount of -15 will move the calendar 15 days backward.
+* `NavigationTimeUnit.Month` + a NavigationAmount of 3 will move the calendar 3 months forward.
+* `NavigationTimeUnit.Year` + a NavigationAmount of -8 will move the calendar 8 years backward.
 
 ### Limiting to a Range
 Navigation can be limited to a specific range of dates by setting `ClampNavigationToDayRange` to `true` and changing the `DayRangeMinimumDate` and `DayRangeMaximumDate` properties.
