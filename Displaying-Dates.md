@@ -1,6 +1,4 @@
-## Display Options
-
-### Rows
+## Rows
 You can set how many rows you want to display by setting the `Rows` property.  
   
 The amount of rows can be automatically calculated based on the month by setting `AutoRows` to `true`.  
@@ -11,7 +9,7 @@ For example:
 
 **Note:** `AutoRows` must be set *before* `Rows` so that the calendar initialises the page correctly with the given `Rows` value.
 
-### Start of the Week
+## Start of the Week
 
 You can change the `StartOfWeek` property in order to specify what day of the week should be considered as the start.
 For Example:
@@ -19,7 +17,7 @@ For Example:
 * The first row of February 2022 would display 31st Jan - 6th Feb when `StartOfWeek` is Sunday.
 * The first row of February 2022 would display 26th Jan - 1st Feb when `StartOfWeek` is Wednesday.
 
-### Custom Day Names Order
+## Custom Day Names Order
 
 You can specify a custom list of `DayOfWeek` to display on the calendar by changing/modifying the `CustomDayNamesOrder` collection and setting the `UseCustomDayNamesOrder` to `true`. This supports duplicates and any count > 0.  
   
@@ -43,7 +41,7 @@ StartOfWeek of Wednesday
 30th-Jan, 29th-Jan, 28th-Jan, 27th-Jan, 26th-Jan, 1st-Feb, 31st-Jan With.
 ```
 
-### Page Start Mode
+## Page Start Mode
 The `PageStartMode` can be set in order to determine what week the page will start on.  
 For Example:  
   
