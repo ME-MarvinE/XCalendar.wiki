@@ -14,8 +14,7 @@ You can change the time unit the calendar navigates in by changing the `Navigati
 You can change the amount the forwards and backwards arrows navigate by by changing the `BackwardsNavigationAmount` and `ForwardsNavigationAmount` properties.
 
 ### Limiting to a Range
-Navigation can be limited to a specific range of dates by setting `ClampNavigationToDayRange` to `true`.  
-You can modify the range by changing the `DayRangeMinimumDate` and `DayRangeMaximumDate` properties.
+Navigation can be limited to a specific range of dates by setting `ClampNavigationToDayRange` to `true` and changing the `DayRangeMinimumDate` and `DayRangeMaximumDate` properties.
 
 ### Looping
 You can specify the behaviour of the Calendar when trying to navigate outside the bounds of the day range by changing the `NavigationLoopMode` property.
