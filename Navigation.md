@@ -29,7 +29,7 @@ You can specify the behaviour of the Calendar when trying to navigate outside th
 | ----------- | -----| ------------|
 | NavigatedDate | `DateTime` | The date the calendar is currently navigated to.  |
 | NavigateCalendarCommand | `ICommand`<br/>*(Readonly Property)* | The command used to navigate the calendar.<br/>Calls `NavigateCalendar` internally which takes a parameter of type `int` indicating how many of the `NavigationTimeUnit` to navigate by.  |
-| NavigationTimeUnit | `NavigationTimeUnit` | The time unit the `NavigatedDate` will change by when navigating.<br/> `None` Do nothing when navigating.<br/> `Day` Navigate by a day.<br/> `Week` Navigate by a week.<br/> `Month` Navigate by a month.<br/> `Year` Navigate by a year.
+| NavigationTimeUnit | `NavigationTimeUnit` | The time unit the `NavigatedDate` will change by when navigating.<br/> `Day` Navigate by a day.<br/> `Week` Navigate by a week.<br/> `Month` Navigate by a month.<br/> `Year` Navigate by a year.
 | ForwardsNavigationAmount| `int` | The number of `NavigationTimeUnit` to navigate by when navigating forwards. |
 | BackwardsNavigationAmount| `int` | The number of `NavigationTimeUnit` to navigate by when navigating backwards. |
 | DayRangeMinimumDate| `DateTime` | The inclusive lower bound of the 'Day Range'. |
