@@ -47,8 +47,8 @@ StartOfWeek of Wednesday
 The `PageStartMode` can be set in order to determine what week the page will start on.  
 For Example:  
   
-* If you had `Rows` set to 1 you would probably want the to set it to `PageStartMode.Week` because `PageStartMode.FirstDayOfMonth` would only ever display the first week of the `NavigatedDate`'s month.
-* If you had `Rows` set to 6 you would probably want to set it to `PageStartMode.FirstDayOfMonth` because `PageStartMode.FirstDayOfYear` would only ever display the first 6 weeks of the `NavigatedDate`'s year.
+* If you had `Rows` set to 1, `PageStartMode.FirstDayOfMonth` would only ever display the first week of the `NavigatedDate`'s month.
+* If you had `Rows` set to 6, `PageStartMode.FirstDayOfYear` would only ever display the first 6 weeks of the `NavigatedDate`'s year.
 
 # Properties
 | Property | Type | Description |
