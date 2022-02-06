@@ -35,9 +35,9 @@
 | DayPadding | `Thickness`| The `Padding` of each day in the MonthView. |
 | DayCornerRadius| `float`| The `CornerRadius` of each day in the MonthView. |
 | DayHasShadow | `bool`| Whether each day in the MonthView has a shadow or not. |
-| Day[[State]](#calendardayview-states)TextColor | `Color`| The `TextColor` of a day in the MonthView when it is in the [[State]](#calendardayview-states) state. |
-| Day[[State]](#calendardayview-states)BackgroundColor | `Color`| The `BackgroundColor` of a day in the MonthView when it is in the [[State]](#calendardayview-states) state. |
-| Day[[State]](#calendardayview-states)BorderColor | `Color`| The `BorderColor` of a day in the MonthView when it is in the [[State]](#calendardayview-states) state. |
+| Day[[State]](#day-states)TextColor | `Color`| The `TextColor` of a day in the MonthView when it is in the [[State]](#day-states) state. |
+| Day[[State]](#day-states)BackgroundColor | `Color`| The `BackgroundColor` of a day in the MonthView when it is in the [[State]](#day-states) state. |
+| Day[[State]](#day-states)BorderColor | `Color`| The `BorderColor` of a day in the MonthView when it is in the [[State]](#day-states) state. |
 
 ## Day States
 The `CalendarDayView` provides methods and properties for determining whether the following states are `true` or `false`. These are not mutually exclusive:
