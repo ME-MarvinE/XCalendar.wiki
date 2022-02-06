@@ -7,9 +7,7 @@ This is entirely dependent on the [Selection Options](#selection-options)
 Selection can be performed by changing or modifying the `SelectedDates` collection.  
 **Note:** This does not make use of the [Selection Options](#selection-options).    
   
-Selection can also be performed by executing the `ChangeDateSelectionCommand`.  
-  
-Selection can also be performed by calling the `ChangeDateSelection` method. 
+Selection can also be performed by executing the `ChangeDateSelectionCommand` which calls the `ChangeDateSelection` method internally.  
   
 Selection can also be performed by setting the `RangeSelectionStart` and `RangeSelectionEnd` properties. If they are both not null, `CommitRangeSelection` will be called and they will be set back to null.
 
