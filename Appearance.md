@@ -40,7 +40,7 @@
 | Day[[State]](#day-states)BorderColor | `Color`| The `BorderColor` of a day in the MonthView when it is in the [[State]](#day-states) state. |
 
 ## Day States
-The `CalendarDayView` provides methods and properties for determining whether the following states are `true` or `false`. These are not mutually exclusive:
+The `CalendarDayView` provides methods and properties for determining whether the following states are `true` or `false` - These are not mutually exclusive.
 * CurrentMonth
 * OtherMonth (Doesn't have it's own method or property as it is just the opposite of IsCurrentMonth)
 * Today
