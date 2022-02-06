@@ -4,6 +4,7 @@
 | ---------| -----| ----------- |
 | NavigationTemplate | `ControlTemplate` | What the view displaying the navigation should be.<br/>**Useful:** `NavigateCalendarCommand`, `NavigatedDate` |
 | NavigationHeightRequest | `double` | The `HeightRequest` of the NavigationView. |
+| NavigationBackgroundColor | `Color` | The `BackgroundColor` of the NavigationView. |
 | NavigationTextColor | `Color` | The `TextColor` of the `NavigatedDate` text in the NavigationView. |
 | NavigationArrowColor | `Color`| The colour of the arrows in the NavigationView. |
 | NavigationArrowBackgroundColor | `Color` | The `BackgroundColor` of the arrows in the NavigationView. |
