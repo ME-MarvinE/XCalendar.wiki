@@ -9,7 +9,7 @@ I plan to port this to .NET MAUI and maybe even get it into the MAUI Community T
 Follow the discussion [here](https://github.com/CommunityToolkit/Maui/discussions/265).
 
 ## IOS
-I do not have the means to test the plugin on IOS. This means I won't be able to fix IOS specific issues. Any Contributions are appreciated.
+I do not have the means to test the plugin on IOS. This means I won't be able to fix IOS specific issues. Any contributions are appreciated.
 
 
 
