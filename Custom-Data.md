@@ -1,0 +1,2 @@
+The `CalendarView` works by displaying the `Days` property which is just a collection of `CalendarDay`.  
+`CalendarDay` is just a class with a single property `DateTime` that implements INotifyPropertyChanged.
