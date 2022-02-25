@@ -54,7 +54,7 @@ The `CalendarDayView` inherits from [[FramedLabel]].
 | IsOutOfRange | `bool`| If the `DateTime` is outside the `CalendarView`'s `DayRangeMinimumDate` and `DayRangeMaximumDate`. See [[Navigation]]. |
 
 # Day States
-The `CalendarDayView` provides methods and properties for determining whether the following properties are `true` or `false` - **These are not mutually exclusive**. This is to allow more complex customisation using [Data Triggers](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/triggers#data-triggers).
+The `CalendarDayView` provides methods and properties for determining whether the following properties are `true` or `false` - (**These are not mutually exclusive**. This is to allow more complex customisation using [Data Triggers](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/triggers#data-triggers).)
 * IsCurrentMonth
 * IsOtherMonth (Doesn't have it's own method or property as it is just the opposite of IsCurrentMonth)
 * IsToday
