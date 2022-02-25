@@ -18,11 +18,11 @@ In this example:
 
 </ContentPage>
 ``` 
-* "Never" = "Nev"
-* "Gonna" = "Gon"
-* "Give" = "Giv"
-* "You" = "You"
-* "Up" = "Up"
+* "Monday" would give "Mon"
+* "Tuesday" would give "Tue"
+* "Wednesday" would give "Wed"
+* "Thu" would give "Thu"
+* "Fr" would give "Fr"
   
 ## EnumToStringConverter  
   
