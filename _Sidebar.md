@@ -1,6 +1,4 @@
-# XCalendar
-
-## [[Home]]
+# [[Home]]
 ## [[Sample App]]
 ## [[Usage]]
 
