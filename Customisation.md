@@ -1,11 +1,13 @@
-# DayView  
+# DayView
+
+**Visit [[CalendarDayView]] for more details.**
   
 (In CalendarView)  
 | Property | Type | Description |
 | ---------| -----| ----------- |
 | DayTemplate| `DataTemplate` | How an individual `CalendarDay` should be displayed. The `DataTemplate` will be passed a `CalendarDay` which contains the `DateTime` property indicating what date its on. |
 
-### Visit [[CalendarDayView]] for more details.
+
 
 # Navigation  
   
