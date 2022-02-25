@@ -1,3 +1,8 @@
+# Controls  
+_Namespace:_ `XCalendar`  
+### FramedLabel  
+This is just a `Frame` exposing the properties of a `Label` it contains.  
+
 # Extensions  
 _Namespace:_ `XCalendar.Extensions`  
   
@@ -6,11 +11,6 @@ A set of very useful methods for acquiring collections of dates related to a Cal
   
 ### DayOfWeekExtensions
 Contains methods for getting different orders of the days of the week.  
-  
-# Controls  
-_Namespace:_ `XCalendar`  
-### FramedLabel  
-This is just a `Frame` exposing the properties of a `Label` it contains.  
   
 # Converters  
 _Namespace:_ `XCalendar.Converters`  
