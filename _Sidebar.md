@@ -6,16 +6,19 @@
 ## Controls
 
 ### CalendarView
-* #### [[Customisation]]
-* #### [[Navigation]]
-* #### [[Date Selection]]
-* #### [[Displaying Dates]]
+* ### [[Customisation]]
+* ### [[Navigation]]
+* ### [[Date Selection]]
+* ### [[Displaying Dates]]
 
 ### CalendarDayView
-* #### [[CalendarDayView]]
+* ### [[CalendarDayView]]
+
+### FramedLabel
+* ### [[FramedLabel]]
 
 ## Extensions
-* #### [[Extensions]]
+* ### [[Extensions]]
 
 ## Converters
 * ### [[Converters]]
