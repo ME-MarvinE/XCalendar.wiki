@@ -50,8 +50,8 @@ For Example:
 * If you had `Rows` set to 1, `PageStartMode.FirstDayOfMonth` would only ever display the first week of the `NavigatedDate`'s month.
 * If you had `Rows` set to 6, `PageStartMode.FirstDayOfYear` would only ever display the first 6 weeks of the `NavigatedDate`'s year.
 
-The general rule is that your `PageStartMode` should always be smaller than or equal to the `NavigationTimeUnit`.
-
+The general rule is that your `PageStartMode` should always be smaller than or equal to the `NavigationTimeUnit`. You can find more info on this in [[Navigation]]  
+  
 # Properties
 | Property | Type | Description |
 | ----------- | -----| ------------|
