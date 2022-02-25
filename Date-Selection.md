@@ -1,9 +1,7 @@
-# Performing Selection
-
-## From UI
+# From UI
 This is entirely dependent on the [Selection Options](#selection-options)
 
-## From Code
+# From Code
 Selection can be performed by changing or modifying the `SelectedDates` collection.  
 **Note:** This does not make use of the [Selection Options](#selection-options).    
   
@@ -24,7 +22,7 @@ For example:
 
 
 # Events
-## DateSelectionChanged
+### DateSelectionChanged
 This is raised when the `SelectedDates` collection is changed or modified.
 It uses the `DateSelectionChangedEventArgs` which allows you to access the `PreviousSelection` and `CurrentSelection`.
 
