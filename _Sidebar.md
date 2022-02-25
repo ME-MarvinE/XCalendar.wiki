@@ -4,18 +4,18 @@
 
 ## Controls
 
-<details> <summary>CalendarView</summary>
+<details> <summary><b>CalendarView</b></summary>
 
-* [[Customisation]]
-* [[Navigation]]
-* [[Date Selection]]
-* [[Displaying Dates]]
+* **[[Customisation]]**
+* **[[Navigation]]**
+* **[[Date Selection]]**
+* **[[Displaying Dates]]**
 
 </details>
 
-[[CalendarDayView]]  
+**[[CalendarDayView]]**
 
-[[FramedLabel]]  
+**[[FramedLabel]]**
 
 ## [[Extensions]]
 ## [[Converters]]
