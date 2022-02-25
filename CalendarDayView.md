@@ -53,20 +53,6 @@ The `CalendarDayView` inherits from `FramedLabel`. More info in [[Misc]].
 | IsSelected | `bool`| If the `DateTime` is in the `CalendarView`'s `SelectedDates` property. See [[Date Selection]]. |
 | IsOutOfRange | `bool`| If the `DateTime` is outside the `CalendarView`'s `DayRangeMinimumDate` and `DayRangeMaximumDate`. See [[Navigation]]. |
 
-## Default Values
-
-(Excluding colours. Too much typing. View from the source code if needed.)
-
-| Property | Value |
-| ---------| ----- |
-| Text | Binded to the `DateTime` property. |
-| CurrentMonthCommand | Binded to the CalendarView's `UpdateDateSelectionCommand`. |
-| CurrentMonthCommandParameter | Binded to the `DateTime` property. |
-| TodayCommand | Binded to the CalendarView's `UpdateDateSelectionCommand`. |
-| TodayCommandParameter | Binded to the `DateTime` property. |
-| SelectedCommand | Binded to the CalendarView's `UpdateDateSelectionCommand`. |
-| SelectedCommandParameter | Binded to the `DateTime` property. |
-
 # Day States
 The `CalendarDayView` provides methods and properties for determining whether the following properties are `true` or `false` - **These are not mutually exclusive**.
 * IsCurrentMonth
