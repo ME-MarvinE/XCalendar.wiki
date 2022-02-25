@@ -1,17 +1,19 @@
 # [[Home]]
+* [[Sample App]]
+* [[Usage]]
 
-# CalendarView
+# Controls
+
+## CalendarView
 * [[Customisation]]
 * [[Navigation]]
 * [[Date Selection]]
 * [[Displaying Dates]]
 
-# Controls
+## [[CalendarDayView]]
 
 # Extensions
 
 # Converters
 
-# [[Sample App]]
 
-# [[Usage]]
