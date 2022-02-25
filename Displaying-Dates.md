@@ -6,8 +6,8 @@ You can set how many rows you want to display by setting the `Rows` property.
 The amount of rows can be automatically calculated based on the month by setting `AutoRows` to `true`.  
 To make sure that the amount of rows displayed is the same for each month, `AutoRowsIsConsistent` can be set to `true`.
 For example:  
-* When `StartOfWeek` is Monday. The highest number of rows a month can have in 2022 is January, May, or October with 6. So despite other months needing less rows (Such as June needing 5), 6 rows will be shown for them too.
-* When `StartOfWeek` is Monday. The highest number of rows a month can have in 2021 is May or August with 6. So despite other months needing less rows (Such as February needing 4), 6 rows will be shown for them too.
+* When `StartOfWeek` is Monday, the highest number of rows a month can have in 2022 is January, May, or October with 6. So despite other months needing less rows (Such as June needing 5), 6 rows will be shown for them too.
+* When `StartOfWeek` is Monday, the highest number of rows a month can have in 2021 is May or August with 6. So despite other months needing less rows (Such as February needing 4), 6 rows will be shown for them too.
 
 **Note:** `AutoRows` must be set *before* `Rows` so that the calendar initialises the page correctly with the given `Rows` value.
   
@@ -26,21 +26,21 @@ You can specify a custom list of `DayOfWeek` to display on the calendar by chang
 **This is purely visual**. The calendar first determines what dates to display based on the `StartOfWeek`, then it applies the `CustomDayNamesOrder` to the result. For example:  
 When CustomDayNamesOrder is Sunday, Saturday, Friday, Thursday, Wednesday, Tuesday, Monday. The first row of February would be
 ```
-StartOfWeek of Monday
-31st-Jan, 1st-Feb, 2nd-Feb, 3rd-Feb, 4th-Feb, 5th-Feb, 6th-Feb Without.
-6th-Feb, 5th-Feb, 4th-Feb, 3rd-Feb, 2nd-Feb, 1st-Feb, 31st-Jan With.
+With a StartOfWeek of Monday:
+31st-Jan, 1st-Feb, 2nd-Feb, 3rd-Feb, 4th-Feb, 5th-Feb, 6th-Feb Normally.
+6th-Feb, 5th-Feb, 4th-Feb, 3rd-Feb, 2nd-Feb, 1st-Feb, 31st-Jan With CustomDayNamesOrder.
 ```
 
 ```
-StartOfWeek of Sunday
-30th-Jan, 31st-Jan, 1st-Feb, 2nd-Feb, 3rd-Feb, 4th-Feb, 5th-Feb Without.
-30th-Jan, 5th-Feb, 4rd-Feb, 3nd-Feb, 2nd-Feb, 1st-Feb, 31st-Jan With.
+With a StartOfWeek of Sunday:
+30th-Jan, 31st-Jan, 1st-Feb, 2nd-Feb, 3rd-Feb, 4th-Feb, 5th-Feb Normally.
+30th-Jan, 5th-Feb, 4rd-Feb, 3nd-Feb, 2nd-Feb, 1st-Feb, 31st-Jan With CustomDayNamesOrder.
 ```
 
 ```
-StartOfWeek of Wednesday
-26th-Jan, 27th-Jan, 28th-Jan, 29th-Jan, 30th-Jan, 31st-Jan, 1st-Feb Without.
-30th-Jan, 29th-Jan, 28th-Jan, 27th-Jan, 26th-Jan, 1st-Feb, 31st-Jan With.
+With a StartOfWeek of Wednesday:
+26th-Jan, 27th-Jan, 28th-Jan, 29th-Jan, 30th-Jan, 31st-Jan, 1st-Feb Normally.
+30th-Jan, 29th-Jan, 28th-Jan, 27th-Jan, 26th-Jan, 1st-Feb, 31st-Jan With CustomDayNamesOrder.
 ```
   
 ## Page Start Mode
