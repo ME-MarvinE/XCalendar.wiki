@@ -35,7 +35,7 @@ Barebones implementation:
   
 # Properties
 
-The `CalendarDayView` inherits from `FramedLabel`. More info in [[Misc]].
+The `CalendarDayView` inherits from [[FramedLabel]].
 
 | Property | Type | Description |
 | ---------| -----| ----------- |
