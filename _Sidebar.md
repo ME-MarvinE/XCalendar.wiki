@@ -1,13 +1,19 @@
-# [[Home]]
+# XCalendar
+
+## [[Home]]
+## [[Sample App]]
+## [[Usage]]
 
 # Controls
 
-## CalendarView
+<details> <summary>CalendarView</summary>
+
 * ### [[Customisation]]
 * ### [[Navigation]]
 * ### [[Date Selection]]
 * ### [[Displaying Dates]]
 
+</details>
 
 ## CalendarDayView
 * ### [[CalendarDayView]]
@@ -17,5 +23,3 @@
 
 # [[Extensions]]
 # [[Converters]]
-# [[Sample App]]
-# [[Usage]]
