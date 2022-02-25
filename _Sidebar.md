@@ -3,21 +3,21 @@
 * ### [[Sample App]]
 * ### [[Usage]]
 
-# Controls
+## Controls
 
-## CalendarView
-* ### [[Customisation]]
-* ### [[Navigation]]
-* ### [[Date Selection]]
-* ### [[Displaying Dates]]
+### CalendarView
+* #### [[Customisation]]
+* #### [[Navigation]]
+* #### [[Date Selection]]
+* #### [[Displaying Dates]]
 
-## CalendarDayView
-* ### [[CalendarDayView]]
+### CalendarDayView
+* #### [[CalendarDayView]]
 
-# Extensions
-* ### [[Extensions]]
+## Extensions
+* #### [[Extensions]]
 
-# Converters
+## Converters
 * ### [[Converters]]
 
 
