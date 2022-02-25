@@ -4,12 +4,25 @@ Truncates the end of the binded string until its length is equal to the number s
 
 In this example:
 ```xaml
-<Label Text="{Binding StartOfWeekString, Converter={StaticResource StringCharLimitConverter}, ConverterParameter=3}"/>
+<ContentPage 
+    xmlns="http://xamarin.com/schemas/2014/forms" 
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" 
+    x:Class="XCalendarSample.Views.MainPage"
+    xmlns:xcConverters="clr-namespace:XCalendar.Converters;assembly=XCalendar">
+
+    <ContentPage.Resources>
+        <xcConverters:StringCharLimitConverter x:Key="StringCharLimitConverter"/>
+    </ContentPage.Resources>
+
+    <Label Text="{Binding MyString, Converter={StaticResource StringCharLimitConverter}, ConverterParameter=3}"/>
+
+</ContentPage>
 ``` 
-* "Monday" would give "Mon"
-* "Tuesday" would give "Tue"
-* "Wednesday" would give "Wed"
-* "Th" would give "Th"
+* "Never" = "Nev"
+* "Gonna" = "Gon"
+* "Give" = "Giv"
+* "You" = "You"
+* "Up" = "Up"
   
 ## EnumToStringConverter  
   
