@@ -14,13 +14,13 @@ Selection can also be performed by setting the `RangeSelectionStart` and `RangeS
 
 # Selection Options
 How the user can choose a date to select is dependent on the `SelectionType` property.<br/>
-What happens when the user has chosen a date to select is dependent on the `SelectionMode` property.<br/><br/>
+What happens when the user has chosen a date to select is dependent on the `SelectionAction` property.<br/><br/>
 
-Different combinations of the `SelectionType` and `SelectionMode` properties can be used to define specific behaviours for selecting dates.  
+Different combinations of the `SelectionType` and `SelectionAction` properties can be used to define specific behaviours for selecting dates.  
 For example:  
-* `SelectionType.Single` + `SelectionMode.Replace` will acheive traditional single selection.
-* `SelectionType.Single` + `SelectionMode.Modify` will acheive traditional multiple selection.
-* `SelectionType.Range` + `SelectionMode.Replace` will acheive traditional range selection.
+* `SelectionType.Single` + `SelectionAction.Replace` will achieve traditional single selection.
+* `SelectionType.Single` + `SelectionAction.Modify` will achieve traditional multiple selection.
+* `SelectionType.Range` + `SelectionAction.Replace` will achieve traditional range selection.
 
 
 # Events
@@ -33,7 +33,7 @@ It uses the `DateSelectionChangedEventArgs` which allows you to access the `Prev
 | ----------- | -----| ------------|
 | ChangeDateSelectionCommand | `ICommand`<br/>*(Readonly Property)* | Calls the `ChangeDateSelection` method internally. Takes a parameter of type `DateTime` specifying what date should be used to perform selection. |
 | SelectionType | `SelectionType` | Defines how the user is able to select dates.<br/><br/>`SelectionType.None` Tapping on a date does nothing.<br/>`SelectionType.Single` The user can tap on a date to perform selection on.<br/> `SelectionType.Range` The user can specify a range of dates to perform selection on. The user can tap on a date to specify the start of the range (The user can tap on the start date again to remove it), then tap on another date to specify the end of the range which then triggers selection for all the dates in the range inclusive. |
-| SelectionMode | `SelectionMode` | Defines what happens when a date is selected via the `ChangeDateSelection` or `CommitRangeSelection` methods.<br/><br/>`SelectionMode.Add` The dates will be added to the selection if not already present.<br/>`SelectionMode.Remove` The dates will be removed from the selection if present.<br/>`SelectionMode.Modify` Performs both `SelectionMode.Add` and `SelectionMode.Remove` on the selection.<br/>`SelectionMode.Replace` Will replace the current selection with the dates if they are not the same. |
+| SelectionAction | `SelectionAction` | Defines what happens when a date is selected via the `ChangeDateSelection` or `CommitRangeSelection` methods.<br/><br/>`SelectionMode.Add` The dates will be added to the selection if not already present.<br/>`SelectionAction.Remove` The dates will be removed from the selection if present.<br/>`SelectionAction.Modify` Performs both `SelectionAction.Add` and `SelectionAction.Remove` on the selection.<br/>`SelectionAction.Replace` Will replace the current selection with the dates if they are not the same. |
 | RangeSelectionStart | `DateTime?` | The start of the range of dates to perform selection on inclusive.<br/>If `RangeSelectionStart` and `RangeSelectionEnd` are not null, `CommitRangeSelection` will be called and their values will be set back to null. |
 | RangeSelectionEnd | `DateTime?` | The end of the range of dates to perform selection on inclusive.<br/>If `RangeSelectionStart` and `RangeSelectionEnd` are not null, `CommitRangeSelection` will be called and their values will be set back to null. |
 | DateSelectionChanged | `Event<DateSelectionChangedEventArgs>` | The event raised when `SelectedDates` is changed or modified. The `DateSelectionChangedEventArgs` expose the `PreviousSelection` and `CurrentSelection` properties.<br/><br/>**Note** `DateSelectionChanged` will still be called if the collection contains the same elements but in a different order. Having duplicates may also cause unexpected behaviour. |
