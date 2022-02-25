@@ -1,6 +1,4 @@
-# Misc  
-  
-## Extensions  
+# Extensions  
 Namespace: `XCalendar.Extensions`  
   
 #### DateTimeExtensions
@@ -9,12 +7,12 @@ A set of very useful methods for acquiring collections of dates related to a Cal
 #### DayOfWeekExtensions
 Contains methods for getting different orders of the days of the week.  
   
-## Controls  
+# Controls  
 Namespace: `XCalendar`  
 #### FramedLabel  
 This is just a `Frame` exposing the properties of a `Label` it contains.  
   
-## Converters  
+# Converters  
 Namespace: `XCalendar.Converters`  
 #### StringCharLimitConverter  
 Truncates the end of the binded string until its length is equal to the number specified in the ConverterParameter. Useful for displaying days of the week.  
