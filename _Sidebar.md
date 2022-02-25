@@ -4,22 +4,20 @@
 ## [[Sample App]]
 ## [[Usage]]
 
-# Controls
+## Controls
 
 <details> <summary>CalendarView</summary>
 
-* ### [[Customisation]]
-* ### [[Navigation]]
-* ### [[Date Selection]]
-* ### [[Displaying Dates]]
+* [[Customisation]]
+* [[Navigation]]
+* [[Date Selection]]
+* [[Displaying Dates]]
 
 </details>
 
-## CalendarDayView
-* ### [[CalendarDayView]]
+[[CalendarDayView]]  
 
-## FramedLabel
-* ### [[FramedLabel]]
+[[FramedLabel]]  
 
-# [[Extensions]]
-# [[Converters]]
+## [[Extensions]]
+## [[Converters]]
