@@ -68,7 +68,7 @@ The `CalendarDayView` inherits from `FramedLabel`. More info in [[Misc]].
 | SelectedCommandParameter | Binded to the `DateTime` property. |
 
 # Day States
-The `CalendarDayView` provides methods and properties for determining whether the following properties are `true` or `false` - **These are not mutually exclusive themselves**.
+The `CalendarDayView` provides methods and properties for determining whether the following properties are `true` or `false` - **These are not mutually exclusive**.
 * IsCurrentMonth
 * IsOtherMonth (Doesn't have it's own method or property as it is just the opposite of IsCurrentMonth)
 * IsToday
