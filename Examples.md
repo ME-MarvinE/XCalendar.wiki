@@ -105,7 +105,10 @@ Example is inside a [skeleton](#skeleton).
                         <Setter Property="CurrentMonthTextColor" Value="Black">
 
                         <Style.Triggers>
-                             <DataTrigger TargetType="{x:Type xc:CalendarDayView}" Binding="{Binding IsToggled, Source={x:Reference DarkModeSwitch}}" Value="True">
+                            <DataTrigger
+                                 TargetType="{x:Type xc:CalendarDayView}"
+                                 Binding="{Binding IsToggled, Source={x:Reference DarkModeSwitch}}"
+                                 Value="True">
                                     <Setter Property="CurrentMonthBackgroundColor" Value="Black">
                                 <Setter Property="CurrentMonthTextColor" Value="White">
                             </DataTrigger>
