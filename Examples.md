@@ -1,4 +1,4 @@
-### More complex examples can be found in the sample app by navigating to the 'Examples' page from the flyout menu.
+### More complex examples can be found in the [[Sample App]] by navigating to the 'Examples' page from the flyout menu.
 
 
 ## Individual Days
