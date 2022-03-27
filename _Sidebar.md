@@ -1,5 +1,4 @@
 # [[Home]]
-## [[Sample App]]
 ## [[Usage]]
 ## [[Sample App]]
 
