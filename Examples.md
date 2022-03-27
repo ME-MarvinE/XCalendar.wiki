@@ -19,7 +19,7 @@ The following examples have this structure:
 </ContentPage>
 ```
 
-### Changing the `BackgroundColor` and `TextColor` and `BorderColor` of a selected day:
+### Changing the `BackgroundColor`, `TextColor`, `BorderColor` of a selected day:
 Example is inside a [skeleton](#skeleton).
 ```xaml
 <xc:CalendarView x:Name="MainCalendarView">
