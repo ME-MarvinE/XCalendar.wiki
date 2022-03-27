@@ -2,7 +2,7 @@
 
 
 ## Individual Days
-If you want to change the properties of an individual day in any way, you can set the `CalendarDayView.DayTemplate` property. Most often this will be a [[CalendarDayView]].
+Changing the properties of an individual day can be done by setting the `CalendarDayView.DayTemplate` property. Most often this will be a [[CalendarDayView]].
 
 ### Skeleton
 The following examples have this structure:
@@ -39,7 +39,7 @@ Example is inside a [skeleton](#skeleton).
 ```
 
 
-### Changing the `BackgroundColor` and `TextColor` and `BorderColor` of a normal day:
+### Changing the `BackgroundColor`, `TextColor`, `BorderColor` of a normal day:
 Example is inside a [skeleton](#skeleton).
 ```xaml
 <xc:CalendarView x:Name="MainCalendarView">
@@ -58,7 +58,7 @@ Example is inside a [skeleton](#skeleton).
 </xc:CalendarView>
 ```
 
-### Changing the `BackgroundColor` and `TextColor` and `BorderColor` of multiple states of days
+### Changing the `BackgroundColor`, `TextColor`, `BorderColor` of multiple states of days
 Example is inside a [skeleton](#skeleton).
 ```xaml
 <xc:CalendarView x:Name="MainCalendarView">
@@ -86,7 +86,7 @@ Example is inside a [skeleton](#skeleton).
 </xc:CalendarView>
 ```
 
-### Changing the `BackgroundColor` and `TextColor` and `BorderColor` of a selected day using custom logic ([Data Triggers](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/triggers#data-triggers))
+### Changing the `BackgroundColor`, `TextColor` of a selected day using custom logic ([Data Triggers](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/triggers#data-triggers))
 Example is inside a [skeleton](#skeleton).
 ```xaml
 <Switch x:Name="DarkModeSwitch"/>
