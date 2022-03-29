@@ -53,7 +53,7 @@ Example is inside a [skeleton](#skeleton).
                 CurrentMonthBorderColor="Blue"
                 CurrentMonthTextColor="White"/>
         </DataTemplate>
-    <xc:CalendarView.DayTemplate>
+    </xc:CalendarView.DayTemplate>
 
 </xc:CalendarView>
 ```
@@ -75,13 +75,13 @@ Example is inside a [skeleton](#skeleton).
                 OtherMonthBorderColor="Transparent"
                 OtherMonthTextColor="Transparent"
                 TodayBackgroundColor="Gray"
-                TodayMonthBorderColor="Pink"
+                TodayBorderColor="Pink"
                 TodayTextColor="White"
                 OutOfRangeBackgroundColor="Transparent"
                 OutOfRangeBorderColor="Red"
                 OutOfRangeTextColor="Red"/>
         </DataTemplate>
-    <xc:CalendarView.DayTemplate>
+    </xc:CalendarView.DayTemplate>
 
 </xc:CalendarView>
 ```
