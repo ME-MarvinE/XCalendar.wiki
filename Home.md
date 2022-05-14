@@ -7,7 +7,7 @@ XCalendar is a plugin for Xamarin Forms providing a completely customisable cale
 Check out the resources linked in the sidebar.
 
 ## MAUI
-I plan to port this to .NET MAUI once it's released and maybe even get it into the MAUI Community Toolkit.
+I plan to get this into the MAUI Community Toolkit.
 Follow the discussion [here](https://github.com/CommunityToolkit/Maui/discussions/265).
 
 ## IOS
