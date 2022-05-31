@@ -12,6 +12,7 @@ The `CalendarDayView` inherits from [[FramedLabel]].
 | [[State]](#day-states)BorderColor | `Color`| The `BorderColor` to use when it is in the [[State]](#day-states) state. |
 | [[State]](#day-states)Command | `ICommand`| The command to execute when tapping on a day in the [[State]](#day-states) state. |
 | [[State]](#day-states)CommandParameter | `object`| The parameter of the command used when tapping on a day in the [[State]](#day-states) state. |
+| IsDayState[[State]](#day-states) | `bool`| A boolean indicating if [`DayState`](#DayState) is set to [[State]](#day-states). |
 | Command | `ICommand`| The current command to execute when tapped. (Using XCT's TouchEffect.) |
 | CommandParameter | `object`| The current CommandParameter of the command used when tapped. (Using XCT's TouchEffect.) |
 | IsCurrentMonth | `object`| If the `DateTime` is in the same month as the `CalendarView's` `NavigatedDate` property. See [[Navigation]]. |
