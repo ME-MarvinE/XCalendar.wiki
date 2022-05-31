@@ -5,7 +5,7 @@ The `CalendarDayView` inherits from [[FramedLabel]].
 
 | Property | Type | Description |
 | ---------| -----| ----------- |
-| CalendarView | `CalendarView`| The `CalendarView` the view is linked to. This is used for default implementation e.g determining if it is selected, if its out of range or determining when to redraw the view. |
+| CalendarView | `CalendarView`| The [`CalendarView`](CalendarView) the view is linked to. This is used for default implementation e.g determining if it is selected, if its out of range or determining when to redraw the view. |
 | DateTime | `DateTime`| The date the view represents. |
 | [[State]](#day-states)TextColor | `Color`| The `TextColor` to use when it is in the [[State]](#day-states) state. |
 | [[State]](#day-states)BackgroundColor | `Color`| The `BackgroundColor` to use when it is in the [[State]](#day-states) state. |
