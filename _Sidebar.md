@@ -4,7 +4,11 @@
 
 ## Controls
 
-<details> <summary><b>CalendarView</b></summary>
+**[[CalendarView]]**
+
+**[[CalendarDayView]]**
+
+**[[FramedLabel]]**
 
 * **[[Customisation]]**
     * **[[Examples]]**
@@ -13,10 +17,6 @@
 * **[[Displaying Dates]]**
 
 </details>
-
-**[[CalendarDayView]]**
-
-**[[FramedLabel]]**
 
 ## [[Extensions]]
 ## [[Converters]]
