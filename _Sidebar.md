@@ -1,6 +1,6 @@
 # [[Home]]
-### [[Usage]]
-### [[Sample App]]
+* ### [[Usage]]
+* ### [[Sample App]]
 
 # Controls
 
