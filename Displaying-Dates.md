@@ -48,18 +48,4 @@ For Example:
 * If you had `Rows` set to 1, `PageStartMode.FirstDayOfMonth` would only ever display the first week of the `NavigatedDate`'s month.
 * If you had `Rows` set to 6, `PageStartMode.FirstDayOfYear` would only ever display the first 6 weeks of the `NavigatedDate`'s year.
 
-The general rule is that your `PageStartMode` should always be smaller than or equal to the `NavigationTimeUnit`. You can find more info on this in [[Navigation]]  
-  
-# Properties
-| Property | Type | Description |
-| ----------- | -----| ------------|
-| Rows| `int` | The number of rows to display. Each row represents one week.  |
-| AutoRows| `bool` | Whether the calendar should automatically determine the minimum number of rows needed to display the month or not. |
-| AutoRowsIsConsistent| `bool` | Determines if the `AutoRows` property should display the same number of rows throughout each month in the year.  |
-| StartOfWeek | `DayOfWeek` | The day of the week that will be considered as the start of the week. |
-| DayNamesOrder | `ReadOnlyObservableCollection<DayOfWeek>`<br/> *(Readonly BindableProperty)* | The order that the days of the week are currently displayed in. This can either be the value of `StartOfWeekDayNamesOrder` or `CustomDayNamesOrder`. |
-| StartOfWeekDayNamesOrder  | `ReadOnlyObservableCollection<DayOfWeek>`<br/> *(Readonly BindableProperty)* | The order the days of week are in based on the `StartOfWeek` property. |
-| CustomDayNamesOrder | `ObservableRangeCollection<DayOfWeek>` | The days of the week to display when `UseCustomDayNamesOrder` is set to `true`. |
-| UseCustomDayNamesOrder | `bool` | Determines if the calendar should display the `CustomDayNamesOrder` or the `StartOfWeekDayNamesOrder`.  |
-| PageStartMode | `PageStartMode` | How the calendar will use the `NavigatedDate` to generate the first date in the page (and therefore the subsequent sequence of dates).<br/><br/>`FirstDayOfWeek` Use the first date in `NavigatedDate`'s Week.<br/> `FirstDayOfMonth` Use the first date in the first week of `NavigatedDate`'s Month.<br/> `FirstDayOfYear` Use the first date in the first week of `NavigatedDate`'s Year.<br/>  |
-| Days | `ReadOnlyObservableCollection<CalendarDay>`<br/> *(Readonly BindableProperty)* | The days currently displayed by the calendar.<br/><br/>**Note:** Displayed days != displayed dates.<br/> For example if `DayNamesOrder` is "Monday, Monday, Monday Tuesday" and the row is displaying the week of 10th January 2022 - 16th January 2022, there would be 4 **days** displayed but only 2 **dates** displayed: 10th January 2022 and 11th January 2022. |
+The general rule is that your `PageStartMode` should always be smaller than or equal to the `NavigationTimeUnit`. You can find more info on this in [[Navigation]]
