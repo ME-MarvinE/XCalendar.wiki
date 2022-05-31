@@ -17,8 +17,7 @@ The `CalendarDayView` inherits from [[FramedLabel]].
 | Command | `ICommand`| The current command to execute when tapped. (Using XCT's TouchEffect.) |
 | CommandParameter | `object`| The current CommandParameter of the command used when tapped. (Using XCT's TouchEffect.) |
 | IsCurrentMonth | `bool`| The value used to determine if the CalendarDayView can be in the DayState.CurrentMonth or DayState.OtherMonth [[DayState]](#DayState). <br/><br/> Default: If the `DateTime` is in the same month as the `CalendarView's` `NavigatedDate` property. See [[Navigation]]. |
-| IsToday | `bool`| The value used to determine if the CalendarDayView can be in the DayState.Today[[DayState]](#DayState). <br/><br/>
-Default: If the `DateTime`'s date is equal to the `CalendarView`'s `TodayDate` property. See [[Navigation]]. |
+| IsToday | `bool`| The value used to determine if the CalendarDayView can be in the DayState.Today[[DayState]](#DayState). <br/><br/> Default: If the `DateTime`'s date is equal to the `CalendarView`'s `TodayDate` property. See [[Navigation]]. |
 | IsSelected | `bool`| The value used to determine if the CalendarDayView can be in the DayState.Selected [[DayState]](#DayState). <br/><br/> Default: If the `DateTime` is in the `CalendarView`'s `SelectedDates` property. See [[Date Selection]]. |
 | IsInvalid | `bool`| The value used to determine if the CalendarDayView can be in the DayState.Invalid [[DayState]](#DayState). <br/><br/> Default: If the `DateTime` is outside the `CalendarView`'s `DayRangeMinimumDate` and `DayRangeMaximumDate`. See [[Navigation]]. |
 
