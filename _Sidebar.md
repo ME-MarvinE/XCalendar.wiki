@@ -1,22 +1,22 @@
 # [[Home]]
-# [[Usage]]
-# [[Sample App]]
+### [[Usage]]
+### [[Sample App]]
 
 # Controls
 
-* # **[[CalendarView]]**
+* ### **[[CalendarView]]**
   * **[[Customising CalendarView]]**
 
-* **[[CalendarDayView]]**
+* ### **[[CalendarDayView]]**
   * **[[Customising CalendarDayView]]**
 
-* **[[FramedLabel]]**
+* ### **[[FramedLabel]]**
 
 # Guides
-* **[[Examples]]**
-* **[[Navigation]]**
-* **[[Date Selection]]**
-* **[[Displaying Dates]]**
+* ### **[[Examples]]**
+* ### **[[Navigation]]**
+* ### **[[Date Selection]]**
+* ### **[[Displaying Dates]]**
 
 </details>
 
