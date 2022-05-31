@@ -6,7 +6,7 @@ XCalendar is a plugin for [Xamarin Forms](https://github.com/xamarin/Xamarin.For
 The wiki is tailored to the Xamarin Forms version.
   
 
-Use the sidebar to navigate the wiki.
+Use the sidebar to navigate.
 
 ## MAUI
 I plan to get this into the [MAUI Community Toolkit](https://github.com/CommunityToolkit/Maui).
