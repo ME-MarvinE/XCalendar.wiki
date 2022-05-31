@@ -4,13 +4,13 @@
 
 ## Controls
 
-### **[[CalendarView]]**
-* **[[Customising CalendarView]]**
+* **[[CalendarView]]**
+  * **[[Customising CalendarView]]**
 
-### **[[CalendarDayView]]**
-* **[[Customising CalendarDayView]]**
+* **[[CalendarDayView]]**
+  * **[[Customising CalendarDayView]]**
 
-### **[[FramedLabel]]**
+* **[[FramedLabel]]**
 
 ## Guides
 * **[[Examples]]**
