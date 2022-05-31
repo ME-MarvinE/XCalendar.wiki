@@ -2,16 +2,6 @@
 * ### [[Usage]]
 * ### [[Sample App]]
 
-# Controls
-
-* ### **[[CalendarView]]**
-  * **[[Customising CalendarView]]**
-
-* ### **[[CalendarDayView]]**
-  * **[[Customising CalendarDayView]]**
-
-* ### **[[FramedLabel]]**
-
 # Guides
 * ### **[[Examples]]**
 * ### **[[Navigation]]**
@@ -22,3 +12,13 @@
 
 # [[Extensions]]
 # [[Converters]]
+
+# Controls
+
+* ### **[[CalendarView]]**
+  * **[[Customising CalendarView]]**
+
+* ### **[[CalendarDayView]]**
+  * **[[Customising CalendarDayView]]**
+
+* ### **[[FramedLabel]]**
