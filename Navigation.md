@@ -21,17 +21,3 @@ Navigation can be limited to a specific range of dates by setting `ClampNavigati
 
 ### Looping
 You can specify the behaviour of the Calendar when trying to navigate outside the bounds of the day range by changing the `NavigationLoopMode` property.
-
-# Properties
-| Property | Type | Description |
-| ----------- | -----| ------------|
-| NavigatedDate | `DateTime` | The date the calendar is currently navigated to.  |
-| TodayDate | `DateTime` | The date the calendar will treat as 'Today'.  |
-| NavigateCalendarCommand | `ICommand`<br/>*(Readonly Property)* | The command used to navigate the calendar.<br/>Calls `NavigateCalendar` internally which takes a parameter of type `int` indicating how many of the `NavigationTimeUnit` to navigate by.  |
-| NavigationTimeUnit | `NavigationTimeUnit` | The time unit the `NavigatedDate` will change by when navigating.<br/><br/>`Day` Navigate by a day.<br/>`Week` Navigate by a week.<br/>`Month` Navigate by a month.<br/>`Year` Navigate by a year.
-| ForwardsNavigationAmount| `int` | The number of `NavigationTimeUnit` to navigate by when navigating forwards. |
-| BackwardsNavigationAmount| `int` | The number of `NavigationTimeUnit` to navigate by when navigating backwards. |
-| DayRangeMinimumDate| `DateTime` | The inclusive lower bound of the 'Day Range'. |
-| DayRangeMaximumDate| `DateTime` | The inclusive upper bound of the 'Day Range'. |
-| ClampNavigationToDayRange | `bool` | Determines whether to treat `DayRangeMinimumDate` and `DayRangeMaximumDate` as the bounds for navigation as opposed to `DateTime.MinValue` and `DateTime.MaxValue`. |
-| NavigationLoopMode | `NavigationLoopMode` | The behaviour of the calendar when navigating outside the allowed range.<br/><br/>`DontLoop` Don't loop.<br/>`LoopMinimum` Loop to the upper bound when navigating past the lower bound.<br/>`LoopMaximum` Loop to the lower bound when navigating past the upper bound.<br/>`LoopMiniumAndMaximum` Loop as defined in both `LoopMinimum` and `LoopMaximum`.<br/> |
