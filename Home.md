@@ -3,7 +3,7 @@
 XCalendar is a plugin for [Xamarin Forms](https://github.com/xamarin/Xamarin.Forms) and [.NET MAUI](https://github.com/dotnet/maui) providing a completely customisable calendar control with complex functionality.
   
 
-The wiki's examples are done in Xamarin Forms unless stated otherwise.  
+The wiki is tailored to the Xamarin Forms version.
   
 
 Use the sidebar to navigate the wiki.
