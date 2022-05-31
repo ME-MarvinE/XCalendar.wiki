@@ -1,4 +1,4 @@
-# Properties
+## Properties
 
 The `CalendarDayView` inherits from [[FramedLabel]].
 
