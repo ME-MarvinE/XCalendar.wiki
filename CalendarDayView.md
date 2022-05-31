@@ -20,21 +20,3 @@ The `CalendarDayView` inherits from [[FramedLabel]].
 | IsToday | `bool`| The value used to determine if the CalendarDayView can be in the `DayState.Today` [DayState](#DayState). <br/><br/> Default: If the [`DateTime`](#DateTime)'s date is equal to the CalendarView's [`TodayDate`](https://github.com/ME-MarvinE/XCalendar/wiki/CalendarView/#TodayDate) property. |
 | IsSelected | `bool`| The value used to determine if the CalendarDayView can be in the `DayState.Selected` [DayState](#DayState). <br/><br/> Default: If the [`DateTime`](#DateTime) is in the CalendarView's [`SelectedDates`](https://github.com/ME-MarvinE/XCalendar/wiki/CalendarView/#SelectedDates) property. |
 | IsInvalid | `bool`| The value used to determine if the CalendarDayView can be in the `DayState.Invalid` [DayState](#DayState). <br/><br/> Default: If the [`DateTime`](#DateTime) is outside the CalendarView's [`DayRangeMinimumDate`](https://github.com/ME-MarvinE/XCalendar/wiki/CalendarView/#DayRangeMinimumDate) and [`DayRangeMaximumDate`](https://github.com/ME-MarvinE/XCalendar/wiki/CalendarView/#DayRangeMaximumDate). |
-
-# Day States
-The `CalendarDayView` provides methods and properties for determining whether the following properties are `true` or `false` - (**These are not mutually exclusive**. This allows more complex customisation using [Data Triggers](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/triggers#data-triggers).)
-* IsCurrentMonth
-* IsOtherMonth (Doesn't have it's own method or property as it is just the opposite of IsCurrentMonth)
-* IsToday
-* IsInvalid
-* IsSelected
-
-Based on the values of these properties, the `UpdateView` method in the `CalendarDayView` **evaluates an exclusive state** and updates the view with the associated properties.
-
-Each exclusive state has a `BackgroundColor`, `TextColor`, `BorderColor`, `Command`, and `CommandParameter` property to go with it.  
-For Example:
-* `TodayBackgroundColor`
-* `SelectedBorderColor`
-* `InvalidTextColor`
-* `OtherMonthCommand`.
-* `CurrentMonthCommandParameter`.
