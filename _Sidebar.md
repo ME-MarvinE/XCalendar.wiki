@@ -5,7 +5,6 @@
 # Controls
 
 * ### **[[CalendarView]]**
-  * **[[Customising CalendarView]]**
 
 * ### **[[CalendarDayView]]**
   * **[[Customising CalendarDayView]]**
