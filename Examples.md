@@ -2,7 +2,7 @@
 
 
 ## Individual Days
-Changing the properties of an individual day can be done by setting the `CalendarDayView.DayTemplate` property. Most often this will be a [[CalendarDayView]].
+Changing the properties of an individual day can be done by setting the [DayTemplate](https://github.com/ME-MarvinE/XCalendar/wiki/CalendarView/#DayTemplate) property in the CalendarView. Most often this will be a [[CalendarDayView]].
 
 ### Skeleton
 The following examples have this structure:
