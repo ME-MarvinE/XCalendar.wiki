@@ -2,7 +2,7 @@
 
 | Property | Type | Description |
 | ---------| -----| ----------- |
-| ##### DayTemplate| `DataTemplate` | How an individual `CalendarDay` should be displayed. The `DataTemplate` will be passed a `CalendarDay` which contains the `DateTime` property indicating what date its on. |
+| #### DayTemplate| `DataTemplate` | How an individual `CalendarDay` should be displayed. The `DataTemplate` will be passed a `CalendarDay` which contains the `DateTime` property indicating what date its on. |
 | NavigationTemplate | `ControlTemplate` | What the view displaying the navigation should be.<br/>**Useful:** `NavigateCalendarCommand`, `NavigatedDate` |
 | NavigationHeightRequest | `double` | The `HeightRequest` of the NavigationView. |
 | NavigationBackgroundColor | `Color` | The `BackgroundColor` of the NavigationView. |
