@@ -8,18 +8,19 @@ The `CalendarDayView` inherits from [[FramedLabel]].
 | CalendarView | `CalendarView`| The [`CalendarView`](CalendarView) the view is linked to. This is used for default implementation e.g determining if it is selected, if its out of range or determining when to redraw the view. |
 | DateTime | `DateTime`| The date the view represents. |
 | DayState | `DayState `| The exclusive state the CalendarDayView is in. <br/><br/>`DayState.CurrentMonth` <br/>`DayState.OtherMonth` <br/>`DayState.Today` <br/>`DayState.Selected` <br/>`DayState.Invalid` |
-| [[State]](#day-states)TextColor | `Color`| The `TextColor` to use when it is in the [[State]](#day-states) state. |
-| [[State]](#day-states)BackgroundColor | `Color`| The `BackgroundColor` to use when it is in the [[State]](#day-states) state. |
-| [[State]](#day-states)BorderColor | `Color`| The `BorderColor` to use when it is in the [[State]](#day-states) state. |
-| [[State]](#day-states)Command | `ICommand`| The command to execute when tapping on a day in the [[State]](#day-states) state. |
-| [[State]](#day-states)CommandParameter | `object`| The parameter of the command used when tapping on a day in the [[State]](#day-states) state. |
-| IsDayState[[State]](#day-states) | `bool`| A boolean indicating if [`DayState`](#DayState) is set to [[State]](#day-states). |
+| IsDayState[[DayState]](#DayState) | `bool`| A boolean indicating if [`DayState`](#DayState) is in the [[DayState]](#DayState) state. |
+| [[DayState]](#DayState)TextColor | `Color`| The `TextColor` to use when it is in the [[DayState]](#DayState) state. |
+| [[DayState]](#DayState)BackgroundColor | `Color`| The `BackgroundColor` to use when it is in the [[DayState]](#DayState) state. |
+| [[DayState]](#DayState)BorderColor | `Color`| The `BorderColor` to use when it is in the [[DayState]](#DayState) state. |
+| [[DayState]](#DayState)Command | `ICommand`| The command to execute when tapping on a day in the [[DayState]](#DayState) state. |
+| [[DayState]](#DayState)CommandParameter | `object`| The parameter of the command used when tapping on a day in the [[DayState]](#DayState) state. |
 | Command | `ICommand`| The current command to execute when tapped. (Using XCT's TouchEffect.) |
 | CommandParameter | `object`| The current CommandParameter of the command used when tapped. (Using XCT's TouchEffect.) |
-| IsCurrentMonth | `object`| If the `DateTime` is in the same month as the `CalendarView's` `NavigatedDate` property. See [[Navigation]]. |
-| IsToday | `bool`| If the `DateTime`'s date is equal to the `CalendarView`'s `TodayDate` property. See [[Navigation]]. |
-| IsSelected | `bool`| If the `DateTime` is in the `CalendarView`'s `SelectedDates` property. See [[Date Selection]]. |
-| IsInvalid | `bool`| If the `DateTime` is outside the `CalendarView`'s `DayRangeMinimumDate` and `DayRangeMaximumDate`. See [[Navigation]]. |
+| IsCurrentMonth | `bool`| The value used to determine if the CalendarDayView can be in the DayState.CurrentMonth or DayState.OtherMonth [[DayState]](#DayState). <br/><br/> Default: If the `DateTime` is in the same month as the `CalendarView's` `NavigatedDate` property. See [[Navigation]]. |
+| IsToday | `bool`| The value used to determine if the CalendarDayView can be in the DayState.Today[[DayState]](#DayState). <br/><br/>
+Default: If the `DateTime`'s date is equal to the `CalendarView`'s `TodayDate` property. See [[Navigation]]. |
+| IsSelected | `bool`| The value used to determine if the CalendarDayView can be in the DayState.Selected [[DayState]](#DayState). <br/><br/> Default: If the `DateTime` is in the `CalendarView`'s `SelectedDates` property. See [[Date Selection]]. |
+| IsInvalid | `bool`| The value used to determine if the CalendarDayView can be in the DayState.Invalid [[DayState]](#DayState). <br/><br/> Default: If the `DateTime` is outside the `CalendarView`'s `DayRangeMinimumDate` and `DayRangeMaximumDate`. See [[Navigation]]. |
 
 # Day States
 The `CalendarDayView` provides methods and properties for determining whether the following properties are `true` or `false` - (**These are not mutually exclusive**. This allows more complex customisation using [Data Triggers](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/triggers#data-triggers).)
