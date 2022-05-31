@@ -14,8 +14,8 @@ The `CalendarDayView` inherits from [[FramedLabel]].
 | [[DayState]](#DayState)BorderColor | `Color`| The `BorderColor` to use when it is in the [[DayState]](#DayState) state. |
 | [[DayState]](#DayState)Command | `ICommand`| The command to execute when tapping on a day in the [[DayState]](#DayState) state. |
 | [[DayState]](#DayState)CommandParameter | `object`| The parameter of the command used when tapping on a day in the [[DayState]](#DayState) state. |
-| Command | `ICommand`| The current command to execute when tapped. (Using XCT's TouchEffect.) |
-| CommandParameter | `object`| The current CommandParameter of the command used when tapped. (Using XCT's TouchEffect.) |
+| Command | `ICommand`| The current command to execute when tapped. (Using [XCT](https://github.com/xamarin/XamarinCommunityToolkit)'s TouchEffect.) |
+| CommandParameter | `object`| The current CommandParameter of the command used when tapped. (Using [XCT](https://github.com/xamarin/XamarinCommunityToolkit)'s TouchEffect.) |
 | IsCurrentMonth | `bool`| The value used to determine if the CalendarDayView can be in the DayState.CurrentMonth or `DayState.OtherMonth` [DayState](#DayState). <br/><br/> Default: If the [`DateTime`](#DateTime) is in the same month as the CalendarView's [`NavigatedDate`](https://github.com/ME-MarvinE/XCalendar/wiki/CalendarView/#NavigatedDate) property. |
 | IsToday | `bool`| The value used to determine if the CalendarDayView can be in the `DayState.Today` [DayState](#DayState). <br/><br/> Default: If the [`DateTime`](#DateTime)'s date is equal to the CalendarView's [`TodayDate`](https://github.com/ME-MarvinE/XCalendar/wiki/CalendarView/#TodayDate) property. |
 | IsSelected | `bool`| The value used to determine if the CalendarDayView can be in the `DayState.Selected` [DayState](#DayState). <br/><br/> Default: If the [`DateTime`](#DateTime) is in the CalendarView's [`SelectedDates`](https://github.com/ME-MarvinE/XCalendar/wiki/CalendarView/#SelectedDates) property. |
