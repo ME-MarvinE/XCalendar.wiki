@@ -13,10 +13,10 @@
 ### **[[FramedLabel]]**
 
 ## Guides
-### **[[Examples]]**
-### **[[Navigation]]**
-### **[[Date Selection]]**
-### **[[Displaying Dates]]**
+* **[[Examples]]**
+* **[[Navigation]]**
+* **[[Date Selection]]**
+* **[[Displaying Dates]]**
 
 </details>
 
