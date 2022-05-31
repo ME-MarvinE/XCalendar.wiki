@@ -1,5 +1,6 @@
 # Xamarin Forms
- Install the nuget package: https://www.nuget.org/packages/XCalendar.Forms/
+### Install the nuget package
+* https://www.nuget.org/packages/XCalendar.Forms/
 ### Add the following xmlns to your page or view
 ```xaml
 xmlns:xcViews="clr-namespace:XCalendar.Forms.Views;assembly=XCalendar.Forms"
@@ -18,7 +19,8 @@ xmlns:xcViews="clr-namespace:XCalendar.Forms.Views;assembly=XCalendar.Forms"
 ```
 
 # .NET MAUI
- Install the nuget package: https://www.nuget.org/packages/XCalendar.Maui/
+### Install the nuget package
+* https://www.nuget.org/packages/XCalendar.Maui/
 ```xaml
 xmlns:xcViews="clr-namespace:XCalendar.Maui.Views;assembly=XCalendar.Maui"
 ```
