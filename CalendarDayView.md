@@ -17,3 +17,21 @@ The `CalendarDayView` inherits from [[FramedLabel]].
 | IsToday | `bool`| If the `DateTime`'s date is equal to the `CalendarView`'s `TodayDate` property. See [[Navigation]]. |
 | IsSelected | `bool`| If the `DateTime` is in the `CalendarView`'s `SelectedDates` property. See [[Date Selection]]. |
 | IsOutOfRange | `bool`| If the `DateTime` is outside the `CalendarView`'s `DayRangeMinimumDate` and `DayRangeMaximumDate`. See [[Navigation]]. |
+
+# Day States
+The `CalendarDayView` provides methods and properties for determining whether the following properties are `true` or `false` - (**These are not mutually exclusive**. This allows more complex customisation using [Data Triggers](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/triggers#data-triggers).)
+* IsCurrentMonth
+* IsOtherMonth (Doesn't have it's own method or property as it is just the opposite of IsCurrentMonth)
+* IsToday
+* IsOutOfRange
+* IsSelected
+
+Based on the values of these properties, the `UpdateView` method in the `CalendarDayView` **evaluates an exclusive state** and updates the view with the associated properties.
+
+Each exclusive state has a `BackgroundColor`, `TextColor`, `BorderColor`, `Command`, and `CommandParameter` property to go with it.  
+For Example:
+* `TodayBackgroundColor`
+* `SelectedBorderColor`
+* `OutOfRangeTextColor`
+* `OtherMonthCommand`.
+* `CurrentMonthCommandParameter`.
