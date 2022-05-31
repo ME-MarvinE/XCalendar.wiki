@@ -1,10 +1,10 @@
 # [[Home]]
-## [[Usage]]
-## [[Sample App]]
+# [[Usage]]
+# [[Sample App]]
 
-## Controls
+# Controls
 
-* **[[CalendarView]]**
+* # **[[CalendarView]]**
   * **[[Customising CalendarView]]**
 
 * **[[CalendarDayView]]**
@@ -12,7 +12,7 @@
 
 * **[[FramedLabel]]**
 
-## Guides
+# Guides
 * **[[Examples]]**
 * **[[Navigation]]**
 * **[[Date Selection]]**
@@ -20,5 +20,5 @@
 
 </details>
 
-## [[Extensions]]
-## [[Converters]]
+# [[Extensions]]
+# [[Converters]]
