@@ -1,4 +1,4 @@
-### More complex examples can be found in the [Sample App](#Sample-App#Examples).
+### More complex examples can be found in the [Sample App](https://github.com/ME-MarvinE/XCalendar/wiki/Sample-App#Examples).
 
 
 ## Individual Days
