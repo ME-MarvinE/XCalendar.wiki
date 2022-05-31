@@ -16,10 +16,10 @@ The `CalendarDayView` inherits from [[FramedLabel]].
 | [[DayState]](#DayState)CommandParameter | `object`| The parameter of the command used when tapping on a day in the [[DayState]](#DayState) state. |
 | Command | `ICommand`| The current command to execute when tapped. (Using XCT's TouchEffect.) |
 | CommandParameter | `object`| The current CommandParameter of the command used when tapped. (Using XCT's TouchEffect.) |
-| IsCurrentMonth | `bool`| The value used to determine if the CalendarDayView can be in the DayState.CurrentMonth or DayState.OtherMonth [[DayState]](#DayState). <br/><br/> Default: If the `DateTime` is in the same month as the `CalendarView's` `NavigatedDate` property. See [[Navigation]]. |
-| IsToday | `bool`| The value used to determine if the CalendarDayView can be in the DayState.Today[[DayState]](#DayState). <br/><br/> Default: If the `DateTime`'s date is equal to the `CalendarView`'s `TodayDate` property. See [[Navigation]]. |
-| IsSelected | `bool`| The value used to determine if the CalendarDayView can be in the DayState.Selected [[DayState]](#DayState). <br/><br/> Default: If the `DateTime` is in the `CalendarView`'s `SelectedDates` property. See [[Date Selection]]. |
-| IsInvalid | `bool`| The value used to determine if the CalendarDayView can be in the DayState.Invalid [[DayState]](#DayState). <br/><br/> Default: If the `DateTime` is outside the `CalendarView`'s `DayRangeMinimumDate` and `DayRangeMaximumDate`. See [[Navigation]]. |
+| IsCurrentMonth | `bool`| The value used to determine if the CalendarDayView can be in the DayState.CurrentMonth or `DayState.OtherMonth` [[DayState]](#DayState). <br/><br/> Default: If the `DateTime` is in the same month as the `CalendarView's` `NavigatedDate` property. See [[Navigation]]. |
+| IsToday | `bool`| The value used to determine if the CalendarDayView can be in the `DayState.Today` [[DayState]](#DayState). <br/><br/> Default: If the `DateTime`'s date is equal to the `CalendarView`'s `TodayDate` property. See [[Navigation]]. |
+| IsSelected | `bool`| The value used to determine if the CalendarDayView can be in the `DayState.Selected` [[DayState]](#DayState). <br/><br/> Default: If the `DateTime` is in the `CalendarView`'s `SelectedDates` property. See [[Date Selection]]. |
+| IsInvalid | `bool`| The value used to determine if the CalendarDayView can be in the `DayState.Invalid` [[DayState]](#DayState). <br/><br/> Default: If the `DateTime` is outside the `CalendarView`'s `DayRangeMinimumDate` and `DayRangeMaximumDate`. See [[Navigation]]. |
 
 # Day States
 The `CalendarDayView` provides methods and properties for determining whether the following properties are `true` or `false` - (**These are not mutually exclusive**. This allows more complex customisation using [Data Triggers](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/triggers#data-triggers).)
