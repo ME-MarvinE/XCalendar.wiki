@@ -1,5 +1,4 @@
 ### Changing the `BackgroundColor`, `TextColor` of a selected day using custom logic ([Triggers](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/triggers))
-Example is inside a [skeleton](#skeleton).
 ```xaml
 <Switch x:Name="DarkModeSwitch"/>
 
