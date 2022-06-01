@@ -1,3 +1,3 @@
 Things to look out for if something doesn't work.
 
-In some cases, [`DayNameTemplate`](CalendarView#DayNameTemplate)'s `x:DataType` needs to be set in order for coverters and DataTriggers to work.
+When setting the value [`DayNameTemplate`](CalendarView#DayNameTemplate), in some cases, the `DataTemplate`'s `x:DataType` property needs to be set in order for Converters or DataTriggers to work.
