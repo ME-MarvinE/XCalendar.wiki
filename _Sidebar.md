@@ -2,13 +2,15 @@
 * ### [[Getting Started]]
 * ### [[Sample App]]
 
-# Controls
-
+# Documentation
 * ### **[[CalendarView]]**
 
 * ### **[[CalendarDayView]]**
 
 * ### **[[FramedLabel]]**
+
+* ### **[[Extensions]]**
+* ### **[[Converters]]**
 
 # Guides
 * ### **[[Examples]]**
@@ -18,6 +20,3 @@
 * ### **[[Edge Cases]]**
 
 </details>
-
-# [[Extensions]]
-# [[Converters]]
