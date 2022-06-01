@@ -1,1 +1,1 @@
-A [`Frame`](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/frame) exposing the properties of a [`Label`](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/text/label) it contains.
+A [Frame](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/frame) exposing the properties of a [Label](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/text/label) it contains.
