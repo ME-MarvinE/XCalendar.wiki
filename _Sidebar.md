@@ -15,6 +15,7 @@
 * ### **[[Navigation]]**
 * ### **[[Date Selection]]**
 * ### **[[Displaying Dates]]**
+* ### **[[Edge Cases]]**
 
 </details>
 
