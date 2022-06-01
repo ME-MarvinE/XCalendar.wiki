@@ -1,5 +1,5 @@
 # [[Home]]
-* ### [[Usage]]
+* ### [[Getting-Started]]
 * ### [[Sample App]]
 
 # Controls
