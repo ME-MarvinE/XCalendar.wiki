@@ -2,7 +2,7 @@
 ### Examples
 A page where you can search for examples of how to use XCalendar.
   
-These include:
+Examples include:
 * **Event Calendar**
 * **Custom DatePicker Dialog**
 * **Date Selection**
