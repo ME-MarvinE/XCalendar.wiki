@@ -7,7 +7,6 @@
 * ### **[[CalendarView]]**
 
 * ### **[[CalendarDayView]]**
-  * **[[Using CalendarDayView]]**
 
 * ### **[[FramedLabel]]**
 
