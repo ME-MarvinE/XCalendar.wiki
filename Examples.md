@@ -1,4 +1,8 @@
-### More complex examples can be found in the [Sample App](https://github.com/ME-MarvinE/XCalendar/wiki/Sample-App#Examples).
+### The following examples can be found in the [Sample App](https://github.com/ME-MarvinE/XCalendar/wiki/Sample-App#Examples):
+* **Event Calendar**
+* **Custom DatePicker Dialog**
+* **Date Selection**
+* **Using CalendarDayView**
 
 
 ## Individual Days
