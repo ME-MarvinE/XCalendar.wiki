@@ -20,4 +20,4 @@ For example:
 Navigation can be limited to a specific range of dates by changing the [`NavigationLowerBound`](CalendarView#NavigationLowerBound) and [`NavigationUpperBound`](CalendarView#NavigationUpperBound) properties.
 
 ### Looping
-You can specify the behaviour of the CalendarView when trying to navigate outside the bounds of the day range by changing the [`NavigationLoopMode`](CalendarView#NavigationLoopMode) property.
+You can specify the behaviour of the CalendarView when trying to navigate outside the bounds defined by [`NavigationLowerBound`](CalendarView#NavigationLowerBound) and [`NavigationUpperBound`](CalendarView#NavigationUpperBound) by changing the [`NavigationLoopMode`](CalendarView#NavigationLoopMode) property.
