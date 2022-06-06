@@ -23,11 +23,11 @@ The `CalendarDayView` inherits from [[FramedLabel]].
   
 ## DayStates
 There are 5 DayStates a CalendarDayView can be in:
-* CurrentMonth
-* OtherMonth
-* Today
-* Selected
-* Invalid
+* `CurrentMonth`
+* `OtherMonth`
+* `Today`
+* `Selected`
+* `Invalid`
 <img src="https://user-images.githubusercontent.com/73718829/172160136-866ab333-636d-49e8-9630-963f5e950a09.png" width="45%">
 
 Using the above screenshot as an example:
