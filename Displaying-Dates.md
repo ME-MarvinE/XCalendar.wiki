@@ -49,19 +49,3 @@ For Example:
 * If [`Rows`](CalendarView#Rows) is set to 6, `PageStartMode.FirstDayOfYear` would only ever display the first 6 weeks of the [`NavigatedDate`](CalendarView#NavigatedDate)'s year.
 
 The general rule is that your [`PageStartMode`](CalendarView#PageStartMode) should always be smaller than or equal to the [`NavigationTimeUnit`](CalendarView#NavigationTimeUnit). You can find more info on this in [[Navigation]]
-
-# DayStates
-There are 5 DayStates a CalendarDayView can be in:
-* CurrentMonth
-* OtherMonth
-* Today
-* Selected
-* Invalid
-<img src="https://user-images.githubusercontent.com/73718829/172160136-866ab333-636d-49e8-9630-963f5e950a09.png" width="45%">
-
-Using the above screenshot as an example:
-* The dates from 30th May - 2nd June are `Invalid`,
-* 6th June is `Today`
-* 15th June, 17th June, 18th June are `Selected`
-* 1st July - 10th July are `OtherMonth`
-* The rest are `CurrentMonth`.
