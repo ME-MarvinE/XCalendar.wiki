@@ -19,4 +19,20 @@ The `CalendarDayView` inherits from [[FramedLabel]].
 | IsCurrentMonth | `bool`| The value used to determine if the CalendarDayView can be in the DayState.CurrentMonth or `DayState.OtherMonth` [DayState](#DayState). <br/><br/> Default: If the [`DateTime`](#DateTime) is in the same month as the CalendarView's [`NavigatedDate`](https://github.com/ME-MarvinE/XCalendar/wiki/CalendarView/#NavigatedDate) property. |
 | IsToday | `bool`| The value used to determine if the CalendarDayView can be in the `DayState.Today` [DayState](#DayState). <br/><br/> Default: If the [`DateTime`](#DateTime)'s date is equal to the CalendarView's [`TodayDate`](https://github.com/ME-MarvinE/XCalendar/wiki/CalendarView/#TodayDate) property. |
 | IsSelected | `bool`| The value used to determine if the CalendarDayView can be in the `DayState.Selected` [DayState](#DayState). <br/><br/> Default: If the [`DateTime`](#DateTime) is in the CalendarView's [`SelectedDates`](https://github.com/ME-MarvinE/XCalendar/wiki/CalendarView/#SelectedDates) property. |
-| IsInvalid | `bool`| The value used to determine if the CalendarDayView can be in the `DayState.Invalid` [DayState](#DayState). <br/><br/> Default: If the [`DateTime`](#DateTime) is outside the CalendarView's [`DayRangeMinimumDate`](https://github.com/ME-MarvinE/XCalendar/wiki/CalendarView/#DayRangeMinimumDate) and [`DayRangeMaximumDate`](https://github.com/ME-MarvinE/XCalendar/wiki/CalendarView/#DayRangeMaximumDate). |
+| IsInvalid | `bool`| The value used to determine if the CalendarDayView can be in the `DayState.Invalid` [DayState](#DayState). <br/><br/> Default: If the [`DateTime`](#DateTime) is outside the CalendarView's [`DayRangeMinimumDate`](https://github.com/ME-MarvinE/XCalendar/wiki/CalendarView/#DayRangeMinimumDate) and [`DayRangeMaximumDate`](https://github.com/ME-MarvinE/XCalendar/wiki/CalendarView/#DayRangeMaximumDate). |  
+  
+## DayStates
+There are 5 DayStates a CalendarDayView can be in:
+* CurrentMonth
+* OtherMonth
+* Today
+* Selected
+* Invalid
+<img src="https://user-images.githubusercontent.com/73718829/172160136-866ab333-636d-49e8-9630-963f5e950a09.png" width="45%">
+
+Using the above screenshot as an example:
+* The dates from 30th May - 2nd June are `Invalid`,
+* 6th June is `Today`
+* 15th June, 17th June, 18th June are `Selected`
+* 1st July - 10th July are `OtherMonth`
+* The rest are `CurrentMonth`.
