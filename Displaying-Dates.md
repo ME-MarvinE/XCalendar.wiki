@@ -7,7 +7,7 @@ For example:
 * When [`StartOfWeek`](CalendarView#StartOfWeek) is Monday, the highest number of rows a month can have in 2022 is January, May, or October with 6. So despite other months needing less rows (Such as June needing 5), 6 rows will be shown for them too.
 * When [`StartOfWeek`](CalendarView#StartOfWeek) is Monday, the highest number of rows a month can have in 2021 is May or August with 6. So despite other months needing less rows (Such as February needing 4), 6 rows will be shown for them too.
 
-**Note:** [`AutoRows`](CalendarView#AutoRows) must be set *before* `Rows` so that the calendar initialises the page correctly with the given `Rows` value.
+**Note:** Please see the [Edge Cases](Edge-Cases) page about the [`Rows`](CalendarView#Rows) property.
   
 # Start of the Week
 
