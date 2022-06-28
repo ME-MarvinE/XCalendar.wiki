@@ -1,3 +1,3 @@
-* When setting the value of [`DayNameTemplate`](CalendarView#DayNameTemplate), in some cases, the `DataTemplate`'s `x:DataType` property needs to be set in order for Converters or DataTriggers to work.
+* When setting the value of [`DayNameTemplate`](CalendarView#DayNameTemplate), in some cases, the `DataTemplate`'s `x:DataType` property needs to be set in order for Converters or DataTriggers to work. [Issue](https://github.com/dotnet/maui#8182)?
 
 * [`AutoRows`](CalendarView#AutoRows) must be set before [`Rows`](CalendarView#Rows) so that the CalendarView initialises the page correctly with the given [`Rows`](CalendarView#Rows) value.
