@@ -1,5 +1,6 @@
 # From UI
-This is entirely dependent on the [Selection Options](#selection-options)
+This is entirely dependent on the [Selection Options](#selection-options).
+See the [sample app](Sample-App) for an example.
 
 # From Code
 Selection can be performed by changing or modifying the [`SelectedDates`](CalendarView#SelectedDates) collection.  
