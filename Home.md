@@ -1,5 +1,5 @@
 # Welcome to the XCalendar Wiki!
-For XCalendar 3.1.0
+**XCalendar 3.1.0**
 <br/>
 <br/>
 <br/>
