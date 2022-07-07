@@ -23,7 +23,7 @@ xmlns:xcViews="clr-namespace:XCalendar.Forms.Views;assembly=XCalendar.Forms"
 
 # .NET MAUI
 
-#### Install the NuGet package (Make sure 'Include prerelease' is ticked)
+#### Install the NuGet package (Make sure 'Include prerelease' is ticked if trying to find this manually)
 * https://www.nuget.org/packages/XCalendar.Maui/
 
 #### Add the following xmlns to your page or view
