@@ -5,7 +5,6 @@ The `CalendarDayView` inherits from [[FramedLabel]].
 
 | Property | Type | Description |
 | ---------| -----| ----------- |
-| CalendarView | `CalendarView`| The [`CalendarView`](CalendarView) the view is linked to. This is used for default implementation e.g determining if it is selected, if its out of range or determining when to redraw the view. |
 | DateTime | `DateTime`| The date the view represents. |
 | DayState | `DayState `| The exclusive state the CalendarDayView is in. <br/><br/>`DayState.CurrentMonth` <br/>`DayState.OtherMonth` <br/>`DayState.Today` <br/>`DayState.Selected` <br/>`DayState.Invalid` |
 | IsDayState[[DayState]](#DayState) | `bool`| Indicates if the CalendarDayView's [`DayState`](#DayState) is in the [[DayState]](#DayState) state. |
