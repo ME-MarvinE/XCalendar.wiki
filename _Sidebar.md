@@ -4,7 +4,7 @@
 * ### [[Sample App]]
 
 # Guides
-### Calendar
+## Calendar
 * ### [[Navigation]]
 * ### [[Date Selection]]
 * ### [[Displaying Dates]]
