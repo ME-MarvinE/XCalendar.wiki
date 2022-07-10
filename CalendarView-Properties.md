@@ -1,0 +1,22 @@
+## Properties
+
+| Property | Type | Description |
+| ---------| -----| ----------- |
+| <h4>DayTemplate</h4> | `DataTemplate` | How an individual day in [`Days`](CalendarView#Days) should be displayed. The `DataTemplate`'s `BindingContext` will be an `ICalendarDay`.|
+| <h4>NavigationTemplate</h4> | `ControlTemplate` | How the navigation is displayed.<br/><br/> [`NavigateCalendarCommand`](CalendarView#NavigateCalendarCommand), [`NavigatedDate`](CalendarView#NavigatedDate) |
+| <h4>NavigationHeightRequest</h4> | `double` | The `HeightRequest` of the NavigationView. |
+| <h4>NavigationBackgroundColor</h4> | `Color` | The `BackgroundColor` of the NavigationView. |
+| <h4>NavigationTextColor</h4> | `Color` | The `TextColor` of the `NavigatedDate` text in the NavigationView. |
+| <h4>NavigationArrowColor</h4> | `Color`| The colour of the arrows in the NavigationView. |
+| <h4>NavigationArrowBackgroundColor</h4> | `Color` | The `BackgroundColor` of the arrows in the NavigationView. |
+| <h4>NavigationArrowCornerRadius</h4> | `float`| The `CornerRadius` of the arrows in the NavigationView. |
+| <h4>DayNamesTemplate</h4> | `ControlTemplate` | How the [`DayNamesOrder`](CalendarView#DayNamesOrder) should be displayed. <br/><br/>[`DayNamesOrder`](CalendarView#DayNamesOrder), [`CustomDayNamesOrder`](CalendarView#CustomDayNamesOrder), [`StartOfWeekDayNamesOrder`](CalendarView#StartOfWeekDayNamesOrder), [`DayNameTemplate`](CalendarView#DayNameTemplate)|
+| <h4>DayNamesHeightRequest</h4> | `double`| The `HeightRequest` of the DayNamesView. |
+| <h4>DayNameTemplate</h4> | `DataTemplate` | How an individual `DayOfWeek` in the [`DayNamesOrder`](CalendarView#DayNamesOrder) should be displayed. The `DataTemplate`'s `BindingContext` will be an `ICalendarDay`. <br/><br/>[`DayNamesOrder`](CalendarView#DayNamesOrder), 
+| <h4>DayNameVerticalSpacing</h4> | `double`| The vertical spacing between the DayNames in the DayNamesView. |
+| <h4>DayNameHorizontalSpacing</h4> | `double`| The horizontal spacing between the DayNames in the DayNamesView. |
+| <h4>DayNameTextColor</h4> | `Color`| The `TextColor` of an individual DayName in the DayNamesView.|
+| <h4>MonthViewTemplate</h4> | `ControlTemplate` | How the [`Days`](CalendarView#Days) should be displayed.<br/><br/>[`Days`](CalendarView#Days), [`DayTemplate`](CalendarView#DayTemplate) |
+| <h4>MonthViewHeightRequest</h4> | `double`| The `HeightRequest` of the MonthView.|
+| <h4>NavigatedDate</h4> | `DateTime` | The date the CalendarView is currently navigated to.  |
+| <h4>Days</h4> | `ReadOnlyObservableCollection<CalendarDay>`<br/> *(Readonly BindableProperty)* | The days currently being displayed by the calendar. |
