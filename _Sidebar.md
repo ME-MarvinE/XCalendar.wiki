@@ -12,7 +12,7 @@
 * ### [[Edge Cases]]
 
 # CalendarView
-* ### [[CalendarView]]
+* ### [[CalendarView Properties]]
 * ### [[CalendarDayView]]
 * ### [[FramedLabel]]
 
