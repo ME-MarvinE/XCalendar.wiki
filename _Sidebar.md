@@ -4,6 +4,7 @@
 * ### [[Sample App]]
 
 # Calendar
+* ### [[Calendar Properties]]
 * ### [[Navigation]]
 * ### [[Date Selection]]
 * ### [[Displaying Dates]]
