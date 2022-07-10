@@ -2,6 +2,9 @@
 
 | Property | Type | Description |
 | ---------| -----| ----------- |
+| <h4>NavigatedDate</h4> | `DateTime` | The date the CalendarView is currently navigated to.  |
+| <h4>Days</h4> | `IEnumerable<ICalendarDay>`<br/> | The days currently being displayed by the calendar. |
+| <h4>DaysOfWeek</h4> | `IList<DayOfWeek>`<br/> | The days of the week currently being displayed by the calendar. |
 | <h4>DayTemplate</h4> | `DataTemplate` | How an individual day in [`Days`](CalendarView#Days) should be displayed. The `DataTemplate`'s `BindingContext` will be an `ICalendarDay`.|
 | <h4>NavigationTemplate</h4> | `ControlTemplate` | How the navigation is displayed.<br/><br/> [`NavigateCalendarCommand`](CalendarView#NavigateCalendarCommand), [`NavigatedDate`](CalendarView#NavigatedDate) |
 | <h4>NavigationHeightRequest</h4> | `double` | The `HeightRequest` of the NavigationView. |
@@ -18,5 +21,3 @@
 | <h4>DayNameTextColor</h4> | `Color`| The `TextColor` of an individual DayName in the DayNamesView.|
 | <h4>MonthViewTemplate</h4> | `ControlTemplate` | How the [`Days`](CalendarView#Days) should be displayed.<br/><br/>[`Days`](CalendarView#Days), [`DayTemplate`](CalendarView#DayTemplate) |
 | <h4>MonthViewHeightRequest</h4> | `double`| The `HeightRequest` of the MonthView.|
-| <h4>NavigatedDate</h4> | `DateTime` | The date the CalendarView is currently navigated to.  |
-| <h4>Days</h4> | `ReadOnlyObservableCollection<CalendarDay>`<br/> *(Readonly BindableProperty)* | The days currently being displayed by the calendar. |
