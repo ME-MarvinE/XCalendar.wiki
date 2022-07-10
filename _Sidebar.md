@@ -3,17 +3,18 @@
 * ### [[Getting Started]]
 * ### [[Sample App]]
 
-# Guides
-## Calendar
+# Calendar
 * ### [[Navigation]]
 * ### [[Date Selection]]
 * ### [[Displaying Dates]]
 * ### [[Events]]
-### [[Edge Cases]]
+* ### [[Edge Cases]]
 
-# Documentation
+# CalendarView
 * ### [[CalendarView]]
 * ### [[CalendarDayView]]
 * ### [[FramedLabel]]
+
+# Other
 * ### [[Extensions]]
 * ### [[Converters]]
