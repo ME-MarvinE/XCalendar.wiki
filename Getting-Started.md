@@ -1,14 +1,29 @@
+# .NET
+
+#### Install the NuGet package
+* https://www.nuget.org/packages/XCalendar.Core/
+
+#### Create a Calendar
+```C#
+public Calendar<CalendarDay> Calendar { get; set; } = new Calendar<CalendarDay>();
+```
+
 # Xamarin Forms
 
 #### Install the NuGet package
 * https://www.nuget.org/packages/XCalendar.Forms/
+
+#### Create a Calendar in your Viewmodel
+```C#
+public Calendar<CalendarDay> Calendar { get; set; } = new Calendar<CalendarDay>();
+```
 
 #### Add the following xmlns to your page or view
 ```xaml
 xmlns:xcViews="clr-namespace:XCalendar.Forms.Views;assembly=XCalendar.Forms"
 ```
 
-#### Now you can start using the CalendarView
+#### Bind to the properties of your Calendar
 ```xaml
 <ContentPage 
     xmlns="http://xamarin.com/schemas/2014/forms"
@@ -16,7 +31,10 @@ xmlns:xcViews="clr-namespace:XCalendar.Forms.Views;assembly=XCalendar.Forms"
     x:Class="XCalendarFormsSample.Views.PlaygroundPage"
     xmlns:xcViews="clr-namespace:XCalendar.Forms.Views;assembly=XCalendar.Forms">
 
-    <xcViews:CalendarView/>
+    <xcViews:CalendarView
+        Days="{Binding Calendar.Days}"
+        DaysOfWeek="{Binding Calendar.DayNamesOrder}"
+        NavigatedDate="{Binding Calendar.NavigatedDate}"/>
 
 </ContentPage>
 ```
@@ -25,6 +43,11 @@ xmlns:xcViews="clr-namespace:XCalendar.Forms.Views;assembly=XCalendar.Forms"
 
 #### Install the NuGet package (Make sure 'Include prerelease' is ticked if trying to find this manually)
 * https://www.nuget.org/packages/XCalendar.Maui/
+
+#### Create a Calendar in your Viewmodel
+```C#
+public Calendar<CalendarDay> Calendar { get; set; } = new Calendar<CalendarDay>();
+```
 
 #### Add the following xmlns to your page or view
 ```xaml
@@ -39,7 +62,10 @@ xmlns:xcViews="clr-namespace:XCalendar.Maui.Views;assembly=XCalendar.Maui"
     x:Class="XCalendarMauiSample.Views.PlaygroundPage"
     xmlns:xcViews="clr-namespace:XCalendar.Maui.Views;assembly=XCalendar.Maui">
 
-    <xcViews:CalendarView/>
+    <xcViews:CalendarView
+        Days="{Binding Calendar.Days}"
+        DaysOfWeek="{Binding Calendar.DayNamesOrder}"
+        NavigatedDate="{Binding Calendar.NavigatedDate}"/>
 
 </ContentPage>
 ```
