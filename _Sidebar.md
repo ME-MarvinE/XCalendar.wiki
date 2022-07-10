@@ -4,11 +4,12 @@
 * ### [[Sample App]]
 
 # Guides
+### Calendar
 * ### [[Navigation]]
 * ### [[Date Selection]]
 * ### [[Displaying Dates]]
-* ### [[Edge Cases]]
 * ### [[Events]]
+### [[Edge Cases]]
 
 # Documentation
 * ### [[CalendarView]]
