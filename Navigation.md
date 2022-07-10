@@ -1,8 +1,8 @@
-# Performing Navigation
+# Navigation
 Navigation can be performed by calling the 'NavigateCalendar' method.  
 Navigation can also be performed by changing the [`NavigatedDate`](CalendarView#NavigatedDate) property.
 
-# Navigation Options
+## Navigation Options
 
 ### Navigation Amount
 You can change the time unit the calendar navigates in by changing the [`NavigationTimeUnit`](CalendarView#NavigationTimeUnit) property.  
