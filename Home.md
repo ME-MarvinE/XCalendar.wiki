@@ -1,5 +1,5 @@
 # Welcome to the XCalendar Wiki!
-**The wiki is being updated to 4.0.0**
+**The wiki is being updated for 4.0.0**
 
 <br/>
 
