@@ -1,8 +1,5 @@
-# From UI
-Navigation can be performed on the Calendar by tapping on the backwards and forwards arrows at the top.  
-
-# From Code
-Navigation can be performed by executing the [`NavigateCalendarCommand`](CalendarView#NavigateCalendarCommand) which calls the 'NavigateCalendar' method internally.  
+# Performing Navigation
+Navigation can be performed by calling the 'NavigateCalendar' method.  
 Navigation can also be performed by changing the [`NavigatedDate`](CalendarView#NavigatedDate) property.
 
 # Navigation Options
