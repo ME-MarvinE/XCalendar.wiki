@@ -1,28 +1,28 @@
 # Rows
-You can set how many rows you want to display by setting the [`Rows`](CalendarView#Rows) property.  
+You can set how many rows you want to display by setting the [`Rows`](Calendar-Properties#Rows) property.  
   
-The amount of rows can be automatically calculated based on the month by setting [`AutoRows`](CalendarView#AutoRows) to `true`.  
-To make sure that the amount of rows displayed is the same for each month, [`AutoRowsIsConsistent`](CalendarView#AutoRowsIsConsistent) can be set to `true`.
+The amount of rows can be automatically calculated based on the month by setting [`AutoRows`](Calendar-Properties#AutoRows) to `true`.  
+To make sure that the amount of rows displayed is the same for each month, [`AutoRowsIsConsistent`](Calendar-Properties#AutoRowsIsConsistent) can be set to `true`.
 For example:  
-* When [`StartOfWeek`](CalendarView#StartOfWeek) is Monday, the highest number of rows a month can have in 2022 is January, May, or October with 6. So despite other months needing less rows (Such as June needing 5), 6 rows will be shown for them too.
-* When [`StartOfWeek`](CalendarView#StartOfWeek) is Monday, the highest number of rows a month can have in 2021 is May or August with 6. So despite other months needing less rows (Such as February needing 4), 6 rows will be shown for them too.
+* When [`StartOfWeek`](Calendar-Properties#StartOfWeek) is Monday, the highest number of rows a month can have in 2022 is January, May, or October with 6. So despite other months needing less rows (Such as June needing 5), 6 rows will be shown for them too.
+* When [`StartOfWeek`](Calendar-Properties#StartOfWeek) is Monday, the highest number of rows a month can have in 2021 is May or August with 6. So despite other months needing less rows (Such as February needing 4), 6 rows will be shown for them too.
 
-**Note:** Please see the [Edge Cases](Edge-Cases) page about the [`Rows`](CalendarView#Rows) property.
+**Note:** Please see the [Edge Cases](Edge-Cases) page about the [`Rows`](Calendar-Properties#Rows) property.
   
 # Start of the Week
 
-You can change the [`StartOfWeek`](CalendarView#StartOfWeek) property in order to specify what day of the week should be considered as the start.
+You can change the [`StartOfWeek`](Calendar-Properties#StartOfWeek) property in order to specify what day of the week should be considered as the start.
 For Example:
-* The first row of February 2022 would display 1st Feb - 7th Feb when [`StartOfWeek`](CalendarView#StartOfWeek)` is Monday.
-* The first row of February 2022 would display 31st Jan - 6th Feb when [`StartOfWeek`](CalendarView#StartOfWeek)` is Sunday.
-* The first row of February 2022 would display 26th Jan - 1st Feb when [`StartOfWeek`](CalendarView#StartOfWeek)` is Wednesday.
+* The first row of February 2022 would display 1st Feb - 7th Feb when [`StartOfWeek`](Calendar-Properties#StartOfWeek)` is Monday.
+* The first row of February 2022 would display 31st Jan - 6th Feb when [`StartOfWeek`](Calendar-Properties#StartOfWeek)` is Sunday.
+* The first row of February 2022 would display 26th Jan - 1st Feb when [`StartOfWeek`](Calendar-Properties#StartOfWeek)` is Wednesday.
   
 # Custom Day Names Order
 
-You can specify a custom list of `DayOfWeek` to display on the calendar by changing/modifying the [`CustomDayNamesOrder`](CalendarView#CustomDayNamesOrder) collection and setting the [`UseCustomDayNamesOrder`](CalendarView#UseCustomDayNamesOrder) to `true`. This supports duplicates, non-chronological orders, and can be any length greater than 0.  
+You can specify a custom list of `DayOfWeek` to display on the calendar by setting a value to [`CustomDayNamesOrder`](Calendar-Properties#CustomDayNamesOrder). When this is set back to null, the normal order is shown. This supports duplicates, non-chronological orders, and can be any length greater than 0.  
   
-**This is purely visual**. The calendar first determines what dates to display based on the [`StartOfWeek`](CalendarView#StartOfWeek), then it applies the [`CustomDayNamesOrder`](CalendarView#CustomDayNamesOrder) to the result. For example:  
-When [`CustomDayNamesOrder`](CalendarView#CustomDayNamesOrder)is Sunday, Saturday, Friday, Thursday, Wednesday, Tuesday, Monday. The first row of February would be
+**This is purely visual**. The calendar first determines what dates to display based on the [`StartOfWeek`](Calendar-Properties#StartOfWeek), then it applies the [`CustomDayNamesOrder`](Calendar-Properties#CustomDayNamesOrder) to the result. For example:  
+When [`CustomDayNamesOrder`](Calendar-Properties#CustomDayNamesOrder)is Sunday, Saturday, Friday, Thursday, Wednesday, Tuesday, Monday. The first row of February would be
 ```
 With a StartOfWeek of Monday:
 31st-Jan, 1st-Feb, 2nd-Feb, 3rd-Feb, 4th-Feb, 5th-Feb, 6th-Feb Normally.
@@ -42,10 +42,10 @@ With a StartOfWeek of Wednesday:
 ```
   
 # Page Start Mode
-The [`PageStartMode`](CalendarView#PageStartMode) can be set in order to determine what week the page will start on.  
+The [`PageStartMode`](Calendar-Properties#PageStartMode) can be set in order to determine what week the page will start on.  
 For Example:  
   
-* If [`Rows`](CalendarView#Rows) is set to 1, `PageStartMode.FirstDayOfMonth` would only ever display the first week of the [`NavigatedDate`](CalendarView#NavigatedDate)'s month.
-* If [`Rows`](CalendarView#Rows) is set to 6, `PageStartMode.FirstDayOfYear` would only ever display the first 6 weeks of the [`NavigatedDate`](CalendarView#NavigatedDate)'s year.
+* If [`Rows`](Calendar-Properties#Rows) is set to 1, `PageStartMode.FirstDayOfMonth` would only ever display the first week of the [`NavigatedDate`](Calendar-Properties#NavigatedDate)'s month.
+* If [`Rows`](Calendar-Properties#Rows) is set to 6, `PageStartMode.FirstDayOfYear` would only ever display the first 6 weeks of the [`NavigatedDate`](Calendar-Properties#NavigatedDate)'s year.
 
-The general rule is that your [`PageStartMode`](CalendarView#PageStartMode) should always be smaller than or equal to the [`NavigationTimeUnit`](CalendarView#NavigationTimeUnit). You can find more info on this in [[Navigation]]
+The general rule is that your [`PageStartMode`](Calendar-Properties#PageStartMode) should always be smaller than or equal to the [`NavigationTimeUnit`](Calendar-Properties#NavigationTimeUnit). You can find more info on this in [[Navigation]]
