@@ -2,8 +2,8 @@
 
 | Property | Type | Description |
 | ---------| -----| ----------- |
-| <h4>NavigatedDate</h4> | `DateTime` | The date the CalendarView is currently navigated to.  |
-| <h4>TodayDate</h4> | `DateTime` | The date the CalendarView will treat as 'Today'.  |
+| <h4>NavigatedDate</h4> | `DateTime` | The date the Calendar is currently navigated to.  |
+| <h4>TodayDate</h4> | `DateTime` | The date the Calendar will treat as 'Today'.  |
 | <h4>NavigationTimeUnit</h4> | `NavigationTimeUnit` | The time unit the [`NavigatedDate`](CalendarView#NavigatedDate) will change by when navigating.<br/><br/>`NavigationTimeUnit.Day` Navigate by a day.<br/>`NavigationTimeUnit.Week` Navigate by a week.<br/>`NavigationTimeUnit.Month` Navigate by a month.<br/>`NavigationTimeUnit.Year` Navigate by a year.
 | <h4>ForwardsNavigationAmount</h4> | `int` | The number of [`NavigationTimeUnit`](CalendarView#NavigationTimeUnit)`s to navigate by when navigating forwards. |
 | <h4>BackwardsNavigationAmount</h4> | `int` | The number of [`NavigationTimeUnit`](CalendarView#NavigationTimeUnit)s to navigate by when navigating backwards. |
