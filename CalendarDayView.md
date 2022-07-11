@@ -17,29 +17,29 @@ The `CalendarDayView` inherits from [[FramedLabel]].
 | IsDayStateSelected | `bool`| Indicates if the CalendarDayView's [`DayState`](#DayState) is `DayState.Selected`. |
 | IsDayStateInvalid | `bool`| Indicates if the CalendarDayView's [`DayState`](#DayState) is `DayState.Invalid`. |
 | CurrentMonthCommand | `ICommand`| The command to execute when tapping on a day in the `DayState.CurrentMonth` state. |
-| OtherMonthCommand | `ICommand`| The command to execute when tapping on a day in the `DayState.OtherMonth` state. |
-| TodayCommand | `ICommand`| The command to execute when tapping on a day in the `DayState.Today` state. |
-| SelectedCommand | `ICommand`| The command to execute when tapping on a day in the `DayState.Selected` state. |
-| InvalidCommand | `ICommand`| The command to execute when tapping on a day in the `DayState.Invalid` state. |
 | CurrentMonthCommandParameter | `object`| The command parameter used for [`CurrentMonthCommand`](#CurrentMonthCommand) |
-| OtherMonthCommandParameter | `object`| The command parameter used for [`OtherMonthCommand`](#OtherMonthCommand) |
-| TodayCommandParameter | `object`| The command parameter used for [`TodayCommand`](#TodayCommand) |
-| SelectedCommandParameter | `object`| The command parameter used for [`SelectedCommand`](#SelectedCommand) |
-| InvalidCommandParameter | `object`| The command parameter used for [`InvalidCommand`](#InvalidCommand) |
 | CurrentMonthBackgroundColor | `Color`| The `BackgroundColor` to use in the `DayState.CurrentMonth` [`DayState`](#DayState) |
-| OtherMonthBackgroundColor | `Color`| The `BackgroundColor` to use in the `DayState.OtherMonth` [`DayState`](#DayState) |
-| TodayBackgroundColor | `Color`| The `BackgroundColor` to use in the `DayState.Today` [`DayState`](#DayState) |
-| SelectedBackgroundColor | `Color`| The `BackgroundColor` to use in the `DayState.Selected` [`DayState`](#DayState) |
-| InvalidBackgroundColor | `Color`| The `BackgroundColor` to use in the `DayState.Invalid` [`DayState`](#DayState) |
 | CurrentMonthTextColor | `Color`| The `TextColor` to use in the `DayState.CurrentMonth` [`DayState`](#DayState) |
-| OtherMonthTextColor | `Color`| The `TextColor` to use in the `DayState.OtherMonth` [`DayState`](#DayState) |
-| TodayTextColor | `Color`| The `TextColor` to use in the `DayState.Today` [`DayState`](#DayState) |
-| SelectedTextColor | `Color`| The `TextColor` to use in the `DayState.Selected` [`DayState`](#DayState) |
-| InvalidTextColor | `Color`| The `TextColor` to use in the `DayState.Invalid` [`DayState`](#DayState) |
 | CurrentMonthBorderColor | `Color`| The `BorderColor` to use in the `DayState.CurrentMonth` [`DayState`](#DayState) |
+| OtherMonthCommand | `ICommand`| The command to execute when tapping on a day in the `DayState.OtherMonth` state. |
+| OtherMonthCommandParameter | `object`| The command parameter used for [`OtherMonthCommand`](#OtherMonthCommand) |
+| OtherMonthBackgroundColor | `Color`| The `BackgroundColor` to use in the `DayState.OtherMonth` [`DayState`](#DayState) |
+| OtherMonthTextColor | `Color`| The `TextColor` to use in the `DayState.OtherMonth` [`DayState`](#DayState) |
 | OtherMonthBorderColor | `Color`| The `BorderColor` to use in the `DayState.OtherMonth` [`DayState`](#DayState) |
+| TodayCommand | `ICommand`| The command to execute when tapping on a day in the `DayState.Today` state. |
+| TodayCommandParameter | `object`| The command parameter used for [`TodayCommand`](#TodayCommand) |
+| TodayBackgroundColor | `Color`| The `BackgroundColor` to use in the `DayState.Today` [`DayState`](#DayState) |
+| TodayTextColor | `Color`| The `TextColor` to use in the `DayState.Today` [`DayState`](#DayState) |
 | TodayBorderColor | `Color`| The `BorderColor` to use in the `DayState.Today` [`DayState`](#DayState) |
+| SelectedCommand | `ICommand`| The command to execute when tapping on a day in the `DayState.Selected` state. |
+| SelectedCommandParameter | `object`| The command parameter used for [`SelectedCommand`](#SelectedCommand) |
+| SelectedBackgroundColor | `Color`| The `BackgroundColor` to use in the `DayState.Selected` [`DayState`](#DayState) |
+| SelectedTextColor | `Color`| The `TextColor` to use in the `DayState.Selected` [`DayState`](#DayState) |
 | SelectedBorderColor | `Color`| The `BorderColor` to use in the `DayState.Selected` [`DayState`](#DayState) |
+| InvalidCommand | `ICommand`| The command to execute when tapping on a day in the `DayState.Invalid` state. |
+| InvalidCommandParameter | `object`| The command parameter used for [`InvalidCommand`](#InvalidCommand) |
+| InvalidBackgroundColor | `Color`| The `BackgroundColor` to use in the `DayState.Invalid` [`DayState`](#DayState) |
+| InvalidTextColor | `Color`| The `TextColor` to use in the `DayState.Invalid` [`DayState`](#DayState) |
 | InvalidBorderColor| `Color`| The `BorderColor` to use in the `DayState.Invalid` [`DayState`](#DayState) |
   
 ## DayStates
