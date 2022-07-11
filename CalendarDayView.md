@@ -26,9 +26,21 @@ The `CalendarDayView` inherits from [[FramedLabel]].
 | TodayCommandParameter | `object`| The command parameter used for [`TodayCommand`](#TodayCommand) |
 | SelectedCommandParameter | `object`| The command parameter used for [`SelectedCommand`](#SelectedCommand) |
 | InvalidCommandParameter | `object`| The command parameter used for [`InvalidCommand`](#InvalidCommand) |
-| [[DayState]](#DayState)TextColor | `Color`| The `TextColor` to use when it is in the [[DayState]](#DayState) state. |
-| [[DayState]](#DayState)BackgroundColor | `Color`| The `BackgroundColor` to use when it is in the [[DayState]](#DayState) state. |
-| [[DayState]](#DayState)BorderColor | `Color`| The `BorderColor` to use when it is in the [[DayState]](#DayState) state. |
+| CurrentMonthBackgroundColor | `Color`| The `BackgroundColor` to use in the `DayState.CurrentMonth` [`DayState`](#DayState) |
+| OtherMonthBackgroundColor | `Color`| The `BackgroundColor` to use in the `DayState.OtherMonth` [`DayState`](#DayState) |
+| TodayBackgroundColor | `Color`| The `BackgroundColor` to use in the `DayState.Today` [`DayState`](#DayState) |
+| SelectedBackgroundColor | `Color`| The `BackgroundColor` to use in the `DayState.Selected` [`DayState`](#DayState) |
+| InvalidBackgroundColor | `Color`| The `BackgroundColor` to use in the `DayState.Invalid` [`DayState`](#DayState) |
+| CurrentMonthTextColor | `Color`| The `TextColor` to use in the `DayState.CurrentMonth` [`DayState`](#DayState) |
+| OtherMonthTextColor | `Color`| The `TextColor` to use in the `DayState.OtherMonth` [`DayState`](#DayState) |
+| TodayTextColor | `Color`| The `TextColor` to use in the `DayState.Today` [`DayState`](#DayState) |
+| SelectedTextColor | `Color`| The `TextColor` to use in the `DayState.Selected` [`DayState`](#DayState) |
+| InvalidTextColor | `Color`| The `TextColor` to use in the `DayState.Invalid` [`DayState`](#DayState) |
+| CurrentMonthBorderColor | `Color`| The `BorderColor` to use in the `DayState.CurrentMonth` [`DayState`](#DayState) |
+| OtherMonthBorderColor | `Color`| The `BorderColor` to use in the `DayState.OtherMonth` [`DayState`](#DayState) |
+| TodayBorderColor | `Color`| The `BorderColor` to use in the `DayState.Today` [`DayState`](#DayState) |
+| SelectedBorderColor | `Color`| The `BorderColor` to use in the `DayState.Selected` [`DayState`](#DayState) |
+| InvalidBorderColor| `Color`| The `BorderColor` to use in the `DayState.Invalid` [`DayState`](#DayState) |
   
 ## DayStates
 There are 5 DayStates a CalendarDayView can be in:
