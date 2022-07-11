@@ -48,4 +48,4 @@ For Example:
 * If [`Rows`](Calendar-Properties#Rows) is set to 1, `PageStartMode.FirstDayOfMonth` would only ever display the first week of the [`NavigatedDate`](Calendar-Properties#NavigatedDate)'s month.
 * If [`Rows`](Calendar-Properties#Rows) is set to 6, `PageStartMode.FirstDayOfYear` would only ever display the first 6 weeks of the [`NavigatedDate`](Calendar-Properties#NavigatedDate)'s year.
 
-The general rule is that your [`PageStartMode`](Calendar-Properties#PageStartMode) should always be smaller than or equal to the [`NavigationTimeUnit`](Calendar-Properties#NavigationTimeUnit). You can find more info on this in [[Navigation]]
+The general rule is that your [`PageStartMode`](Calendar-Properties#PageStartMode) should always be smaller than or equal to the [`NavigationTimeUnit`](Calendar-Properties#NavigationTimeUnit). You can find more info on this in [[Navigation]].
