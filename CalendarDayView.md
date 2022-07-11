@@ -1,6 +1,4 @@
 ## Properties
-The `CalendarDayView` has up to 5 different display states depending on the combination of values of `IsCurrentMonth`, `IsToday`, `IsSelected`, and `IsInvalid`.
-
 The `CalendarDayView` inherits from [[FramedLabel]].
 
 | Property | Type | Description |
