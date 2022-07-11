@@ -15,8 +15,8 @@ The `CalendarDayView` inherits from [[FramedLabel]].
 | [[DayState]](#DayState)BorderColor | `Color`| The `BorderColor` to use when it is in the [[DayState]](#DayState) state. |
 | [[DayState]](#DayState)Command | `ICommand`| The command to execute when tapping on a day in the [[DayState]](#DayState) state. |
 | [[DayState]](#DayState)CommandParameter | `object`| The parameter of the command used when tapping on a day in the [[DayState]](#DayState) state. |
-| Command | `ICommand`| The current command to execute when tapped. (Using [XCT](https://github.com/xamarin/XamarinCommunityToolkit)'s TouchEffect.) |
-| CommandParameter | `object`| The current CommandParameter of the command used when tapped. (Using [XCT](https://github.com/xamarin/XamarinCommunityToolkit)'s TouchEffect.) |
+| Command | `ICommand`| The current command to execute when tapped. |
+| CommandParameter | `object`| The current CommandParameter of the command used when tapped. |
   
 ## DayStates
 There are 5 DayStates a CalendarDayView can be in:
