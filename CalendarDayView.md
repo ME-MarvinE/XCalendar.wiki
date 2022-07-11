@@ -4,19 +4,31 @@ The `CalendarDayView` inherits from [[FramedLabel]].
 | Property | Type | Description |
 | ---------| -----| ----------- |
 | DateTime | `DateTime`| The date the view represents. |
+| Command | `ICommand`| The command to execute when tapped. |
+| CommandParameter | `object`| The command parameter of the command used when tapped. |
 | IsCurrentMonth | `bool`| The value used to determine if the CalendarDayView can be in the DayState.CurrentMonth or `DayState.OtherMonth` [DayState](#DayState). |
 | IsToday | `bool`| The value used to determine if the CalendarDayView can be in the `DayState.Today` [DayState](#DayState). |
 | IsSelected | `bool`| The value used to determine if the CalendarDayView can be in the `DayState.Selected` [DayState](#DayState). |
 | IsInvalid | `bool`| The value used to determine if the CalendarDayView can be in the `DayState.Invalid` [DayState](#DayState). |  
-| DayState | `DayState `| The exclusive state the CalendarDayView is in. <br/><br/>`DayState.CurrentMonth` <br/>`DayState.OtherMonth` <br/>`DayState.Today` <br/>`DayState.Selected` <br/>`DayState.Invalid` |
-| IsDayState[[DayState]](#DayState) | `bool`| Indicates if the CalendarDayView's [`DayState`](#DayState) is in the [[DayState]](#DayState) state. |
+| DayState | `DayState `| The exclusive state the CalendarDayView is in. |
+| IsDayStateCurrentMonth | `bool`| Indicates if the CalendarDayView's [`DayState`](#DayState) is `DayState.CurrentMonth`. |
+| IsDayStateOtherMonth | `bool`| Indicates if the CalendarDayView's [`DayState`](#DayState) is `DayState.OtherMonth`. |
+| IsDayStateToday | `bool`| Indicates if the CalendarDayView's [`DayState`](#DayState) is `DayState.Today`. |
+| IsDayStateSelected | `bool`| Indicates if the CalendarDayView's [`DayState`](#DayState) is `DayState.Selected`. |
+| IsDayStateInvalid | `bool`| Indicates if the CalendarDayView's [`DayState`](#DayState) is `DayState.Invalid`. |
+| CurrentMonthCommand | `ICommand`| The command to execute when tapping on a day in the `DayState.CurrentMonth` state. |
+| OtherMonthCommand | `ICommand`| The command to execute when tapping on a day in the `DayState.OtherMonth` state. |
+| TodayCommand | `ICommand`| The command to execute when tapping on a day in the `DayState.Today` state. |
+| SelectedCommand | `ICommand`| The command to execute when tapping on a day in the `DayState.Selected` state. |
+| InvalidCommand | `ICommand`| The command to execute when tapping on a day in the `DayState.Invalid` state. |
+| CurrentMonthCommandParameter | `object`| The command parameter used for [`CurrentMonthCommand`](#CurrentMonthCommand) |
+| OtherMonthCommandParameter | `object`| The command parameter used for [`OtherMonthCommand`](#OtherMonthCommand) |
+| TodayCommandParameter | `object`| The command parameter used for [`TodayCommand`](#TodayCommand) |
+| SelectedCommandParameter | `object`| The command parameter used for [`SelectedCommand`](#SelectedCommand) |
+| InvalidCommandParameter | `object`| The command parameter used for [`InvalidCommand`](#InvalidCommand) |
 | [[DayState]](#DayState)TextColor | `Color`| The `TextColor` to use when it is in the [[DayState]](#DayState) state. |
 | [[DayState]](#DayState)BackgroundColor | `Color`| The `BackgroundColor` to use when it is in the [[DayState]](#DayState) state. |
 | [[DayState]](#DayState)BorderColor | `Color`| The `BorderColor` to use when it is in the [[DayState]](#DayState) state. |
-| [[DayState]](#DayState)Command | `ICommand`| The command to execute when tapping on a day in the [[DayState]](#DayState) state. |
-| [[DayState]](#DayState)CommandParameter | `object`| The parameter of the command used when tapping on a day in the [[DayState]](#DayState) state. |
-| Command | `ICommand`| The current command to execute when tapped. |
-| CommandParameter | `object`| The current CommandParameter of the command used when tapped. |
   
 ## DayStates
 There are 5 DayStates a CalendarDayView can be in:
