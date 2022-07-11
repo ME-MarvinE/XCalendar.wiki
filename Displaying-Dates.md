@@ -19,7 +19,7 @@ For Example:
   
 # Custom Day Names Order
 
-You can specify a custom list of `DayOfWeek` to display on the calendar by setting a value to [`CustomDayNamesOrder`](Calendar-Properties#CustomDayNamesOrder). When this is set back to null, the normal order is shown. This supports duplicates, non-chronological orders, and can be any length greater than 0.  
+You can specify a custom list of `DayOfWeek` to display on the calendar by setting a value to [`CustomDayNamesOrder`](Calendar-Properties#CustomDayNamesOrder). When it is null, the normal order is shown. This supports duplicates, non-chronological orders, and can be any length greater than 0.  
   
 **This is purely visual**. The calendar first determines what dates to display based on the [`StartOfWeek`](Calendar-Properties#StartOfWeek), then it applies the [`CustomDayNamesOrder`](Calendar-Properties#CustomDayNamesOrder) to the result. For example:  
 When [`CustomDayNamesOrder`](Calendar-Properties#CustomDayNamesOrder)is Sunday, Saturday, Friday, Thursday, Wednesday, Tuesday, Monday. The first row of February would be
