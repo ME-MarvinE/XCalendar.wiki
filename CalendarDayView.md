@@ -1,5 +1,5 @@
 ## Properties
-The `CalendarDayView` provides default functionality such as being selectable or changing colours by setting only two of its properties: [`CalendarView`](#CalendarView) and [`DateTime`](#DateTime).
+The `CalendarDayView` has up to 5 different display states depending on the combination of values of `IsCurrentMonth`, `IsToday`, `IsSelected`, and `IsInvalid`.
 
 The `CalendarDayView` inherits from [[FramedLabel]].
 
