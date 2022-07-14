@@ -54,7 +54,7 @@ public Calendar<CalendarDay> Calendar { get; set; } = new Calendar<CalendarDay>(
 xmlns:xcViews="clr-namespace:XCalendar.Maui.Views;assembly=XCalendar.Maui"
 ```
 
-#### Now you can start using the CalendarView
+#### Bind to the properties of your Calendar
 ```xaml
 <ContentPage 
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
