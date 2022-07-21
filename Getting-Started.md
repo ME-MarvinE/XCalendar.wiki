@@ -3,7 +3,7 @@
 #### Install the NuGet package
 * https://www.nuget.org/packages/XCalendar.Core/
 
-#### Create a Calendar
+#### Now you can use the Calendar
 ```C#
 public Calendar<CalendarDay> Calendar { get; set; } = new Calendar<CalendarDay>();
 ```
