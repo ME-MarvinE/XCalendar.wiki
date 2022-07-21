@@ -13,7 +13,7 @@ public Calendar<CalendarDay> Calendar { get; set; } = new Calendar<CalendarDay>(
 #### Install the NuGet package
 * https://www.nuget.org/packages/XCalendar.Forms/
 
-#### Create a Calendar in your Viewmodel
+#### Create a Calendar in your ViewModel
 ```C#
 public Calendar<CalendarDay> Calendar { get; set; } = new Calendar<CalendarDay>();
 ```
@@ -44,7 +44,7 @@ xmlns:xcViews="clr-namespace:XCalendar.Forms.Views;assembly=XCalendar.Forms"
 #### Install the NuGet package (Make sure 'Include prerelease' is ticked if trying to find this manually)
 * https://www.nuget.org/packages/XCalendar.Maui/
 
-#### Create a Calendar in your Viewmodel
+#### Create a Calendar in your ViewModel
 ```C#
 public Calendar<CalendarDay> Calendar { get; set; } = new Calendar<CalendarDay>();
 ```
