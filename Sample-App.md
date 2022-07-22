@@ -1,3 +1,5 @@
+The sample app has a flyout menu where you can access the following pages:
+
 ### Examples Page
 A page where you can search for examples of how to use XCalendar.
   
