@@ -1,3 +1,8 @@
+## Features
+
+Multi-range selection?
+Expose a property that lets you see all the ranges of dates that are consecutively selected. e.g 25th = 28th or 4th - 7th. This will make it easier to use templates to for example connect them.
+
 ## Xamarin Forms
 
 When MAUI becomes production ready and starts to replace Xamarin Forms (2024?), I will most likely stop development for Xamarin Forms and just work on fixes.
