@@ -20,4 +20,4 @@ A page where you can modify every single non-cosmetic property of a CalendarView
 <br/>
 <img src="https://user-images.githubusercontent.com/73718829/181290791-1ebb26b2-24e7-4dc4-b086-5295a4b14ab0.jpg" width="45%">
 <br/>
-<img src="https://user-images.githubusercontent.com/73718829/181290793-3ea07bf3-4e19-4d78-b6b2-967d49ce6972.jpg" width="45%">
+<img src="https://user-images.githubusercontent.com/73718829/181291657-9c4570d8-37a2-4909-9a68-4d833279ebba.jpg" width="45%">
