@@ -16,7 +16,11 @@ A page where you can modify every single non-cosmetic property of a CalendarView
 ## Examples Page
 A page where you can search for examples of how to use XCalendar.  
 
-Examples include:  
+Examples include: 
+ 
+### Search Menu
+
+<img src="https://user-images.githubusercontent.com/73718829/181298714-d0ef7a82-3c13-4641-92b8-2ecb9ed6fe99.jpg" width="45%">
 
 ### Event Calendar
  
