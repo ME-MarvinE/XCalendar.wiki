@@ -26,7 +26,7 @@ Examples include:
 <img src="https://user-images.githubusercontent.com/73718829/181292138-35f29f2f-877a-4245-a87d-9c7d7ecd1383.jpg" width="45%">
 <img src="https://user-images.githubusercontent.com/73718829/181292154-a4db3661-ece5-4cac-8ee6-76542d6ef34f.jpg" width="45%">
 
-### Date Selection
+### Selection
 <img src="https://user-images.githubusercontent.com/73718829/181292178-517627b1-2603-4b95-94e4-3232ef1961d5.jpg" width="45%">
 
 ### Using CalendarDayView
