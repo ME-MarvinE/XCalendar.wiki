@@ -1,15 +1,6 @@
 The sample app has a flyout menu where you can access the following pages:
 
-### Examples Page
-A page where you can search for examples of how to use XCalendar.
-  
-Examples include:
-* **Event Calendar**
-* **Custom DatePicker Dialog**
-
-* **Date Selection**
-* **Using CalendarDayView**
-### Playground Page
+## Playground Page
 A page where you can modify every single non-cosmetic property of a CalendarView. Perfect for a quick look, tests and experiments!
 
 <img src="https://user-images.githubusercontent.com/73718829/181289378-28512c2b-e3b4-415a-b720-24b8130866ef.jpg" width="45%">
@@ -21,3 +12,22 @@ A page where you can modify every single non-cosmetic property of a CalendarView
 <img src="https://user-images.githubusercontent.com/73718829/181290791-1ebb26b2-24e7-4dc4-b086-5295a4b14ab0.jpg" width="45%">
 <br/>
 <img src="https://user-images.githubusercontent.com/73718829/181291657-9c4570d8-37a2-4909-9a68-4d833279ebba.jpg" width="45%">
+
+## Examples Page
+A page where you can search for examples of how to use XCalendar.  
+
+Examples include:  
+
+### Event Calendar
+ 
+<img src="https://user-images.githubusercontent.com/73718829/181292097-ada95992-e480-44c2-aec6-a3f48813ea01.jpg" width="45%">
+
+### Custom DatePicker Dialog
+<img src="https://user-images.githubusercontent.com/73718829/181292138-35f29f2f-877a-4245-a87d-9c7d7ecd1383.jpg" width="45%">
+<img src="https://user-images.githubusercontent.com/73718829/181292154-a4db3661-ece5-4cac-8ee6-76542d6ef34f.jpg" width="45%">
+
+### Date Selection
+<img src="https://user-images.githubusercontent.com/73718829/181292178-517627b1-2603-4b95-94e4-3232ef1961d5.jpg" width="45%">
+
+### Using CalendarDayView
+<img src="https://user-images.githubusercontent.com/73718829/181292215-f30e66eb-650c-4fe5-bce0-09c601a35f67.jpg" width="45%">
