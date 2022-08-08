@@ -34,3 +34,7 @@ Examples include:
 
 ### Using CalendarDayView
 <img src="https://user-images.githubusercontent.com/73718829/181292215-f30e66eb-650c-4fe5-bce0-09c601a35f67.jpg" width="45%">
+
+### Customising A Day
+
+*Screenshot To Be Added*
