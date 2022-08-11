@@ -2,7 +2,7 @@
 
 * [`AutoRows`](Calendar-Properties#AutoRows) must be set before [`Rows`](Calendar-Properties#Rows) so that the CalendarView initialises the page correctly with the given [`Rows`](Calendar-Properties#Rows) value.
 
-* Custom Controls such as the `CalendarView` bind to themselves using the `{x:Reference}` markup extension using "This" as their name. Nesting these custom views inside others with the same name may lead to inconsistent bindings.  
+* Custom Controls such as the `CalendarDayView` bind to themselves using the `{x:Reference}` markup extension using "This" as their name. Nesting these custom views inside others with the same name may lead to inconsistent bindings.  
   * The following code returns `SomeCustomView` instead of `SomeView` for the BindingContext of `Text`.
   ```xaml
   <SomeView x:Name="This">
