@@ -1,5 +1,5 @@
 # Welcome to the XCalendar Wiki!
-### Wiki 4.0.0
+### XCalendar Wiki 4.0.0
 XCalendar is s plugin for .NET providing a Calendar.
 
 Separate packages are also available for [Xamarin Forms](https://github.com/xamarin/Xamarin.Forms) and [.NET MAUI](https://github.com/dotnet/maui).
