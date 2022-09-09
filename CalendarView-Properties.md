@@ -11,17 +11,10 @@
 | <h4>BackwardsArrowCommandParameter</h4> | `object`<br/> | The command parameter used for `BackwardsArrowCommand` |
 | <h4>DayTemplate</h4> | `DataTemplate` | How an individual day in [`Days`](CalendarView-Properties#Days) should be displayed. The `DataTemplate`'s `BindingContext` will be an `ICalendarDay`.|
 | <h4>NavigationTemplate</h4> | `ControlTemplate` | How the navigation bar is displayed. |
-| <h4>NavigationHeightRequest</h4> | `double` | The `HeightRequest` of the NavigationView. |
-| <h4>NavigationBackgroundColor</h4> | `Color` | The `BackgroundColor` of the NavigationView. |
-| <h4>NavigationTextColor</h4> | `Color` | The `TextColor` of the `NavigatedDate` text in the NavigationView. |
-| <h4>NavigationArrowColor</h4> | `Color`| The colour of the arrows in the NavigationView. |
-| <h4>NavigationArrowBackgroundColor</h4> | `Color` | The `BackgroundColor` of the arrows in the NavigationView. |
-| <h4>NavigationArrowCornerRadius</h4> | `float`| The `CornerRadius` of the arrows in the NavigationView. |
 | <h4>DayNamesTemplate</h4> | `ControlTemplate` | How the [`DaysOfWeek`](CalendarView-Properties#DaysOfWeek) should be displayed. |
 | <h4>DayNamesHeightRequest</h4> | `double`| The `HeightRequest` of the DayNamesView. |
 | <h4>DayNameTemplate</h4> | `DataTemplate` | How an individual `DayOfWeek` in the [`DaysOfWeek`](CalendarView-Properties#DaysOfWeek) should be displayed. The `DataTemplate`'s `BindingContext` will be an `ICalendarDay`. |
 | <h4>DayNameVerticalSpacing</h4> | `double`| The vertical spacing between the DayNames in the DayNamesView. |
-| <h4>DayNameHorizontalSpacing</h4> | `double`| The horizontal spacing between the DayNames in the DayNamesView. |
-| <h4>DayNameTextColor</h4> | `Color`| The `TextColor` of an individual DayName in the DayNamesView.|
-| <h4>MonthViewTemplate</h4> | `ControlTemplate` | How [`Days`](CalendarView-Properties#Days) should be displayed. |
-| <h4>MonthViewHeightRequest</h4> | `double`| The `HeightRequest` of the MonthView.|
+| <h4>DayNameHorizontalSpacing</h4> | `double`| The horizontal spacing between the day names in the days of week. |
+| <h4>DaysViewTemplate</h4> | `ControlTemplate` | How [`Days`](CalendarView-Properties#Days) should be displayed. |
+| <h4>DaysViewHeightRequest</h4> | `double`| The `HeightRequest` of the DaysView.|
