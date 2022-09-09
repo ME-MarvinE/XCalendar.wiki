@@ -14,8 +14,7 @@
 
 # CalendarView
 * ### [[CalendarView Properties]]
-* ### [[CalendarDayView]]
-* ### [[FramedLabel]]
+* ### [[DayView]]
 
 # Other
 * ### [[Extensions]]
