@@ -12,7 +12,7 @@
 * ### [[Events]]
 * ### [[Edge Cases]]
 
-# CalendarView
+# CalendarView Components
 * ### [[CalendarView Properties]]
 * ### [[NavigationView Properties]]
 * ### [[DaysView Properties]]
