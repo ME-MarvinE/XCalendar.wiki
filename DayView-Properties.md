@@ -1,5 +1,5 @@
 ## Properties
-The `CalendarDayView` contains all the properties of a [Label](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/text/label).
+The `DayView` contains all the properties of a [Label](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/text/label).
 
 | Property | Type | Description |
 | ---------| -----| ----------- |
