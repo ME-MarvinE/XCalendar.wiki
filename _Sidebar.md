@@ -14,6 +14,8 @@
 
 # CalendarView
 * ### [[CalendarView Properties]]
+* ### [[NavigationView]]
+* ### [[DaysView]]
 * ### [[DayView]]
 
 # Other
