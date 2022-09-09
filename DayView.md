@@ -1,5 +1,5 @@
 ## Properties
-The `CalendarDayView` inherits from [[FramedLabel]].
+The `CalendarDayView` contains all the properties of a [Label](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/text/label).
 
 | Property | Type | Description |
 | ---------| -----| ----------- |
@@ -20,27 +20,22 @@ The `CalendarDayView` inherits from [[FramedLabel]].
 | <h4>CurrentMonthCommandParameter</h4> | `object`| The command parameter used for [`CurrentMonthCommand`](#CurrentMonthCommand) |
 | <h4>CurrentMonthBackgroundColor</h4> | `Color`| The `BackgroundColor` to use in the `DayState.CurrentMonth` [`DayState`](#DayState) |
 | <h4>CurrentMonthTextColor</h4> | `Color`| The `TextColor` to use in the `DayState.CurrentMonth` [`DayState`](#DayState) |
-| <h4>CurrentMonthBorderColor</h4> | `Color`| The `BorderColor` to use in the `DayState.CurrentMonth` [`DayState`](#DayState) |
 | <h4>OtherMonthCommand</h4> | `ICommand`| The command to execute when tapping on a day in the `DayState.OtherMonth` [`DayState`](#DayState). |
 | <h4>OtherMonthCommandParameter</h4> | `object`| The command parameter used for [`OtherMonthCommand`](#OtherMonthCommand) |
 | <h4>OtherMonthBackgroundColor</h4> | `Color`| The `BackgroundColor` to use in the `DayState.OtherMonth` [`DayState`](#DayState) |
 | <h4>OtherMonthTextColor</h4> | `Color`| The `TextColor` to use in the `DayState.OtherMonth` [`DayState`](#DayState) |
-| <h4>OtherMonthBorderColor</h4> | `Color`| The `BorderColor` to use in the `DayState.OtherMonth` [`DayState`](#DayState) |
 | <h4>TodayCommand</h4> | `ICommand`| The command to execute when tapping on a day in the `DayState.Today` [`DayState`](#DayState). |
 | <h4>TodayCommandParameter</h4> | `object`| The command parameter used for [`TodayCommand`](#TodayCommand) |
 | <h4>TodayBackgroundColor</h4> | `Color`| The `BackgroundColor` to use in the `DayState.Today` [`DayState`](#DayState) |
 | <h4>TodayTextColor</h4> | `Color`| The `TextColor` to use in the `DayState.Today` [`DayState`](#DayState) |
-| <h4>TodayBorderColor</h4> | `Color`| The `BorderColor` to use in the `DayState.Today` [`DayState`](#DayState) |
 | <h4>SelectedCommand</h4> | `ICommand`| The command to execute when tapping on a day in the `DayState.Selected` [`DayState`](#DayState). |
 | <h4>SelectedCommandParameter</h4> | `object`| The command parameter used for [`SelectedCommand`](#SelectedCommand) |
 | <h4>SelectedBackgroundColor</h4> | `Color`| The `BackgroundColor` to use in the `DayState.Selected` [`DayState`](#DayState) |
 | <h4>SelectedTextColor</h4> | `Color`| The `TextColor` to use in the `DayState.Selected` [`DayState`](#DayState) |
-| <h4>SelectedBorderColor</h4> | `Color`| The `BorderColor` to use in the `DayState.Selected` [`DayState`](#DayState) |
 | <h4>InvalidCommand</h4> | `ICommand`| The command to execute when tapping on a day in the `DayState.Invalid` [`DayState`](#DayState). |
 | <h4>InvalidCommandParameter</h4> | `object`| The command parameter used for [`InvalidCommand`](#InvalidCommand) |
 | <h4>InvalidBackgroundColor</h4> | `Color`| The `BackgroundColor` to use in the `DayState.Invalid` [`DayState`](#DayState) |
 | <h4>InvalidTextColor</h4> | `Color`| The `TextColor` to use in the `DayState.Invalid` [`DayState`](#DayState) |
-| <h4>InvalidBorderColor</h4> | `Color`| The `BorderColor` to use in the `DayState.Invalid` [`DayState`](#DayState) |
   
 ## DayStates
 There are 5 DayStates a CalendarDayView can be in:
