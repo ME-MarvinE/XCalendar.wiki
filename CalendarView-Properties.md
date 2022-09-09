@@ -5,10 +5,10 @@
 | <h4>NavigatedDate</h4> | `DateTime` | The date the CalendarView is currently navigated to.  |
 | <h4>Days</h4> | `IEnumerable<ICalendarDay>`<br/> | The days currently being displayed by the calendar. |
 | <h4>DaysOfWeek</h4> | `IList<DayOfWeek>`<br/> | The days of the week currently being displayed by the calendar. |
-| <h4>ForwardsArrowCommand</h4> | `ICommand`<br/> | The command to execute when the right arrow is pressed. |
-| <h4>ForwardsArrowCommandParameter</h4> | `object`<br/> | The command parameter used for `ForwardsArrowCommand` |
-| <h4>BackwardsArrowCommand</h4> | `ICommand`<br/> | The command to execute when the left arrow is pressed. |
-| <h4>BackwardsArrowCommandParameter</h4> | `object`<br/> | The command parameter used for `BackwardsArrowCommand` |
+| <h4>ForwardsArrowCommand</h4> | `ICommand`<br/> | The `ForwardsArrowCommand` of the `NavigationView`.|
+| <h4>ForwardsArrowCommandParameter</h4> | `object`<br/> | The `ForwardsArrowCommandParameter` of the `NavigationView`. |
+| <h4>BackwardsArrowCommand</h4> | `ICommand`<br/> | The `BackwardsArrowCommand` of the `NavigationView`. |
+| <h4>BackwardsArrowCommandParameter</h4> | `object`<br/> | The `BackwardsArrowCommandParameter` of the `NavigationView`. |
 | <h4>DayTemplate</h4> | `DataTemplate` | How an individual day in [`Days`](CalendarView-Properties#Days) should be displayed. The `DataTemplate`'s `BindingContext` will be an `ICalendarDay`.|
 | <h4>NavigationTemplate</h4> | `ControlTemplate` | How the navigation bar is displayed. |
 | <h4>DayNamesTemplate</h4> | `ControlTemplate` | How the [`DaysOfWeek`](CalendarView-Properties#DaysOfWeek) should be displayed. |
