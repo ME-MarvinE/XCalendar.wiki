@@ -2,7 +2,7 @@
 
 | Property | Type | Description |
 | ---------| -----| ----------- |
-| <h4>NavigatedDate</h4> | `DateTime` | The date the CalendarView is currently navigated to.  |
+| <h4>NavigatedDate</h4> | `DateTime` | The date used to generate the days that are displayed. |
 | <h4>Days</h4> | `IEnumerable<ICalendarDay>`<br/> | The days currently being displayed by the calendar. |
 | <h4>DaysOfWeek</h4> | `IList<DayOfWeek>`<br/> | The days of the week currently being displayed by the calendar. |
 | <h4>ForwardsArrowCommand</h4> | `ICommand`<br/> | The `ForwardsArrowCommand` of the [NavigationView](https://github.com/ME-MarvinE/XCalendar/wiki/NavigationView-Properties).|
