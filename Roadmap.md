@@ -7,7 +7,7 @@
 
 ## Xamarin Forms
 
-When MAUI becomes production ready and starts to replace Xamarin Forms (2024?), I will most likely stop development for Xamarin Forms and only work on fixes for its latest version.
+When MAUI becomes production ready and starts to replace Xamarin Forms (Mid 2023?), I will most likely stop development for Xamarin Forms and only work on fixes for its latest version.
 
 ## MAUI
 I plan to get this into the [MAUI Community Toolkit](https://github.com/CommunityToolkit/Maui).
