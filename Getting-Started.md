@@ -41,7 +41,7 @@ xmlns:xcViews="clr-namespace:XCalendar.Forms.Views;assembly=XCalendar.Forms"
 
 # .NET MAUI
 
-#### Install the NuGet package (Make sure 'Include prerelease' is ticked if trying to find this manually)
+#### Install the NuGet package
 * https://www.nuget.org/packages/XCalendar.Maui/
 
 #### Create a Calendar in your ViewModel
