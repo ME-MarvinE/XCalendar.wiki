@@ -16,9 +16,8 @@ A page where you can modify almost every single property of a CalendarView. Perf
 ## Examples Page
 A page where you can search for examples of how to use XCalendar.  
 
-<img src="https://user-images.githubusercontent.com/73718829/181298714-d0ef7a82-3c13-4641-92b8-2ecb9ed6fe99.jpg" width="45%">
-<br/>
-<br/>
+<img src="https://user-images.githubusercontent.com/73718829/209573500-f96f9d88-2e58-43c0-9cdd-cf1cd94fd3ce.png" width="45%">
+
 Examples include: 
 
 ### Event Calendar
@@ -32,7 +31,7 @@ Examples include:
 ### Selection
 <img src="https://user-images.githubusercontent.com/73718829/181292178-517627b1-2603-4b95-94e4-3232ef1961d5.jpg" width="45%">
 
-### Using CalendarDayView
+### Using DayView
 
 <img src="https://user-images.githubusercontent.com/73718829/209572305-294451f5-b62f-44bb-b330-5ba44309d1ae.png" width="45%">
 
