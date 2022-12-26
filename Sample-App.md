@@ -33,8 +33,15 @@ Examples include:
 <img src="https://user-images.githubusercontent.com/73718829/181292178-517627b1-2603-4b95-94e4-3232ef1961d5.jpg" width="45%">
 
 ### Using CalendarDayView
-<img src="https://user-images.githubusercontent.com/73718829/181292215-f30e66eb-650c-4fe5-bce0-09c601a35f67.jpg" width="45%">
+
+<img src="https://user-images.githubusercontent.com/73718829/209572305-294451f5-b62f-44bb-b330-5ba44309d1ae.png" width="45%">
 
 ### Customising A Day
 
-*Screenshot To Be Added*
+<img src="https://user-images.githubusercontent.com/73718829/209572332-b78a457e-7c1c-44d8-9d48-1124efe837c1.png" width="45%">
+
+Animated Swipable Calendar
+
+
+https://user-images.githubusercontent.com/73718829/209573341-b506e399-631b-4cdd-b840-d17bb5ddfb85.mp4
+
