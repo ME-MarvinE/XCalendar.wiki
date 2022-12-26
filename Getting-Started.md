@@ -1,1 +1,1 @@
-You can view a basic implementation of XCalendar at https://github.com/ME-MarvinE/XCalendarGettingStarted
+You can view a basic implementation and guide for XCalendar at https://github.com/ME-MarvinE/XCalendarGettingStarted
