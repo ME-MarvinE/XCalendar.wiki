@@ -1,3 +1,3 @@
 * When setting the value of [`DayNameTemplate`](CalendarView-Properties#DayNameTemplate), in some cases, the `DataTemplate`'s `x:DataType` property needs to be set in order for Converters or DataTriggers to work.
 
-* [`AutoRows`](Calendar-Properties#AutoRows) must be set before [`Rows`](Calendar-Properties#Rows) so that the CalendarView initialises the page correctly with the given [`Rows`](Calendar-Properties#Rows) value.
+* If the amount of rows does not initialise correctly, try setting [`AutoRows`](Calendar-Properties#AutoRows) before the [`Rows`](Calendar-Properties#Rows).
