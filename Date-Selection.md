@@ -2,7 +2,6 @@
 Selection can be performed by calling the `ChangeDateSelection` method. 
 
 Selection can also be performed by changing or modifying the [`SelectedDates`](Calendar-Properties#SelectedDates) collection.  
-**Note:** This does not make use of the [Selection Options](#selection-options).    
   
 Selection can also be performed by setting the [`RangeSelectionStart`](Calendar-Properties#RangeSelectionStart) and [`RangeSelectionEnd`](Calendar-Properties#RangeSelectionEnd) properties. If they are both not null, `CommitRangeSelection` will be called and they will be set back to null.
 
