@@ -40,8 +40,7 @@ Examples include:
 
 <img src="https://user-images.githubusercontent.com/73718829/209572332-b78a457e-7c1c-44d8-9d48-1124efe837c1.png" width="45%">
 
-Animated Swipable Calendar
-
+### Animated Swipable Calendar
 
 https://user-images.githubusercontent.com/73718829/209573341-b506e399-631b-4cdd-b840-d17bb5ddfb85.mp4
 
