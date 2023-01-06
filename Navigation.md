@@ -10,9 +10,9 @@ For example:
 * `NavigationTimeUnit.Month` + a navigation amount of 3 will move the calendar 3 months forward.
 * `NavigationTimeUnit.Year` + a navigation amount of -8 will move the calendar 8 years backward.
 
-### NavigationTimeUnit
+### Time Unit
 
-The `NavigationTimeUnit` can be changed by setting the `NavigationTimeUnit` property of the Calendar.
+The time unit the `NavigateCalendar` method uses can be changed by setting the `NavigationTimeUnit` property of the Calendar.
 
 ### Limiting
 
