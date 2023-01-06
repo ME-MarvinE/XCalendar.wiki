@@ -6,8 +6,8 @@
 
 # Guides
 * ### [[Navigation]]
-* ### [[Date Selection]]
 * ### [[Displaying Dates]]
+* ### [[Date Selection]]
 * ### [[Events]]
 * ### [[Tips]]
 
