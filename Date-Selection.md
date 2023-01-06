@@ -1,8 +1,8 @@
 # Calendar
 
-Selection can also be performed by changing/modifying the `SelectedDates` collection.
+Selection can be performed by changing/modifying the `SelectedDates` collection.
 
-Alternatively, Selection can be performed by calling the `ChangeDateSelection` method. 
+Alternatively, selection can be performed by calling the `ChangeDateSelection` method. 
 
 Selection can also be performed by setting the `RangeSelectionStart` and `RangeSelectionEnd` properties to non-null values. If they are both not null, `CommitRangeSelection` will be called and they will be set back to null. This mimicks what the `ChangeDateSelection` method does when the Calendar's `SelectionType` property is set to `SelectionType.Range`.
 
