@@ -40,12 +40,16 @@ For example, when the start of the week is Monday, these are the values that wil
 
 # Day Of Week Order
 
-The displayed dates are stored in the `DayNamesOrder` property. The value of this is automatically calculated by the Calendar based on the values of its `StartOfWeek` and `CustomDayNamesOrder`. The `CustomDayNamesOrder` property supports duplicates and non-chronological orders, but must have at least one value. 
+The displayed dates are stored in the `DayNamesOrder` property.
 
-The value of `DayNamesOrder` is calculated in the following way:
-* The Calendar determines the default order of the days of the week using the value of the `StartOfWeek` property of the Calendar.
-* If the `CustomDayNamesOrder` property of the Calendar is `null`, this default order will be shown.
-* If the `CustomDayNamesOrder` property of the Calendar is not `null`, the Calendar will cherry-pick from this default order to create your custom order of days of the week.
+The value of the `DayNamesOrder` is automatically calculated by the Calendar based on the values of its `StartOfWeek` and `CustomDayNamesOrder`: 
+
+* First, the Calendar determines the default order of the days of the week using the value of the `StartOfWeek` property of the Calendar.
+* Then, the Calendar creates a default list of dates based on the days of week in the calculated order.
+* If the `CustomDayNamesOrder` property of the Calendar **is** `null`, these default dates will be shown. 
+* If the `CustomDayNamesOrder` property of the Calendar **is not** `null`, the Calendar will cherry-pick values from these default dates, mapping their DayOfWeek to the values specified in the `CustomDayNamesOrder` property and shows the result.
+
+The `CustomDayNamesOrder` property supports duplicates and non-chronological orders, but must contain at least one value. 
 
 <details>
 
