@@ -10,7 +10,7 @@
 | <h4>BackwardsArrowCommand</h4> | `ICommand`<br/> | The `BackwardsArrowCommand` of the [NavigationView](https://github.com/ME-MarvinE/XCalendar/wiki/NavigationView-Properties). |
 | <h4>BackwardsArrowCommandParameter</h4> | `object`<br/> | The `BackwardsArrowCommandParameter` of the [NavigationView](https://github.com/ME-MarvinE/XCalendar/wiki/NavigationView-Properties). |
 | <h4>DayTemplate</h4> | `DataTemplate` | How an individual day in [`Days`](CalendarView-Properties#Days) should be displayed. The `DataTemplate`'s `BindingContext` will be an `ICalendarDay`.|
-| <h4>NavigationTemplate</h4> | `ControlTemplate` | How the navigation bar is displayed. |
+| <h4>NavigationViewTemplate</h4> | `ControlTemplate` | How the navigation bar is displayed. |
 | <h4>DayNamesTemplate</h4> | `ControlTemplate` | How the [`DaysOfWeek`](CalendarView-Properties#DaysOfWeek) should be displayed. |
 | <h4>DayNamesHeightRequest</h4> | `double`| The `HeightRequest` of the DayNamesView. |
 | <h4>DayNameTemplate</h4> | `DataTemplate` | How an individual `DayOfWeek` in the [`DaysOfWeek`](CalendarView-Properties#DaysOfWeek) should be displayed. The `DataTemplate`'s `BindingContext` will be an `ICalendarDay`. |
