@@ -2,7 +2,7 @@
 
 ## Navigation using the `NavigateCalendar` method
 
-The Calendar can be navigated using the `NavigateCalendar` method. It takes a parameter specifying how many `NavigationTimeUnit` to navigate by.
+The Calendar can be navigated using the `NavigateCalendar` method. It takes a parameter specifying how many time units to navigate by.
 
 For example:  
 * `NavigationTimeUnit.Day` + a navigation amount of 15 will move the calendar 15 days forward.
