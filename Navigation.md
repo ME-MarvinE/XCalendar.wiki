@@ -1,20 +1,34 @@
 # Navigation
-Navigation can be performed by calling the 'NavigateCalendar' method.  
-Navigation can also be performed by changing the [`NavigatedDate`](CalendarView#NavigatedDate) property.
 
-## Navigation Options
+## Calendar
 
-### Navigation Amount
-You can change the time unit the calendar navigates in by changing the [`NavigationTimeUnit`](CalendarView#NavigationTimeUnit) property.  
-You can change the amount the forwards and backwards arrows navigate by by changing the [`BackwardsNavigationAmount`](CalendarView#BackwardsNavigationAmount) and [`ForwardsNavigationAmount`](CalendarView#ForwardsNavigationAmount) properties.  
+### Navigating using the `NavigateCalendar` method
+
+#### NavigationTimeUnit
+
+The Calendar can be navigated using the `NavigateCalendar` method. It takes a parameter specifying how many `NavigationTimeUnit` to navigate by.
+The `NavigationTimeUnit` can be changed by setting the `NavigationTimeUnit` property of the Calendar.
+
 For example:  
-* `NavigationTimeUnit.Day` + a NavigationAmount of 15 will move the calendar 15 days forward.
-* `NavigationTimeUnit.Day` + a NavigationAmount of -15 will move the calendar 15 days backward.
-* `NavigationTimeUnit.Month` + a NavigationAmount of 3 will move the calendar 3 months forward.
-* `NavigationTimeUnit.Year` + a NavigationAmount of -8 will move the calendar 8 years backward.
+* `NavigationTimeUnit.Day` + a navigation amount of 15 will move the calendar 15 days forward.
+* `NavigationTimeUnit.Day` + a navigation amount of -15 will move the calendar 15 days backward.
+* `NavigationTimeUnit.Month` + a navigation amount of 3 will move the calendar 3 months forward.
+* `NavigationTimeUnit.Year` + a navigation amount of -8 will move the calendar 8 years backward.
 
-### Limiting
-Navigation can be limited to a specific range of dates by changing the [`NavigationLowerBound`](CalendarView#NavigationLowerBound) and [`NavigationUpperBound`](CalendarView#NavigationUpperBound) properties.
+#### Limiting
+
+Navigation can be limited to a specific range of dates by changing the `NavigationLowerBound` and `NavigationUpperBound properties of the Calendar.
 
 ### Looping
-You can specify the behaviour of the CalendarView when trying to navigate outside the bounds defined by [`NavigationLowerBound`](CalendarView#NavigationLowerBound) and [`NavigationUpperBound`](CalendarView#NavigationUpperBound) by changing the [`NavigationLoopMode`](CalendarView#NavigationLoopMode) property.
+You can specify the behaviour of the CalendarView when trying to navigate outside the bounds defined by `NavigationLowerBound` and `NavigationUpperBound` by changing the `NavigationLoopMode` property.
+
+### Navigating using the `NavigatedDate` property
+
+The Calendarcan be navigated by setting the `NavigatedDate` property of the Calendar.
+
+## CalendarView
+
+The CalendarView does not have navigation built into it by default. Instead, it exposes the `BackwardsArrowCommand`, `BackwardsArrowCommandParameter`, `ForwardsArrowCommand`, and `ForwardsArrowCommandParameter` which can be used to implement this functionality.
+
+The CalendarView displays its navigation bar using a `NavigationView`. Its appearance can be changed using the `NavigationViewTemplate` property of the CalendarView.
+
