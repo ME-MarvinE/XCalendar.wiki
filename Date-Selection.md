@@ -1,17 +1,22 @@
-# Selection
-Selection can be performed by calling the `ChangeDateSelection` method. 
+# Calendar
 
-Selection can also be performed by changing or modifying the [`SelectedDates`](Calendar-Properties#SelectedDates) collection.  
-  
-Selection can also be performed by setting the [`RangeSelectionStart`](Calendar-Properties#RangeSelectionStart) and [`RangeSelectionEnd`](Calendar-Properties#RangeSelectionEnd) properties. If they are both not null, `CommitRangeSelection` will be called and they will be set back to null.
+Selection can also be performed by changing/modifying the `SelectedDates` collection.
 
-## Selection Options
-How the user can choose a date to select is dependent on the [`SelectionType`](Calendar-Properties#SelectionType) property.  
+Alternatively, Selection can be performed by calling the `ChangeDateSelection` method. 
 
-What happens when the user has chosen a date to select is dependent on the [`SelectionAction`](Calendar-Properties#SelectionAction) property.  
+Selection can also be performed by setting the `RangeSelectionStart` and `RangeSelectionEnd` properties to non-null values. If they are both not null, `CommitRangeSelection` will be called and they will be set back to null. This mimicks what the `ChangeDateSelection` method does when the Calendar's `SelectionType` property is set to `SelectionType.Range`.
 
-Different combinations of the [`SelectionType`](Calendar-Properties#SelectionType) and [`SelectionAction`](Calendar-Properties#SelectionAction) properties can be used to define specific behaviours for selecting dates.  
+The way in which dates are selected can be changed by setting the Calendar's `SelectionType` property.
+
+The action taken when calling the `ChangeDateSelection` or `CommitRangeSelection` methods can be changed by setting the `SelectionAction` property.  
+
+Different combinations of the `SelectionType` and `SelectionAction` result in different behaviours when calling the `ChangeDateSelection` method.
+ 
 For example:  
 * `SelectionType.Single` + `SelectionAction.Replace` will achieve traditional single selection.
 * `SelectionType.Single` + `SelectionAction.Modify` will achieve traditional multiple selection.
 * `SelectionType.Range` + `SelectionAction.Replace` will achieve traditional range selection.
+
+# CalendarView
+
+The CalendarView does not implement selection by default. The easiest way to implement this is to set the CalendarView's `DayTemplate` to a DayView and set its `CurrentMonthCommand`, `TodayComand`, and `SelectedCommand` to a command that will itself in the CalendarView's binded `Days` collection.
