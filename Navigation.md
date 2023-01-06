@@ -10,11 +10,11 @@ For example:
 * `NavigationTimeUnit.Month` + a navigation amount of 3 will move the calendar 3 months forward.
 * `NavigationTimeUnit.Year` + a navigation amount of -8 will move the calendar 8 years backward.
 
-### Limiting
+## Limiting
 
 Navigation can be limited to a specific range of dates by changing the `NavigationLowerBound` and `NavigationUpperBound` properties of the Calendar.
 
-### Looping
+## Looping
 You can specify the behaviour of the CalendarView when trying to navigate outside the bounds defined by `NavigationLowerBound` and `NavigationUpperBound` by changing the `NavigationLoopMode` property.
 
 # CalendarView
