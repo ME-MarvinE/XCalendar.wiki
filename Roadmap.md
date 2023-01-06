@@ -2,7 +2,6 @@
 
 * Multi-range selection?
 * Expose a property that lets you see all the ranges of dates that are consecutively selected. e.g 25th = 28th or 4th - 7th. This will make it easier to use templates to for example connect them.
-* Add more examples in sample app.
 * Better documentation of DayOfWeek extensions and DateTime extensions.
 
 ## Xamarin Forms
