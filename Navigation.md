@@ -4,15 +4,15 @@
 
 The Calendar can be navigated using the `NavigateCalendar` method. It takes a parameter specifying how many `NavigationTimeUnit` to navigate by.
 
-### NavigationTimeUnit
-
-The `NavigationTimeUnit` can be changed by setting the `NavigationTimeUnit` property of the Calendar.
-
 For example:  
 * `NavigationTimeUnit.Day` + a navigation amount of 15 will move the calendar 15 days forward.
 * `NavigationTimeUnit.Day` + a navigation amount of -15 will move the calendar 15 days backward.
 * `NavigationTimeUnit.Month` + a navigation amount of 3 will move the calendar 3 months forward.
 * `NavigationTimeUnit.Year` + a navigation amount of -8 will move the calendar 8 years backward.
+
+### NavigationTimeUnit
+
+The `NavigationTimeUnit` can be changed by setting the `NavigationTimeUnit` property of the Calendar.
 
 ### Limiting
 
