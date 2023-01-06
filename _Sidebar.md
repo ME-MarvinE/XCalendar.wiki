@@ -10,7 +10,6 @@
 * ### [[Displaying Dates]]
 * ### [[Events]]
 * ### [[Tips]]
-* ### [[Edge Cases]]
 
 # Documentation
 * ### [[Calendar Properties]]
