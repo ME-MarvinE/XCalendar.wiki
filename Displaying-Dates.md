@@ -125,3 +125,11 @@ For Example:
   
 * If `Rows` is set to 1, `PageStartMode.FirstDayOfMonth` would only ever display the first week of the `NavigatedDate`'s month.
 * If `Rows` is set to 6, `PageStartMode.FirstDayOfYear` would only ever display the first 6 weeks of the `NavigatedDate`'s year.
+
+# CalendarView
+
+The bare minimum needed to get the CalendarView working is to set the `NavigatedDate`, `DayNamesOrder`, and `Days` properties of the CalendarView.
+
+A day can be customised by setting the CalendarView's `DayTemplate` property.
+
+The container for days can be customised by setting the CalendarView's `DaysViewTemplate` property.
