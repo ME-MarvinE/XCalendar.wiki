@@ -10,7 +10,6 @@
 * ### [[Displaying Dates]]
 * ### [[Events]]
 * ### [[Edge Cases]]
-* ### [[Converters]]
 
 # Documentation
 * ### [[Calendar Properties]]
@@ -19,3 +18,4 @@
 * ### [[DaysView Properties]]
 * ### [[DayView Properties]]
 * ### [[Extensions]]
+* ### [[Converters]]
