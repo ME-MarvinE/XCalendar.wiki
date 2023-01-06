@@ -1,4 +1,6 @@
-# Start of the Week
+# Calendar
+
+## Start of the Week
 
 You can specify what day of the week should be considered as the start by setting the `StartOfWeek` property of the Calendar.
 
@@ -7,7 +9,7 @@ For Example:
 * When `StartOfWeek` is `DayOfWeek.Wednesday`, the first row of February 2022 would be 26th Jan - 1st Feb
 * When `StartOfWeek` is `DayOfWeek.Sunday`, the first row of February 2022 would be 31st Jan - 6th Feb
 
-# Rows
+## Rows
 
 You can set how many rows you want to display by changing the `Rows` property of the Calendar.
 
@@ -38,7 +40,7 @@ For example, when the start of the week is Monday, these are the values that wil
 
 </details>
 
-# Day Of Week Order
+## Day Of Week Order
 
 The displayed dates are stored in the `DayNamesOrder` property.
 
@@ -115,7 +117,7 @@ The `CustomDayNamesOrder` property supports duplicates and non-chronological ord
 
 </details>
   
-# Page Start Mode
+## Page Start Mode
 
 You can set the date that the page starts on relative to the `NavigatedDate` by setting the `PageStartMode` property of the Calendar.
 
