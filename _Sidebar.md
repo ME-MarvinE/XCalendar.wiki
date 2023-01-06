@@ -4,20 +4,18 @@
 * ### [[Sample App]]
 * ### [[Roadmap]]
 
-# Calendar
-* ### [[Calendar Properties]]
+# Guides
 * ### [[Navigation]]
 * ### [[Date Selection]]
 * ### [[Displaying Dates]]
 * ### [[Events]]
 * ### [[Edge Cases]]
 
-# CalendarView Components
+# Documentation
+* ### [[Calendar Properties]]
 * ### [[CalendarView Properties]]
 * ### [[NavigationView Properties]]
 * ### [[DaysView Properties]]
 * ### [[DayView Properties]]
-
-# Other
 * ### [[Extensions]]
 * ### [[Converters]]
