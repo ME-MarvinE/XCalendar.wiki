@@ -2,8 +2,8 @@
 
 ## Navigation using the `NavigateCalendar` method
 
-
 The Calendar can be navigated using the `NavigateCalendar` method. It takes a parameter specifying how many `NavigationTimeUnit` to navigate by.
+
 ### NavigationTimeUnit
 
 The `NavigationTimeUnit` can be changed by setting the `NavigationTimeUnit` property of the Calendar.
