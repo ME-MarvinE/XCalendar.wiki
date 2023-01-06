@@ -1,51 +1,121 @@
-# Rows
-You can set how many rows you want to display by setting the [`Rows`](Calendar-Properties#Rows) property.  
-  
-The amount of rows can be automatically calculated based on the month by setting [`AutoRows`](Calendar-Properties#AutoRows) to `true`.  
-To make sure that the amount of rows displayed is the same for each month, [`AutoRowsIsConsistent`](Calendar-Properties#AutoRowsIsConsistent) can be set to `true`.
-For example:  
-* When [`StartOfWeek`](Calendar-Properties#StartOfWeek) is Monday, the highest number of rows a month can have in 2022 is January, May, or October with 6. So despite other months needing less rows (Such as June needing 5), 6 rows will be shown for them too.
-* When [`StartOfWeek`](Calendar-Properties#StartOfWeek) is Monday, the highest number of rows a month can have in 2021 is May or August with 6. So despite other months needing less rows (Such as February needing 4), 6 rows will be shown for them too.
-
-**Note:** Please see the [Edge Cases](Edge-Cases) page about the [`Rows`](Calendar-Properties#Rows) property.
-  
 # Start of the Week
 
-You can change the [`StartOfWeek`](Calendar-Properties#StartOfWeek) property in order to specify what day of the week should be considered as the start.
+You can specify what day of the week should be considered as the start by setting the `StartOfWeek` property of the Calendar.
+
 For Example:
-* The first row of February 2022 would display 1st Feb - 7th Feb when [`StartOfWeek`](Calendar-Properties#StartOfWeek) is Monday.
-* The first row of February 2022 would display 31st Jan - 6th Feb when [`StartOfWeek`](Calendar-Properties#StartOfWeek) is Sunday.
-* The first row of February 2022 would display 26th Jan - 1st Feb when [`StartOfWeek`](Calendar-Properties#StartOfWeek) is Wednesday.
-  
-# Custom Day Names Order
+* When `StartOfWeek` is `DayOfWeek.Monday`, the first row of February 2022 would be 1st Feb - 7th Feb.
+* When `StartOfWeek` is `DayOfWeek.Wednesday`, the first row of February 2022 would be 26th Jan - 1st Feb
+* When `StartOfWeek` is `DayOfWeek.Sunday`, the first row of February 2022 would be 31st Jan - 6th Feb
 
-You can specify a custom list of `DayOfWeek` to display on the calendar by setting a value to [`CustomDayNamesOrder`](Calendar-Properties#CustomDayNamesOrder). If it is null, the normal order based on the [`StartOfWeek`](Calendar-Properties#StartOfWeek) is shown. This supports duplicates, non-chronological orders, and can be any length greater than 0.  
-  
-The calendar first determines what dates to display based on the [`StartOfWeek`](Calendar-Properties#StartOfWeek), then it applies the [`CustomDayNamesOrder`](Calendar-Properties#CustomDayNamesOrder) to the result. For example:  
-When [`CustomDayNamesOrder`](Calendar-Properties#CustomDayNamesOrder)is Sunday, Saturday, Friday, Thursday, Wednesday, Tuesday, Monday. The first row of February would be
-```
-With a StartOfWeek of Monday:
-31st-Jan, 1st-Feb, 2nd-Feb, 3rd-Feb, 4th-Feb, 5th-Feb, 6th-Feb Normally.
-6th-Feb, 5th-Feb, 4th-Feb, 3rd-Feb, 2nd-Feb, 1st-Feb, 31st-Jan With CustomDayNamesOrder.
-```
+# Rows
 
-```
-With a StartOfWeek of Sunday:
-30th-Jan, 31st-Jan, 1st-Feb, 2nd-Feb, 3rd-Feb, 4th-Feb, 5th-Feb Normally.
-30th-Jan, 5th-Feb, 4rd-Feb, 3nd-Feb, 2nd-Feb, 1st-Feb, 31st-Jan With CustomDayNamesOrder.
-```
+You can set how many rows you want to display by changing the `Rows` property of the Calendar.
 
-```
-With a StartOfWeek of Wednesday:
-26th-Jan, 27th-Jan, 28th-Jan, 29th-Jan, 30th-Jan, 31st-Jan, 1st-Feb Normally.
-30th-Jan, 29th-Jan, 28th-Jan, 27th-Jan, 26th-Jan, 1st-Feb, 31st-Jan With CustomDayNamesOrder.
-```
+Alternatively, the Calendar can automatically set the `Rows` value to the minimum amount needed to display every week of the `NavigatedDate`'s month. This can be done by setting the `AutoRows` property of the Calendar to `true`. You can ensure that `AutoRows` always uses the highest `Rows` value required in the year by setting the `AutoRowsIsConsistent` property of the Calendar to `true`.
+
+
+<details>
+
+<summary>
+<b>AutoRows Examples</b>
+</summary>
+
+For example, when the start of the week is Monday, these are the values that will be calculated using `AutoRows`:
+| Date | Value | Value (AutoRowsIsConsistent) |
+| ----- | -------- | -------------------------------- |
+| January 2021 | 5 | 6 |
+| February 2021 | 4 | 6 |
+| March 2021 | 5 | 6 |
+| April 2021 | 5 | 6 |
+| May 2021 | 6 | 6 |
+| June 2021 | 5 | 6 |
+| July 2021 | 5 | 6 |
+| August 2021 | 6 | 6 |
+| September 2021 | 5 | 6 |
+| Ocotober 2021 | 5 | 6 |
+| November 2021 | 5 | 6 |
+| December 2021 | 5 | 6 |
+
+</details>
+
+# Day Of Week Order
+
+The order of the days of the week is calculated by the Calendar based on the values of its `StartOfWeek` and `CustomDayNamesOrder` properties and stores the resulting order in its `DayNamesOrder` property. The `CustomDayNamesOrder` property supports duplicates and non-chronological orders, but must have at least one value. 
+
+The value of `DayNamesOrder` is calculated in the following way:
+* The Calendar determines the default order of the days of the week using the value of the `StartOfWeek` property of the Calendar.
+* If the `CustomDayNamesOrder` property of the Calendar is `null`, this default order will be shown.
+* If the `CustomDayNamesOrder` property of the Calendar is not `null`, the Calendar will cherry-pick from this default order to create your custom order of days of the week.
+
+<details>
+
+<summary>
+<b>CustomDayNamesOrder Examples</b>
+</summary>
+
+| StartOfWeek | DayNamesOrder | Resulting Row (January 2023 Week 1) |
+|------------ | ------------- | ----------------------------------- |
+| Monday | Mon, Tue, Wed, Thu, Fri, Sat, Sun | 26th Dec, 27th Dec, 28th Dec, 29th Dec, 30th Dec, 31st Dec, 1st Jan |
+| Monday | Sun, Sat, Fri, Thu, Wed, Tue, Mon | 1st Jan, 31st Dec, 30th Dec, 29th Dec, 28th Dec, 27th Dec, 26th Dec |
+| Monday | Wed, Fri, Mon, Thu, Sat, Sun, Tue | 28th Dec, 30th Dec, 26th Dec, 29th Dec, 31st Dec, 1st Jan, 27th Dec |
+| Monday | Mon, Thu, Sun | 26th Dec, 29th Dec, 1st Jan |
+| Monday | Mon, Sun, Tue Tue, Mon | 26th Dec, 1st Jan, 27th Dec, 27th Dec, 26th Dec |
+
+| StartOfWeek | DayNamesOrder | Resulting Row (January 2023 Week 1) |
+|------------ | ------------- | ----------------------------------- |
+| Tuesday | Mon, Tue, Wed, Thu, Fri, Sat, Sun | 27th Dec, 28th Dec, 29th Dec, 30th Dec, 31st Dec, 1st Jan, 2nd Jan |
+| Tuesday | Sun, Sat, Fri, Thu, Wed, Tue, Mon | 1st Jan, 31st Dec, 30th Dec, 29th Dec, 28th Dec, 27th Dec, 2nd Jan |
+| Tuesday | Wed, Fri, Mon, Thu, Sat, Sun, Tue | 28th Dec, 30th Dec, 2nd Jan, 29th Dec, 31st Dec, 1st Jan, 27th Dec |
+| Tuesday | Mon, Thu, Sun | 2nd Jan, 29th Dec, 1st Jan |
+| Tuesday | Mon, Sun, Tue Tue, Mon | 2nd Jan, 1st Jan, 27th Dec, 27th Dec, 2nd Jan |
+
+| StartOfWeek | DayNamesOrder | Resulting Row (January 2023 Week 1) |
+|------------ | ------------- | ----------------------------------- |
+| Wednesday | Sun, Sat, Fri, Thu, Wed, Tue, Mon | 1st Jan, 31st Dec, 30th Dec, 29th Dec, 28th Dec, 3rd Jan, 2nd Jan |
+| Wednesday | Mon, Tue, Wed, Thu, Fri, Sat, Sun | 28th Dec, 29th Dec, 30th Dec, 31st Dec, 1st Jan, 2nd Jan, 3rd Jan |
+| Wednesday | Wed, Fri, Mon, Thu, Sat, Sun, Tue | 28th Dec, 30th Dec, 2nd Jan, 29th Dec, 31st Dec, 1st Jan, 3rd Jan |
+| Wednesday | Mon, Thu, Sun | 2nd Jan, 29th Dec, 1st Jan |
+| Wednesday | Mon, Sun, Tue Tue, Mon | 2nd Jan, 1st Jan, 3rd Jan, 3rd Jan, 2nd Jan |
+
+| StartOfWeek | DayNamesOrder | Resulting Row (January 2023 Week 1) |
+|------------ | ------------- | ----------------------------------- |
+| Thursday | Mon, Tue, Wed, Thu, Fri, Sat, Sun | 29th Dec, 30th Dec, 31st Dec, 1st Jan, 2nd Jan, 3rd Jan, 4th Jan |
+| Thursday | Sun, Sat, Fri, Thu, Wed, Tue, Mon | 1st Jan, 31st Dec, 30th Dec, 29th Dec, 4th Jan, 3rd Jan, 2nd Jan |
+| Thursday | Wed, Fri, Mon, Thu, Sat, Sun, Tue | 4th Jan, 30th Dec, 2nd Jan, 29th Dec, 31st Dec, 1st Jan, 3rd Jan |
+| Thursday | Mon, Thu, Sun | 2nd Jan, 29th Dec, 1st Jan |
+| Thursday | Mon, Sun, Tue Tue, Mon | 2nd Jan, 1st Jan, 3rd Jan, 3rd Jan, 2nd Jan |
+
+| StartOfWeek | DayNamesOrder | Resulting Row (January 2023 Week 1) |
+|------------ | ------------- | ----------------------------------- |
+| Friday | Mon, Tue, Wed, Thu, Fri, Sat, Sun | 30th Dec, 31st Dec, 1st Jan, 2nd Jan, 3rd Jan, 4th Jan, 5th Jan |
+| Friday | Sun, Sat, Fri, Thu, Wed, Tue, Mon | 1st Jan, 31st Dec, 30th Dec, 5th Jan, 4th Jan, 3rd Jan, 2nd Jan |
+| Friday | Wed, Fri, Mon, Thu, Sat, Sun, Tue | 4th Jan, 30th Dec, 2nd Jan, 5th Jan, 31st Dec, 1st Jan, 3rd Jan |
+| Friday | Mon, Thu, Sun | 2nd Jan, 5th Jan, 1st Jan |
+| Friday | Mon, Sun, Tue Tue, Mon | 2nd Jan, 1st Jan, 3rd Jan, 3rd Jan, 2nd Jan |
+
+| StartOfWeek | DayNamesOrder | Resulting Row (January 2023 Week 1) |
+|------------ | ------------- | ----------------------------------- |
+| Saturday | Mon, Tue, Wed, Thu, Fri, Sat, Sun | 31st Dec, 1st Jan, 2nd Jan, 3rd Jan, 4th Jan, 5th Jan, 6th Jan |
+| Saturday | Sun, Sat, Fri, Thu, Wed, Tue, Mon | 1st Jan, 31st Dec, 6th Jan, 5th Jan, 4th Jan, 3rd Jan, 2nd Jan |
+| Saturday | Wed, Fri, Mon, Thu, Sat, Sun, Tue | 4th Jan, 6th Jan, 2nd Jan, 5th Jan, 31st Dec, 1st Jan, 3rd Jan |
+| Saturday | Mon, Thu, Sun | 2nd Jan, 5th Jan, 1st Jan |
+| Saturday | Mon, Sun, Tue Tue, Mon | 2nd Jan, 1st Jan, 3rd Jan, 3rd Jan, 2nd Jan |
+
+| StartOfWeek | DayNamesOrder | Resulting Row (January 2023 Week 1) |
+|------------ | ------------- | ----------------------------------- |
+| Sunday | Mon, Tue, Wed, Thu, Fri, Sat, Sun | 1st Jan, 2nd Jan, 3rd Jan, 4th Jan, 5th Jan, 6th Jan, 7th Jan |
+| Sunday | Sun, Sat, Fri, Thu, Wed, Tue, Mon | 1st Jan, 7th Jan, 30th Dec, 5th Jan, 4th Jan, 3rd Jan, 2nd Jan |
+| Sunday | Wed, Fri, Mon, Thu, Sat, Sun, Tue | 4th Jan, 6th Jan, 2nd Jan, 5th Jan, 7th Jan, 1st Jan, 3rd Jan |
+| Sunday | Mon, Thu, Sun | 2nd Jan, 5th Jan, 1st Jan |
+| Sunday | Mon, Sun, Tue Tue, Mon | 2nd Jan, 1st Jan, 3rd Jan, 3rd Jan, 2nd Jan |
+
+</details>
   
 # Page Start Mode
-The [`PageStartMode`](Calendar-Properties#PageStartMode) can be set in order to determine what week the page will start on.  
+
+You can set the date that the page starts on relative to the `NavigatedDate` by setting the `PageStartMode` property of the Calendar.
+
 For Example:  
   
-* If [`Rows`](Calendar-Properties#Rows) is set to 1, `PageStartMode.FirstDayOfMonth` would only ever display the first week of the [`NavigatedDate`](Calendar-Properties#NavigatedDate)'s month.
-* If [`Rows`](Calendar-Properties#Rows) is set to 6, `PageStartMode.FirstDayOfYear` would only ever display the first 6 weeks of the [`NavigatedDate`](Calendar-Properties#NavigatedDate)'s year.
-
-The general rule is that your [`PageStartMode`](Calendar-Properties#PageStartMode) should always be smaller than or equal to the [`NavigationTimeUnit`](Calendar-Properties#NavigationTimeUnit). You can find more info on this in [[Navigation]].
+* If `Rows` is set to 1, `PageStartMode.FirstDayOfMonth` would only ever display the first week of the `NavigatedDate`'s month.
+* If `Rows` is set to 6, `PageStartMode.FirstDayOfYear` would only ever display the first 6 weeks of the `NavigatedDate`'s year.
