@@ -1,7 +1,8 @@
 # Welcome to the XCalendar Wiki for 4.2.1!
 
-XCalendar.Core is a plugin for .NET providing a Calendar API and DateTime extensions.<br/>
-XCalendar.Forms for [Xamarin Forms](https://github.com/xamarin/Xamarin.Forms) and XCalendar.Maui for [.NET MAUI](https://github.com/dotnet/maui) provide custom controls making it easier to implement a Calendar into your application.<br/>
+XCalendar.Core is a plugin for .NET providing a Calendar API and DateTime extensions.
+
+XCalendar.Forms for [Xamarin Forms](https://github.com/xamarin/Xamarin.Forms) and XCalendar.Maui for [.NET MAUI](https://github.com/dotnet/maui) provide custom controls making it easier to implement a Calendar into your application.
 
 Visit the [[Roadmap]].
 
