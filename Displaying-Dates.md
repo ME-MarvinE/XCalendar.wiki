@@ -130,6 +130,11 @@ For Example:
 
 The bare minimum needed to get the CalendarView working is to set the `NavigatedDate`, `DayNamesOrder`, and `Days` properties of the CalendarView.
 
-A day can be customised by setting the CalendarView's `DayTemplate` property.
+## Customising a day
+A day can be customised by setting the CalendarView's `DayTemplate` property. 
+
+If using a DayView, the essential properties you need to set to replicate existing functionality are the `IsSelected`, `IsToday`, `IsCurrentMonth`, and `IsInvalid` properties. You can view more info of how these states work as well as all the properties in the DayView at the [DayView Properties](https://github.com/ME-MarvinE/XCalendar/wiki/DayView-Properties) wiki page.
+
+## Customising the container for the days
 
 The container for days can be customised by setting the CalendarView's `DaysViewTemplate` property.
