@@ -2,13 +2,9 @@
 
 Navigation can be performed by setting the `NavigatedDate` property of the Calendar.
 
-Alternatively, navigation can be performed using the `NavigateCalendar` method; it takes a parameter specifying how many time units to navigate by. The time unit used can be changed by setting the `NavigationTimeUnit` property of the Calendar.
+Alternatively, navigation can be performed using the `Navigate` method; it takes a parameter specifying the `TimeSpan` to navigate by. The Calendar can handle exceptions caused by non-representable dates such as `DateTime.MaxValue.AddDays(1)`.
 
-For example:  
-* `NavigationTimeUnit.Day` + a navigation amount of 15 will move the calendar 15 days forward.
-* `NavigationTimeUnit.Day` + a navigation amount of -15 will move the calendar 15 days backward.
-* `NavigationTimeUnit.Month` + a navigation amount of 3 will move the calendar 3 months forward.
-* `NavigationTimeUnit.Year` + a navigation amount of -8 will move the calendar 8 years backward.
+Variable time units such as months can be obtained by using the'AddMonths' method on a `DateTime` and subtracting the result from the current date. The 'TryAdd' and 'TrySubtract' methods in `DateTimeExtensions` are useful if you ever plan to navigate to the bounds of the `DateTime` struct.
 
 ## Limiting
 
