@@ -3,4 +3,4 @@
 | [[Displaying Dates]] | A general rule to follow is that your `PageStartMode` should always be smaller than or equal to the `NavigationTimeUnit`. |
 | [[Displaying Dates]] | If the amount of rows does not initialise correctly, try setting the `AutoRows` property before the `Rows` property. |
 | None | When setting the value of `DayNameTemplate`, in some cases, the `DataTemplate`'s `x:DataType` property needs to be set in order for Converters or DataTriggers to work. |
-| None |  <h1>Do not copy and paste large chunks of code into your project without understanding what the code does. Play with it first, change some values, remove things, and add things to get a better udnerstanding of how it works before copying hundreds of lines of code scattered across multiple files.</h1>  |
+| None |  <h1>Do not copy and paste large chunks of code into your project without understanding what the code does. Play with it first, change some values, remove things, and add things to get a better understanding of how it works before copying hundreds of lines of code scattered across multiple files.</h1>  |
