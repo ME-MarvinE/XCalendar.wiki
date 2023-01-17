@@ -4,9 +4,6 @@
 | ---------| -----| ----------- |
 | <h4>NavigatedDate</h4> | `DateTime` | The date the Calendar is currently navigated to.  |
 | <h4>TodayDate</h4> | `DateTime` | The date the Calendar will treat as 'Today'.  |
-| <h4>NavigationTimeUnit</h4> | `NavigationTimeUnit` | The time unit the [`NavigatedDate`](Calendar-Properties#NavigatedDate) will change by when navigating.<br/><br/>`NavigationTimeUnit.Day` Navigate by a day.<br/>`NavigationTimeUnit.Week` Navigate by a week.<br/>`NavigationTimeUnit.Month` Navigate by a month.<br/>`NavigationTimeUnit.Year` Navigate by a year.
-| <h4>ForwardsNavigationAmount</h4> | `int` | The number of [`NavigationTimeUnit`](Calendar-Properties#NavigationTimeUnit)`s to navigate by when navigating forwards. |
-| <h4>BackwardsNavigationAmount</h4> | `int` | The number of [`NavigationTimeUnit`](Calendar-Properties#NavigationTimeUnit)s to navigate by when navigating backwards. |
 | <h4>NavigationLowerBound</h4> | `DateTime` | The inclusive lower bound of the range of dates the [`NavigatedDate`](Calendar-Properties#NavigatedDate) can be set to. |
 | <h4>NavigationUpperBound</h4>| `DateTime` | The inclusive upper bound of the range of dates the [`NavigatedDate`](Calendar-Properties#NavigatedDate) can be set to. |
 | <h4>NavigationLoopMode</h4> | `NavigationLoopMode` | The behaviour of the calendar when navigating outside the allowed range.<br/>`NavigationLoopMode.DontLoop` Don't loop.<br/>`NavigationLoopMode.LoopMinimum` Loop to the upper bound when navigating past the lower bound.<br/>`NavigationLoopMode.LoopMaximum` Loop to the lower bound when navigating past the upper bound.<br/>`NavigationLoopMode.LoopMiniumAndMaximum` Loop as defined in both `LoopMinimum` and `LoopMaximum`.<br/> |
