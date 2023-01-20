@@ -47,7 +47,9 @@ The `CustomDayNamesOrder` property supports duplicates and non-chronological ord
 <details>
 
 <summary>
-<b>CustomDayNamesOrder Examples</b>
+
+<h2>CustomDayNamesOrder Examples</h2>
+
 </summary>
 
 | StartOfWeek | DayNamesOrder | Resulting Row (January 2023 Week 1) |
