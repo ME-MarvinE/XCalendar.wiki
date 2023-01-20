@@ -48,7 +48,7 @@ The `CustomDayNamesOrder` property supports duplicates and non-chronological ord
 
 <summary>
 
-<h2>CustomDayNamesOrder Examples</h2>
+<h3>CustomDayNamesOrder Examples</h3>
 
 </summary>
 
