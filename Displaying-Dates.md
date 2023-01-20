@@ -15,13 +15,6 @@ You can set how many rows you want to display by changing the `Rows` property of
 
 Alternatively, the Calendar can automatically set the `Rows` value to the minimum amount needed to display every week of the `NavigatedDate`'s month. This can be done by setting the `AutoRows` property of the Calendar to `true`. You can ensure that `AutoRows` always uses the highest `Rows` value required in the year by setting the `AutoRowsIsConsistent` property of the Calendar to `true`.
 
-
-<details>
-
-<summary>
-<b>AutoRows Examples</b>
-</summary>
-
 For example, when the start of the week is Monday, these are the values that will be calculated using `AutoRows`:
 | Date | Value | Value (AutoRowsIsConsistent) |
 | ----- | -------- | -------------------------------- |
@@ -37,8 +30,6 @@ For example, when the start of the week is Monday, these are the values that wil
 | Ocotober 2021 | 5 | 6 |
 | November 2021 | 5 | 6 |
 | December 2021 | 5 | 6 |
-
-</details>
 
 ## Day Of Week Order
 
@@ -110,7 +101,7 @@ The `CustomDayNamesOrder` property supports duplicates and non-chronological ord
 | StartOfWeek | DayNamesOrder | Resulting Row (January 2023 Week 1) |
 |------------ | ------------- | ----------------------------------- |
 | Sunday | Mon, Tue, Wed, Thu, Fri, Sat, Sun | 1st Jan, 2nd Jan, 3rd Jan, 4th Jan, 5th Jan, 6th Jan, 7th Jan |
-| Sunday | Sun, Sat, Fri, Thu, Wed, Tue, Mon | 1st Jan, 7th Jan, 30th Dec, 5th Jan, 4th Jan, 3rd Jan, 2nd Jan |
+| Sunday | Sun, Sat, Fri, Thu, Wed, Tue, Mon | 1st Jan, 7th Jan, 6th Jan, 5th Jan, 4th Jan, 3rd Jan, 2nd Jan |
 | Sunday | Wed, Fri, Mon, Thu, Sat, Sun, Tue | 4th Jan, 6th Jan, 2nd Jan, 5th Jan, 7th Jan, 1st Jan, 3rd Jan |
 | Sunday | Mon, Thu, Sun | 2nd Jan, 5th Jan, 1st Jan |
 | Sunday | Mon, Sun, Tue Tue, Mon | 2nd Jan, 1st Jan, 3rd Jan, 3rd Jan, 2nd Jan |
