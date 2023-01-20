@@ -1,4 +1,4 @@
-# Welcome to the XCalendar Wiki for 4.3.0!
+# Welcome to the XCalendar Wiki for 4.3.1!
 
 XCalendar.Core is a plugin for .NET providing a Calendar API and DateTime extensions.
 
