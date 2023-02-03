@@ -24,6 +24,6 @@ In this example:
 * "Thu" would give "Thu"
 * "Fr" would give "Fr"
   
-## EnumToStringConverter  
+## IsNullOrEmptyConverter
   
-Converts the binded enum to its string representation. Cannot convert back.
+Determines if the binded value is null or empty. Returns true if the binded value is null or empty, otherwise, false. Cannot convert back.
