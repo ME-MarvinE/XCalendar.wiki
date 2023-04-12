@@ -44,3 +44,7 @@ Examples include:
 ### Animated Swipable Calendar
 
 https://user-images.githubusercontent.com/73718829/209573341-b506e399-631b-4cdd-b840-d17bb5ddfb85.mp4
+
+### Connecting Selected Days
+
+To be added
