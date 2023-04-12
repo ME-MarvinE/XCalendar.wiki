@@ -46,5 +46,4 @@ Examples include:
 https://user-images.githubusercontent.com/73718829/209573341-b506e399-631b-4cdd-b840-d17bb5ddfb85.mp4
 
 ### Connecting Selected Days
-
-To be added
+<img src="https://user-images.githubusercontent.com/73718829/231608640-2ab28bb0-d802-4fdb-b84d-bc5e00da571a.png" width="45%">
