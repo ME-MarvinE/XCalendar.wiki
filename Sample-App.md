@@ -1,4 +1,4 @@
-### Note: The sample app uses the nuget package [`PropertyChanged.Fody`](https://github.com/Fody/PropertyChanged) to automatically inject the use of the `INotifyPropertyChanged` interface into shorthand properties. ({ get; set; }).
+#### Note: The sample app uses the nuget package [`PropertyChanged.Fody`](https://github.com/Fody/PropertyChanged) to automatically inject the use of the `INotifyPropertyChanged` interface into shorthand properties. ({ get; set; }).
 
 The sample app has a flyout menu where you can access the following pages:
 
