@@ -47,3 +47,9 @@ https://user-images.githubusercontent.com/73718829/209573341-b506e399-631b-4cdd-
 
 ### Connecting Selected Days
 <img src="https://user-images.githubusercontent.com/73718829/231608640-2ab28bb0-d802-4fdb-b84d-bc5e00da571a.png" width="45%">
+
+### Duolingo Streak Calendar
+
+| Official App | Sample App |
+| ------------ | ---------- |
+| <img src="https://github.com/ME-MarvinE/XCalendar/assets/73718829/1663a8df-9c7e-4e23-8a5d-3c981bcc030d" width="100%"> | <img src="https://github.com/ME-MarvinE/XCalendar/assets/73718829/276d2a66-ef58-4425-af45-791d3100decb" width="100%"> |
