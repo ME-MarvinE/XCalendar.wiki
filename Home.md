@@ -1,4 +1,4 @@
-# Welcome to the XCalendar Wiki for 4.5.0!
+# Welcome to the XCalendar Wiki for 4.5.1!
 
 **XCalendar.Core** is a plugin providing a calendar API and DateTime extensions for working with calendars.
 
