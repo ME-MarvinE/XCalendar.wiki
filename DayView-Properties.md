@@ -17,11 +17,11 @@ The `DayView` contains all the properties of a [Label](https://docs.microsoft.co
 | <h4>IsDayStateToday</h4> | `bool`| Indicates if the CalendarDayView's [`DayState`](#DayState) is `DayState.Today`. |
 | <h4>IsDayStateSelected</h4> | `bool`| Indicates if the CalendarDayView's [`DayState`](#DayState) is `DayState.Selected`. |
 | <h4>IsDayStateInvalid</h4> | `bool`| Indicates if the CalendarDayView's [`DayState`](#DayState) is `DayState.Invalid`. |
-| <h4>CurrentMonthStyle</h4> | `Style`| The style to apply to the control when it is in the `DayState.CurrentMonth` [`DayState`](#DayState). |
-| <h4>OtherMonthStyle</h4> | `Style`| The style to apply to the control when it is in the `DayState.OtherMonth` [`DayState`](#DayState). |
-| <h4>TodayStyle</h4> | `Style`| The style to apply to the control when it is in the `DayState.Today` [`DayState`](#DayState). |
-| <h4>SelectedStyle</h4> | `Style`| The style to apply to the control when it is in the `DayState.Selected` [`DayState`](#DayState). 
-| <h4>InvalidStyle</h4> | `Style`| The style to apply to the control when it is in the `DayState.Invalid` [`DayState`](#DayState). |
+| <h4>CurrentMonthStyle</h4> | `Style`| The style to apply to the control when it is in the `DayState.CurrentMonth` [`DayState`](#DayState). The default value for this can be accessed in the `XCalendar.[Forms/Maui].Styles.DefaultStyles` class which can also be referenced in XAML using the `{x:Static}` markup extension. |
+| <h4>OtherMonthStyle</h4> | `Style`| The style to apply to the control when it is in the `DayState.OtherMonth` [`DayState`](#DayState). The default value for this can be accessed in the `XCalendar.[Forms/Maui].Styles.DefaultStyles` class which can also be referenced in XAML using the `{x:Static}` markup extension. |
+| <h4>TodayStyle</h4> | `Style`| The style to apply to the control when it is in the `DayState.Today` [`DayState`](#DayState). The default value for this can be accessed in the `XCalendar.[Forms/Maui].Styles.DefaultStyles` class which can also be referenced in XAML using the `{x:Static}` markup extension. |
+| <h4>SelectedStyle</h4> | `Style`| The style to apply to the control when it is in the `DayState.Selected` [`DayState`](#DayState). The default value for this can be accessed in the `XCalendar.[Forms/Maui].Styles.DefaultStyles` class which can also be referenced in XAML using the `{x:Static}` markup extension. 
+| <h4>InvalidStyle</h4> | `Style`| The style to apply to the control when it is in the `DayState.Invalid` [`DayState`](#DayState). The default value for this can be accessed in the `XCalendar.[Forms/Maui].Styles.DefaultStyles` class which can also be referenced in XAML using the `{x:Static}` markup extension. |
   
 ## DayStates
 There are 5 DayStates a CalendarDayView can be in:
