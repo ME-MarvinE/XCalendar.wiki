@@ -3,7 +3,7 @@
 * DecadeView
 * CenturyView
 * Default calendar controls such as an "EventCalendar" or "AppointmentCalendar"
-* Some type of time scheduling control?
+* Some type of time schedule control?
 
 ## MAUI
 I plan to get this into the [MAUI Community Toolkit](https://github.com/CommunityToolkit/Maui).
