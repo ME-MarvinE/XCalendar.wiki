@@ -5,10 +5,10 @@
 | <h4>NavigatedDate</h4> | `DateTime` | The date used to generate the days that are currently being displayed. |
 | <h4>Days</h4> | `IEnumerable<ICalendarDay>`<br/> | The days currently being displayed by the calendar. |
 | <h4>DaysOfWeek</h4> | `IList<DayOfWeek>`<br/> | The days of the week currently being displayed by the calendar. |
-| <h4>ForwardsArrowCommand</h4> | `ICommand`<br/> | The `ForwardsArrowCommand` of the [NavigationView](https://github.com/ME-MarvinE/XCalendar/wiki/NavigationView-Properties).|
-| <h4>ForwardsArrowCommandParameter</h4> | `object`<br/> | The `ForwardsArrowCommandParameter` of the [NavigationView](https://github.com/ME-MarvinE/XCalendar/wiki/NavigationView-Properties). |
-| <h4>BackwardsArrowCommand</h4> | `ICommand`<br/> | The `BackwardsArrowCommand` of the [NavigationView](https://github.com/ME-MarvinE/XCalendar/wiki/NavigationView-Properties). |
-| <h4>BackwardsArrowCommandParameter</h4> | `object`<br/> | The `BackwardsArrowCommandParameter` of the [NavigationView](https://github.com/ME-MarvinE/XCalendar/wiki/NavigationView-Properties). |
+| <h4>LeftArrowCommand</h4> | `ICommand`<br/> | The `LeftArrowCommand` of the [NavigationView](https://github.com/ME-MarvinE/XCalendar/wiki/NavigationView-Properties). |
+| <h4>LeftArrowCommandParameter</h4> | `object`<br/> | The `LeftArrowCommandParameter` of the [NavigationView](https://github.com/ME-MarvinE/XCalendar/wiki/NavigationView-Properties). |
+| <h4>RightArrowCommand</h4> | `ICommand`<br/> | The `RightArrowCommand` of the [NavigationView](https://github.com/ME-MarvinE/XCalendar/wiki/NavigationView-Properties).|
+| <h4>RightArrowCommandParameter</h4> | `object`<br/> | The `RightArrowCommandParameter` of the [NavigationView](https://github.com/ME-MarvinE/XCalendar/wiki/NavigationView-Properties). |
 | <h4>DayTemplate</h4> | `DataTemplate` | How an individual day in [`Days`](CalendarView-Properties#Days) should be displayed. The `DataTemplate`'s `BindingContext` will be an `ICalendarDay`.|
 | <h4>NavigationViewTemplate</h4> | `ControlTemplate` | How the navigation bar is displayed. |
 | <h4>DayNamesTemplate</h4> | `ControlTemplate` | How the [`DaysOfWeek`](CalendarView-Properties#DaysOfWeek) should be displayed. |
