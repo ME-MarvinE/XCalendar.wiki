@@ -9,7 +9,7 @@
 Visit the [[Roadmap]].
 
 ## IOS
-Supported, but I am unable to test the plugin on IOS. Any contributions are appreciated.
+Supported, but I am unable to test the plugins on IOS. Any contributions are appreciated.
 ## UWP
 Not supported nor planned to be supported.
 
