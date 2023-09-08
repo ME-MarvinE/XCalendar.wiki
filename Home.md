@@ -9,7 +9,7 @@
 Visit the [[Roadmap]].
 
 ## IOS
-I am unable to test the plugin on IOS. This means I won't be able to debug IOS specific issues. Any contributions are appreciated.
+I am unable to test the plugin on IOS; support is limited. Any contributions are appreciated.
 ## UWP
 Not supported nor planned to be supported.
 
