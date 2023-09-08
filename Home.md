@@ -4,7 +4,7 @@
 
 **XCalendar.Forms** for [Xamarin Forms](https://github.com/xamarin/Xamarin.Forms) provides calendar controls making it easier to implement a Calendar into your Xamarin Forms app. 
 
-**XCalendar.Maui** for [.NET MAUI](https://github.com/dotnet/maui) provides calendar controls making it easier to implement a Calendar into your .NET MAUI app. 
+**XCalendar.Maui** for [.NET MAUI](https://github.com/dotnet/maui) provides custom controls making it easier to implement a Calendar into your .NET MAUI app. 
 
 Visit the [[Roadmap]].
 
