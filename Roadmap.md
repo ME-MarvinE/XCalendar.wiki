@@ -3,7 +3,7 @@
 * DecadeView
 * CenturyView
 * Default calendar controls such as an "EventCalendar" or "AppointmentCalendar"
-* Some type of time schedule control? #153
+* Some type of time schedule control? [Discussion 153](https://github.com/ME-MarvinE/XCalendar/discussions/153)
 * Directional selection? (Earlier date to later date, later date to earlier date, multidirectional)
 * `Culture`/`Locale` property for CalendarView
 
