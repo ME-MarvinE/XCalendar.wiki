@@ -4,8 +4,8 @@ The `DayView` contains all the properties of a [Label](https://docs.microsoft.co
 | Property | Type | Description |
 | ---------| -----| ----------- |
 | <h4>DateTime</h4> | `DateTime`| The date the view represents. |
-| <h4>Command</h4> | `ICommand`| The command to execute when tapped. |
-| <h4>CommandParameter</h4> | `object`| The command parameter of the command used when tapped. |
+| <h4>Command</h4> | `ICommand`| The command to execute when pressed. |
+| <h4>CommandParameter</h4> | `object`| The command parameter of the command used when pressed. |
 | <h4>IsCurrentMonth</h4> | `bool`| The value used to determine if the CalendarDayView can be in the DayState.CurrentMonth or `DayState.OtherMonth` [DayState](#DayState). |
 | <h4>IsToday</h4> | `bool`| The value used to determine if the CalendarDayView can be in the `DayState.Today` [DayState](#DayState). |
 | <h4>IsSelected</h4> | `bool`| The value used to determine if the CalendarDayView can be in the `DayState.Selected` [DayState](#DayState). |
