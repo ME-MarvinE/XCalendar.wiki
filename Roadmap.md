@@ -5,6 +5,7 @@
 * Default calendar controls such as an "EventCalendar" or "AppointmentCalendar"
 * Some type of time schedule control?
 * Directional selection? (Earlier date to later date, later date to earlier date, multidirectional)
+* `Culture`/`Locale` property for CalendarView
 
 ## Misc
 * Remove `DayState` from XCalendar.Core. It's only used by DayView in XCalendar.[Forms/Maui] so it should be specific to those packages.
