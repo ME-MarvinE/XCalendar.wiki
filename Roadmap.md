@@ -12,7 +12,6 @@
 * Better documentation of DateTime extensions in Wiki.
 * Remove "PropertyChanged" event from models in XCalendar.Core and instead add implementations in the platform-specific code
 
-## MAUI
-I plan to get this into the [MAUI Community Toolkit](https://github.com/CommunityToolkit/Maui).
-Follow the discussion [here](https://github.com/CommunityToolkit/Maui/discussions/265).
+## Community Toolkit
+Follow the discussion for moving XCalendar into the Maui Community Toolkit [here](https://github.com/CommunityToolkit/Maui/discussions/265).
 
