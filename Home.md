@@ -9,7 +9,7 @@
 Visit the [[Roadmap]].
 
 ## IOS
-Supported, but I am unable to test on any IOS devices. Any contributions are appreciated.
+Supported, but I am unable to test on IOS devices. Any contributions are appreciated.
 ## UWP
 Not supported nor planned to be supported.
 
