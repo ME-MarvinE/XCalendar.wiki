@@ -119,6 +119,9 @@ For Example:
 * If `Rows` is set to 1, `PageStartMode.FirstDayOfMonth` would only ever display the first week of the `NavigatedDate`'s month.
 * If `Rows` is set to 6, `PageStartMode.FirstDayOfYear` would only ever display the first 6 weeks of the `NavigatedDate`'s year.
 
+## Events/Appointments
+To add events to the calendar use the calendar's `events` property. The calendar will add indicators on days that are within the start date and end date of an event. The position and shape of the indicators can be modified by using various properties and templates of a DayView inside the `DayTemplate` property of the CalendarView.
+
 ## Localisation
 
 The calendar uses `CultureInfo.CurrentCulture` for its logic. For example if `StartOfWeek` has not been set, it will default to `CultureInfo.CurrentCulture.DateTimeFormat.FirstDayOfWeek`.
