@@ -3,7 +3,7 @@
 | Property | Type | Description |
 | ---------| -----| ----------- |
 | <h4>NavigatedDate</h4> | `DateTime` | The date used to generate the days that are currently being displayed. |
-| <h4>Days</h4> | `IEnumerable<ICalendarDay>`<br/> | The days currently being displayed by the calendar. |
+| <h4>Days</h4> | `IEnumerable<object>`<br/> | The days currently being displayed by the calendar. |
 | <h4>DaysOfWeek</h4> | `IList<DayOfWeek>`<br/> | The days of the week currently being displayed by the calendar. |
 | <h4>LeftArrowCommand</h4> | `ICommand`<br/> | The `LeftArrowCommand` of the [NavigationView](https://github.com/ME-MarvinE/XCalendar/wiki/NavigationView-Properties). |
 | <h4>LeftArrowCommandParameter</h4> | `object`<br/> | The `LeftArrowCommandParameter` of the [NavigationView](https://github.com/ME-MarvinE/XCalendar/wiki/NavigationView-Properties). |
