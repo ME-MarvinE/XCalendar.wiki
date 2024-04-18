@@ -141,4 +141,4 @@ The container for days can be customised by setting the CalendarView's `DaysView
 To change the displayed days of the week, change `CultureInfo.CurrentUICulture`. <br/>
 To change the displayed month names, change `CultureInfo.CurrentCulture`.
 
-Best to do this before `InitializeComponent()` in App.caml.cs. In the future I may add a `culture` property to `Calendar` or `CalendarView` so that you don't have to set the culture for the entire application.
+Best to do this before `InitializeComponent()` in App.xaml.cs. In the future I may add a `culture` property to `Calendar` or `CalendarView` so that you don't have to set the culture for the entire application.
