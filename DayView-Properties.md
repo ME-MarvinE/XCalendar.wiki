@@ -22,6 +22,13 @@ The `DayView` contains all the properties of a [Label](https://docs.microsoft.co
 | <h4>TodayStyle</h4> | `Style`| The style to apply to the control when it is in the `DayState.Today` [`DayState`](#DayState). The default value for this can be accessed in the `XCalendar.[Forms/Maui].Styles.DefaultStyles` class which can also be referenced in XAML using the `{x:Static}` markup extension. |
 | <h4>SelectedStyle</h4> | `Style`| The style to apply to the control when it is in the `DayState.Selected` [`DayState`](#DayState). The default value for this can be accessed in the `XCalendar.[Forms/Maui].Styles.DefaultStyles` class which can also be referenced in XAML using the `{x:Static}` markup extension. 
 | <h4>InvalidStyle</h4> | `Style`| The style to apply to the control when it is in the `DayState.Invalid` [`DayState`](#DayState). The default value for this can be accessed in the `XCalendar.[Forms/Maui].Styles.DefaultStyles` class which can also be referenced in XAML using the `{x:Static}` markup extension. |
+| <h4>Events</h4> | `IEnumerable<IEvent>`| The events to be shown. The default look is an indicator, the default indicator look only works with events that have a `Color` property such as the `ColoredEvent` classes in `XCalendar.Forms.Models` and `XCalendar.Maui.Models`. |
+| <h4>EventsTemplate</h4> | `ControlTemplate`| The template used to display the events of the `Events` property. |
+| <h4>EventTemplate</h4> | `DataTemplate`| The template used to display an event. |
+| <h4>EventWidthRequest</h4> | `double`| The `WidthRequest` of a displayed event. |
+| <h4>EventHeightRequest</h4> | `double`| The `HeightRequest` of a displayed event. |
+| <h4>EventsSpacing</h4> | `double`| The spacing of displayed events. |
+| <h4>EventsOrientation</h4> | `StackOrientation`| The orientation of the events. This can either be vertical or horizontal. |
   
 ## DayStates
 There are 5 DayStates a CalendarDayView can be in:
