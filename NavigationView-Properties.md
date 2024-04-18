@@ -4,6 +4,7 @@ NavigationView contains all of the properties of a [Label](https://docs.microsof
 
 | Property | Type | Description |
 | ---------| -----| ----------- |
+| <h4>DateTime</h4> | `DateTime`<br/> | The `DateTime` to be shown. |
 | <h4>LeftArrowCommand</h4> | `ICommand`<br/> | The command to execute when the left arrow is pressed. |
 | <h4>LeftArrowCommandParameter</h4> | `object`<br/> | The command parameter used for `LeftArrowCommand` |
 | <h4>RightArrowCommand</h4> | `ICommand`<br/> | The command to execute when the right arrow is pressed. |
