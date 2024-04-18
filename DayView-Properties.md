@@ -29,6 +29,7 @@ The `DayView` contains all the properties of a [Label](https://docs.microsoft.co
 | <h4>EventHeightRequest</h4> | `double`| The `HeightRequest` of a displayed event. |
 | <h4>EventsSpacing</h4> | `double`| The spacing of displayed events. |
 | <h4>EventsOrientation</h4> | `StackOrientation`| The orientation of the events. This can either be vertical or horizontal. |
+| <h4>AutoEventsViewVisibility</h4> | `bool`| When this is `true`, the view for events is only shown if there is at least one event. If there are no events, the view is collapsed. When this is `false`, the view for events is always shown. |
   
 ## DayStates
 There are 5 DayStates a CalendarDayView can be in:
