@@ -1,4 +1,4 @@
-# Welcome to the XCalendar Wiki for 4.5.5!
+# Welcome to the XCalendar Wiki for 4.6.0!
 
 **XCalendar.Core** is a plugin for .NET providing a calendar API and various extensions to make it easier to work with and implement calendars into your .NET apps and projects.
 
