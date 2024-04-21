@@ -130,12 +130,12 @@ The calendar uses `CultureInfo.CurrentCulture` for its logic. For example if `St
 
 The bare minimum needed to get the CalendarView working is to set the `NavigatedDate`, `DayNamesOrder`, and `Days` properties of the CalendarView.
 
-## Customising individual days
+## Customising days
 A day can be customised by setting the CalendarView's `DayTemplate` property. 
 
 If using a DayView, the essential properties you need to set to replicate existing functionality are the `IsSelected`, `IsToday`, `IsCurrentMonth`, and `IsInvalid` properties. You can view more info on how these states work as well as all the properties in the DayView at the [DayView Properties](https://github.com/ME-MarvinE/XCalendar/wiki/DayView-Properties) wiki page.
 
-## Customising the container for the days
+## Customising the days container
 
 The container for days can be customised by setting the CalendarView's `DaysViewTemplate` property.
 
@@ -144,6 +144,8 @@ The container for days can be customised by setting the CalendarView's `DaysView
 To customise the look of each day of the week, the `DayNameTemplate` property of the CalendarView can be used. It is a `DataTemplate` with a BindingContext of `DayOfWeek`. 
 
 To change the TextColor for example you would put a `Label` in a `DataTemplate` and change the `Label`'s `TextColor` property.
+
+## Customising the days of week container
 
 There is also the `DayNamesTemplate` which lets you modify the container for the days of the week. This is a `ControlTemplate`.
 
