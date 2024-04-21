@@ -21,4 +21,4 @@ For example:
 
 The CalendarView does not implement selection by default. The easiest way to implement this is to set the CalendarView's `DayTemplate` to a DayView and set its `CurrentMonthCommand`, `TodayComand`, and `SelectedCommand` to a command that will select the underlying `ICalendarDay`'s date. 
 
-To make it easier to replicate default behaviour of calendar days, there is a default style for each state of the DayView in the `XCalendar.[Forms/Maui].Styles.DefaultStyles` namespace which can be used via a namespace reference in XAML and the `{x:Static }` markup extension.
+To make it easier to replicate default behaviour of calendar days, there is a default style for each state of the DayView in the `XCalendar.[Forms/Maui].Styles.DefaultStyles` namespace which can be used via a namespace reference in XAML and the `{x:Static }` markup extension. These styles can also be inherited from to easily customise the look and behaviour of a day in a specific state.
