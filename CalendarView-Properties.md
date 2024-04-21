@@ -9,7 +9,7 @@
 | <h4>LeftArrowCommandParameter</h4> | `object`<br/> | The `LeftArrowCommandParameter` of the [NavigationView](https://github.com/ME-MarvinE/XCalendar/wiki/NavigationView-Properties). |
 | <h4>RightArrowCommand</h4> | `ICommand`<br/> | The `RightArrowCommand` of the [NavigationView](https://github.com/ME-MarvinE/XCalendar/wiki/NavigationView-Properties).|
 | <h4>RightArrowCommandParameter</h4> | `object`<br/> | The `RightArrowCommandParameter` of the [NavigationView](https://github.com/ME-MarvinE/XCalendar/wiki/NavigationView-Properties). |
-| <h4>DayTemplate</h4> | `DataTemplate` | How an individual day in [`Days`](CalendarView-Properties#Days) should be displayed. The `DataTemplate`'s `BindingContext` will be an `ICalendarDay`.|
+| <h4>DayTemplate</h4> | `DataTemplate` | How an individual day in [`Days`](CalendarView-Properties#Days) should be displayed. The `DataTemplate`'s `BindingContext` will be an `object` which should implement `ICalendarDay`.|
 | <h4>NavigationViewTemplate</h4> | `ControlTemplate` | How the navigation bar is displayed. |
 | <h4>DayNamesTemplate</h4> | `ControlTemplate` | How the [`DaysOfWeek`](CalendarView-Properties#DaysOfWeek) should be displayed. |
 | <h4>DayNamesHeightRequest</h4> | `double`| The `HeightRequest` of the DayNamesView. |
