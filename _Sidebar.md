@@ -8,7 +8,6 @@
 * ### [[Navigation]]
 * ### [[Displaying Dates]]
 * ### [[Date Selection]]
-* ### [[Events]]
 * ### [[Tips]]
 
 # Documentation
