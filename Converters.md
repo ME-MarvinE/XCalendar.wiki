@@ -26,7 +26,11 @@ In this example:
   
 ## IsNullOrEmptyConverter
   
-Determines if the binded value is null or empty. Returns true if the binded value is null or empty, otherwise, false. Cannot convert back.
+Determines if the binded value is null or empty.
+
+Returns true if the binded value is null or empty, otherwise, false.
+
+Cannot convert back.
 
 ## LocalizeDayOfWeekAndCharLimitConverter
 
