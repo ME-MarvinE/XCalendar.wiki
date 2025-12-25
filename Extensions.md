@@ -1,10 +1,10 @@
 ## DateTimeExtensions  
   
-Very useful [`DateTime`](https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=netstandard-2.1) extension methods for acquiring collections of dates related to a Calendar.  
+Very useful [`DateTime`](https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=netstandard-2.0) extension methods for acquiring collections of dates related to a Calendar.  
   
 ## DayOfWeekExtensions
   
-[`DayOfWeek`](https://docs.microsoft.com/en-us/dotnet/api/system.dayofweek?view=netstandard-2.1) extension methods for getting different orders of the days of the week.
+[`DayOfWeek`](https://docs.microsoft.com/en-us/dotnet/api/system.dayofweek?view=netstandard-2.0) extension methods for getting different orders of the days of the week.
 
 | Method Name | Return Type | Description |
 | ----------- | ----------- | ----------- |
