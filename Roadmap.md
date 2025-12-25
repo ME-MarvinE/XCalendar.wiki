@@ -1,4 +1,4 @@
-## Features (Xamarin Forms/Maui)
+## Features (Xamarin Forms/MAUI)
 * YearView
 * DecadeView
 * CenturyView
