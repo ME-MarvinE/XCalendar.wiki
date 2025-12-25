@@ -1,6 +1,6 @@
-## Calendar
+# Calendar
 
-### Start of the Week
+## Start of the Week
 
 You can specify what day of the week should be considered as the start by setting the `StartOfWeek` property of the Calendar.
 
@@ -9,7 +9,7 @@ For Example:
 * When `StartOfWeek` is `DayOfWeek.Wednesday`, the first row of February 2022 would be 26th Jan - 1st Feb
 * When `StartOfWeek` is `DayOfWeek.Sunday`, the first row of February 2022 would be 31st Jan - 6th Feb
 
-### Rows
+## Rows
 
 You can set how many rows you want to display by changing the `Rows` property of the Calendar.
 
@@ -31,7 +31,7 @@ For example, when the start of the week is Monday, these are the values that wil
 | November 2021 | 5 | 6 |
 | December 2021 | 5 | 6 |
 
-### Day Of Week Order
+## Day Of Week Order
 
 The displayed dates are stored in the `DayNamesOrder` property.
 
@@ -48,7 +48,7 @@ The `CustomDayNamesOrder` property supports duplicates and non-chronological ord
 
 <summary>
 
-#### CustomDayNamesOrder Examples
+### CustomDayNamesOrder Examples
 
 </summary>
 
@@ -110,7 +110,7 @@ The `CustomDayNamesOrder` property supports duplicates and non-chronological ord
 
 </details>
   
-### Page Start Mode
+## Page Start Mode
 
 You can set the date that the page starts on relative to the `NavigatedDate` by setting the `PageStartMode` property of the Calendar.
 
@@ -119,37 +119,37 @@ For Example:
 * If `Rows` is set to 1, `PageStartMode.FirstDayOfMonth` would only ever display the first week of the `NavigatedDate`'s month.
 * If `Rows` is set to 6, `PageStartMode.FirstDayOfYear` would only ever display the first 6 weeks of the `NavigatedDate`'s year.
 
-### Events/Appointments
+## Events/Appointments
 To add events to the calendar use the calendar's `events` property. The calendar will add indicators on days that are within the start date and end date of an event. The position and shape of the indicators can be modified by using various properties and templates of a DayView inside the `DayTemplate` property of the CalendarView.
 
-### Localisation
+## Localisation
 
 The calendar uses `CultureInfo.CurrentCulture` for its logic. For example if `StartOfWeek` has not been set, it will default to `CultureInfo.CurrentCulture.DateTimeFormat.FirstDayOfWeek`.
 
-## CalendarView
+# CalendarView
 
 The bare minimum needed to get the CalendarView working is to set the `NavigatedDate`, `DayNamesOrder`, and `Days` properties of the CalendarView.
 
-### Customising days
+## Customising days
 A day can be customised by setting the CalendarView's `DayTemplate` property. 
 
 If using a DayView, the essential properties you need to set to replicate existing functionality are the `IsSelected`, `IsToday`, `IsCurrentMonth`, and `IsInvalid` properties. You can view more info on how these states work as well as all the properties in the DayView at the [DayView Properties](https://github.com/ME-MarvinE/XCalendar/wiki/DayView-Properties) wiki page.
 
-### Customising the days container
+## Customising the days container
 
 The container for days can be customised by setting the CalendarView's `DaysViewTemplate` property.
 
-### Customising the days of the week
+## Customising the days of the week
 
 To customise the look of each day of the week, the `DayNameTemplate` property of the CalendarView can be used. It is a `DataTemplate` with a BindingContext of `DayOfWeek`. 
 
 To change the TextColor for example you would put a `Label` in a `DataTemplate` and change the `Label`'s `TextColor` property.
 
-### Customising the days of week container
+## Customising the days of week container
 
 There is also the `DayNamesTemplate` which lets you modify the container for the days of the week. This is a `ControlTemplate`.
 
-### Localisation
+## Localisation
 
 To change the displayed days of the week, change `CultureInfo.CurrentUICulture`. <br/>
 To change the displayed month names, change `CultureInfo.CurrentCulture`.
