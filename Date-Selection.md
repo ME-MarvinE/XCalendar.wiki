@@ -20,16 +20,12 @@ For example:
 
 Additionally, the calendar's `SelectionDirection` property can be used to control what order dates must be selected in.
 
-* `SelectionDirection.Any` places no restrictions on the selected date.
-* `SelectionDirection.StartToEnd` will require the selected date to be later than or equal to the current selected date.
-* `SelectionDirection.EndToStart` will require the selected date to be earlier than or equal to the current selected date.
-* `SelectionDirection.Confined` will require the selected date to be in between the earliest and latest selected dates inclusive.
-* `SelectionDirection.ConfinedReverse` will require the selected date to be earlier than or equal to the earliest selected date, or later than or equal to the latest selected date.
 
-Each selection direction can be used with any combination of `SelectionType` and `SelectionAction`.
 For example:
-* `SelectionType.Range` + `SelectionAction.Replace` + `SelectionDirection.Confined` would only allow the user to shrink their selection after making it.
-* `SelectionType.Range` + `SelectionAction.Replace` + `SelectionDirection.ConfinedReverse` would only allow the user to grow their selection after making it.
+* `SelectionType.Range` + `SelectionAction.Replace` + `SelectionDirection.StartToEnd` will cause the range selection to only be changed by selecting the earlier, then later date.
+* `SelectionType.Range` + `SelectionAction.Replace` + `SelectionDirection.EndToStart` will cause the range selection to only be changed by selecting the later, then earlier date.
+* `SelectionType.Single` + `SelectionAction.Modify` + `SelectionDirection.Confined` will cause the selected date to require being in between the earliest and latest selected dates.
+* `SelectionType.Single` + `SelectionAction.Modify` + `SelectionDirection.ConfinedReverse` will cause the selected date to require being outside the earliest and latest selected dates.
 
 # CalendarView
 
