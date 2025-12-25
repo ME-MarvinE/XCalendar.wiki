@@ -4,7 +4,7 @@ Truncates the end of the binded string until its length is equal to the `int` sp
 
 Cannot convert back.
 
-In this example:
+In this example (Xamarin Forms):
 ```xaml
 <ContentPage 
     xmlns="http://xamarin.com/schemas/2014/forms" 
