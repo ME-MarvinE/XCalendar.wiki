@@ -21,3 +21,15 @@
 | <h4>PageStartMode</h4> | `PageStartMode` | How the calendar will use the [`NavigatedDate`](Calendar-Properties#NavigatedDate) to generate the first date in the page (and therefore the subsequent sequence of dates).<br/><br/>`PageStartMode.FirstDayOfWeek` Use the first date in [`NavigatedDate`](Calendar-Properties#NavigatedDate)'s Week.<br/> `PageStartMode.FirstDayOfMonth` Use the first date in the first week of [`NavigatedDate`](Calendar-Properties#NavigatedDate)'s Month.<br/> `PageStartMode.FirstDayOfYear` Use the first date in the first week of [`NavigatedDate`](Calendar-Properties#NavigatedDate)'s Year.<br/>  |
 | <h4>Days</h4> | `ObservableRangeCollection<T>` | The days currently being displayed by the calendar.<br/><br/>**Note:** Displayed days != displayed dates.<br/> For example if [`DayNamesOrder`](Calendar-Properties#DayNamesOrder) is "Monday, Monday, Monday Tuesday" and the row is displaying the week of 10th January 2022 - 16th January 2022, there would be 4 **days** displayed but only 2 **dates** displayed: 10th January 2022 and 11th January 2022. |
 | <h4>Days</h4> | `ObservableRangeCollection<TEvent> where TEvent : IEvent`  | The events/appointments of the calendar.<br/><br/>The default class and interface for events have 4 properties: <br/>- `Title` (`string`)<br/>- `Description` (`string`)<br/>- `Start Date` (`DateTime`)<br/>- `EndDate`(`DateTime?`).<br/><br/>The event will be passed to any `ICalendarDay`'s `Events` property when their `DateTime` falls between the `StartDate` and `EndDate`. If `EndDate` is `null`, any day after the `StartDate` will have that event.  |
+
+## Events
+
+### DateSelectionChanged
+This is raised when the [`SelectedDates`](CalendarView#SelectedDates) collection is changed or modified.
+It uses `DateSelectionChangedEventArgs` which allows you to access the `PreviousSelection` and `CurrentSelection`.
+
+### DaysUpdating
+Raised at the start of the 'UpdateDays' method.
+
+### DaysUpdated
+Raised at the end of the 'UpdateDays' method.
