@@ -12,6 +12,7 @@ The action taken when calling the `ChangeDateSelection` or `CommitRangeSelection
 
 Different combinations of the `SelectionType` and `SelectionAction` result in different behaviours when calling the `ChangeDateSelection` method.
  
+
 For example:  
 * `SelectionType.Single` + `SelectionAction.Replace` will achieve traditional single selection.
 * `SelectionType.Single` + `SelectionAction.Modify` will achieve traditional multiple selection.
