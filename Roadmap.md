@@ -4,7 +4,7 @@
 * CenturyView
 * Default feature-based calendar controls such as "EventCalendar"/"AppointmentCalendar"
 * Default calendar control that exposes many customisation properties, making the calendar easier to use out-of-the-box instead of requiring usage of templates and styles.
-* Some type of time schedule control? [Discussion 153](https://github.com/ME-MarvinE/XCalendar/discussions/153)
+* Some type of time schedule control [Discussion 153](https://github.com/ME-MarvinE/XCalendar/discussions/153)
 * `Culture`/`Locale` property for CalendarView
 * Default implementation of selection and navigation commands, making the calendar easier to use out-of-the-box.
 * Day, Month, and year properties as an alternative to NavigatedDate.
