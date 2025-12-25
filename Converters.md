@@ -1,6 +1,8 @@
 ## StringCharLimitConverter  
   
-Truncates the end of the binded string until its length is equal to the `int` specified in the `ConverterParameter`. Useful for displaying days of the week. Cannot convert back.
+Truncates the end of the binded string until its length is equal to the `int` specified in the `ConverterParameter`. Useful for displaying days of the week.
+
+Cannot convert back.
 
 In this example:
 ```xaml
